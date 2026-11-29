@@ -1,0 +1,84 @@
+{
+  "ranges": [
+    {
+      "participant": "Participant 1 (D1)",
+      "d_min_mm": 3.374993196084196,
+      "d_max_mm": 109.71076186909838,
+      "range_mm": 106.33576867301419,
+      "n_trials": 81,
+      "n_common_frames": 5786,
+      "max_rmse_recompute_difference": 2.323965479247807
+    },
+    {
+      "participant": "Participant 2 (Song)",
+      "d_min_mm": 7.359304244958881,
+      "d_max_mm": 72.12952102781104,
+      "range_mm": 64.77021678285216,
+      "n_trials": 81,
+      "n_common_frames": 5505,
+      "max_rmse_recompute_difference": 0.0
+    }
+  ],
+  "results": [
+    {
+      "participant": "Participant 1 (D1)",
+      "model": "Function",
+      "n_trials": 81,
+      "rmse_mean_mm": 8.747377351352764,
+      "rmse_sd_mm": 2.974824157205067,
+      "range_mm": 106.33576867301419,
+      "nrmse_mean_pct": 8.226185281315097,
+      "nrmse_sd_pct": 2.7975762006787614
+    },
+    {
+      "participant": "Participant 1 (D1)",
+      "model": "MLP 5f",
+      "n_trials": 81,
+      "rmse_mean_mm": 7.929147633540235,
+      "rmse_sd_mm": 2.659401368032741,
+      "range_mm": 106.33576867301419,
+      "nrmse_mean_pct": 7.456707872139063,
+      "nrmse_sd_pct": 2.5009471424525866
+    },
+    {
+      "participant": "Participant 1 (D1)",
+      "model": "LSTM Full",
+      "n_trials": 81,
+      "rmse_mean_mm": 6.897380118187528,
+      "rmse_sd_mm": 2.6734965880207064,
+      "range_mm": 106.33576867301419,
+      "nrmse_mean_pct": 6.486415816861387,
+      "nrmse_sd_pct": 2.514202531644636
+    },
+    {
+      "participant": "Participant 2 (Song)",
+      "model": "Function",
+      "n_trials": 81,
+      "rmse_mean_mm": 4.584178678309391,
+      "rmse_sd_mm": 1.6721123953429027,
+      "range_mm": 64.77021678285216,
+      "nrmse_mean_pct": 7.077602802655815,
+      "nrmse_sd_pct": 2.581606915025167
+    },
+    {
+      "participant": "Participant 2 (Song)",
+      "model": "MLP 5f",
+      "n_trials": 81,
+      "rmse_mean_mm": 4.238895951972965,
+      "rmse_sd_mm": 1.621374669662766,
+      "range_mm": 64.77021678285216,
+      "nrmse_mean_pct": 6.544514072238224,
+      "nrmse_sd_pct": 2.5032719515183457
+    },
+    {
+      "participant": "Participant 2 (Song)",
+      "model": "LSTM Full",
+      "n_trials": 81,
+      "rmse_mean_mm": 3.942647567373491,
+      "rmse_sd_mm": 1.6234215261641434,
+      "range_mm": 64.77021678285216,
+      "nrmse_mean_pct": 6.08713041766027,
+      "nrmse_sd_pct": 2.506432133162077
+    }
+  ]
+}
