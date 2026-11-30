@@ -1,0 +1,553 @@
+=== SLIDE 1 ===
+Modeling Unconscious Grip Aperture Control from an Overhead Camera: Toward Semi-Autonomous Prosthetic Hands
+Saga University Graduate School of Science and Engineering​
+Computer Science & Information Technology Course​
+Fukuda Laboratory　25742102 DI XIQING
+Supervisor: Professor Osamu Fukuda
+
+
+=== SLIDE 2 ===
+Background
+Approximately 57.7 million people worldwide are living with traumatic limb loss [1]
+
+44%
+Rejection rate of prosthetic [2].
+
+Prosthesis users consciously perform adjustments that occur automatically in natural grasping
+
+Command Complexity
+Selecting and generating gesture commands can increase cognitive workload [3].
+
+Attention Demands
+Prosthetic control requires attention and increase cognitive load [4].
+
+=== SLIDE 3 ===
+Related Work
+First-Person Cameras (Wearable)
+Overhead Cameras (Externally Fixed)
+
+
+Glasses
+Head
+Markovic 2014, 2015 [9, 10]
+Wang 2022 [11]
+Common in human grasp measurement
+(marker-based and markerless motion capture) [15]
+Gap:
+In prosthetic control, mainly discussed
+as a future possibility [11]
+
+This Study
+Use an overhead camera to learn unconscious human grip aperture control
+
+
+Apply the viewpoint used in grasp measurement to prosthetic grip aperture control
+Prosthesis
+Ghazaei 2017 [12]
+
+Vasile 2025 [13]
+
+He 2019 [14]
+
+=== SLIDE 4 ===
+
+
+=== SLIDE 5 ===
+Related Work
+
+EMG-only Control
+
+EMG + Vision
+
+Conscious Control
+
+EMG-only Control
+
+
+
+Research Gap
+Apply the viewpoint used in grasp measurement to prosthetic grip aperture control
+
+=== SLIDE 6 ===
+Human Grasping Without Conscious Effort
+Actual grasping sequence (overhead camera view)
+① Initial Closed
+② Opening
+③ Wide Open
+④ Closing to Grasp
+1
+Unconscious Grip Aperture Control
+Humans unconsciously adjust their grip aperture Control across different object sizes, distances, 
+and movement speeds. [6–8]
+2
+Adjustment to object size
+Larger objects generally lead to a larger
+maximum grip aperture.
+3
+Distance and Speed Adaptation
+Movement speed and hand–object distance influence the timing of finger closure.
+Typical Changes in Grip Aperture
+Schematic
+
+=== SLIDE 7 ===
+Prosthetic hand Control (future)
+Proposed Approach
+
+Overhead Camera
+Distance (l) · Velocity (v) · Object Size (s)
+
+Observe the hand and object
+
+Internal model in the brain
+(automatic)
+
+Fingers open and close
+
+
+Regression Model
+
+Predicted Grip Aperture (d)
+
+Proposed
+Human
+
+=== SLIDE 8 ===
+Proposed Approach
+
+Observe the hand and object
+
+Internal model in the brain
+(automatic)
+
+Fingers open and close
+Overhead Camera
+Distance (l) · Velocity (v) · Object Size (s)
+
+
+Regression Model
+
+Predicted Grip Aperture (d)
+
+Prosthetic hand Control (future)
+
+Proposed
+Human
+
+Glasses
+Head
+Hand-mounted
+
+=== SLIDE 9 ===
+Proposed Approach
+
+=== SLIDE 10 ===
+Research Question
+Can unconscious grip aperture control be modeled from hand–object motion observed by an overhead camera
+1
+Distance–Aperture Relationship
+How does grip aperture
+vary with hand–object
+distance?
+2
+Which Model Is Effective
+Which model best predicts grip aperture?
+3
+Real-Time Feasibility
+Can the model predict grip aperture in real time?
+
+=== SLIDE 11 ===
+Feature Extraction and Prediction Flow
+Model
+l, v, s →	 
+Overhead Camera
+ 30 FPS
+Feature 
+Extraction
+l
+v
+s
+l
+Hand–object distance
+Distance from the index-finger base to the object center
+v
+Velocity
+Calculated from hand object distance and frame timestamps 
+s
+Object size
+Side length of the cube (20, 30, or 40 mm)
+d
+Grip aperture
+Distance between the tips of the thumb and index finger
+
+ 
+Model（l, v, s →     ）
+
+ 
+
+=== SLIDE 12 ===
+Experimental Setup
+Overhead Camera
+Target Object
+Recording conditions
+Camera recording
+30 fps
+Cube side lengths
+20, 30 and 40 mm
+Initial hand-object distance
+250–350 mm
+Trial duration
+1–3 s
+Planar grasping recorded from above
+
+=== SLIDE 13 ===
+Experimental Setup and Feature Extraction
+250-350 mm
+Target Object
+Overhead Camera
+900 mm
+Experimental setup
+Feature extraction
+
+=== SLIDE 14 ===
+Trial Procedure
+
+30 FPS
+Recording
+20/30/40 mm
+Cube size
+250-350 mm
+Initial distance
+30 FPS
+Trial duration
+
+=== SLIDE 15 ===
+Models
+Function Approximation
+Current frame
+MLP
+Last 5 frames
+LSTM
+Full history
+l_t, v_t, s
+Cubic B-spline
+d̂ = f(l, v, s)
+10 basis functions + size interaction
+d̂_t [mm]
+⋮
+32 (ReLU)
+⋮
+32 (ReLU)
+d̂_t [mm]
+LSTM
+l_0, v_0, s
+LSTM
+l_1, v_1, s
+…
+LSTM
+l_t, v_t, s
+1 layer, 32 units. Carry h and c forward
+Linear
+d̂_t [mm]
+l_t = L_t/L_0     s = cube size (20, 30 or 40 mm)      v_t = slope(L_{t−4:t}, T_{t−4:t})     d = grip aperture (mm)
+l_t−4
+l_t−3
+l_t−2
+l_t−1
+
+l_t
+v_t
+s
+
+=== SLIDE 16 ===
+Participant 1
+Participant 2
+Dataset
+Distribution : covers durations of 1–3 s distances of 250–350 mm
+Relationship : grip aperture shows a consistent pattern with hand–object distance
+每位参与者Partten不同，但都独自形成partten
+Trial Distribution
+Distance-Aperture Relationship
+
+=== SLIDE 17 ===
+Examples from the Dataset
+
+20 mm
+Initial distance 301.2 mm 丨Duration 1.80 s
+30 mm
+Initial distance 270.4 mm 丨Duration 2.43 s
+40 mm
+Initial distance 346.5 mm 丨Duration 2.94 s
+Distance–aperture curves across different object sizes, initial hand positions, and velocity.
+From participant 1
+
+=== SLIDE 18 ===
+Real-Time Experiment
+Experiment Conditions
+Cube size
+20 / 30 /40 mm
+Initial  distance
+≈ 250 ~  300 ~ 350 mm
+Grasp duration
+≈ 1 ~ 2 ~ 3 s
+81 trials
+27 conditions × 3 trials per condition
+Model Comparison  
+Function Approximation     /     MLP (5 frames)     /     LSTM (full history)
+All three models predict grip aperture simultaneously during each trial.
+Evaluation  
+
+MAE
+
+RMSE
+
+R²
+Trials conducted in random order
+
+=== SLIDE 19 ===
+Real-Time Examples
+
+=== SLIDE 20 ===
+Real-Time Prediction Performance
+All models can predict grip aperture in real time.
+LSTM achieved the lowest RMSE and NRMSE and the highest R²
+n = 2 participants | Bar height: mean of participant means | Error bars: sample SD across participants
+Offline evaluation (5-fold cross-validation) showed the same ranking.
+
+=== SLIDE 21 ===
+Detailed Prediction by Cube Size
+Cube size
+Model
+RMSE [mm]
+NRMSE [%]
+R²
+20mm
+Function Approximation
+7.01 ± 4.11
+7.83 ± 2.11
+0.859 ± 0.040
+
+MLP (5 Frame)
+5.66 ± 2.55
+6.49 ± 0.75
+0.892 ± 0.061
+
+LSTM (Full)
+5.21 ± 2.29
+5.98 ± 0.62
+0.907 ± 0.052
+30mm
+Function Approximation
+5.92 ± 2.43
+6.84 ± 0.49
+0.910 ± 0.027
+
+MLP (5 Frame)
+5.86 ± 2.75
+6.69 ± 0.92
+0.915 ± 0.015
+
+LSTM (Full)
+4.93 ± 2.22
+5.66 ± 0.65
+0.939 ± 0.013
+40mm
+Function Approximation
+7.07 ± 2.29
+8.29 ± 0.17
+0.898 ± 0.021
+
+MLP (5 Frame)
+6.73 ± 2.52
+7.82 ± 0.26
+0.911 ± 0.007
+
+LSTM (Full)
+6.12 ± 1.76
+7.23 ± 0.42
+0.921 ± 0.022
+
+
+=== SLIDE 22 ===
+Delay
+17.362 ms
+Mean measured processing time per frame
+Processing times < 33ms
+That show feasibility for real-time estimation.
+
+=== SLIDE 23 ===
+Processing Time per Frame
+Time from receiving a camera frame to obtaining the model output.
+Model
+Mean ± SD (ms)
+Maximum (ms)
+Frames
+Function Approximation
+16.773 ± 3.748
+73.255
+10,607
+MLP (5 Frame)
+16.915 ± 3.818
+74.224
+10,607
+LSTM (Full)
+17.152 ± 3.787
+74.346
+10,607
+Hardware: Intel Core i5-12450H CPU
+Camera capture and image transfer time are excluded
+
+=== SLIDE 24 ===
+Real-Time Estimation Demo
+
+▲  The marker represents the hand position          ▲  Virtual fingers show the predicted aperture.
+
+=== SLIDE 25 ===
+Summary And Future Work
+First Step
+Second Step
+Current
+Future
+Summary
+Vision-based models predicted grip aperture. LSTM achieved the lowest average prediction error in both participants.
+Current Scope
+Offline and real-time evaluation of grasping in two participants
+Future Work
+Offline evaluation of grasps from one participant.
+Run the estimation in real time
+Test generalization across participants
+Use the estimated grip aperture to control a robotic hand
+
+
+=== SLIDE 26 ===
+References
+[1] McDonald C L, Westcott-McCoy S, Weaver M R, et al. Global prevalence of traumatic non-fatal limb amputation[J]. Prosthetics and orthotics international, 2021, 45(2): 105-114.
+
+[2] Salminger, S., Stino, H., Pichler, L. H., Gstoettner, C., Sturma, A., Mayer, J. A., ... & Aszmann, O. C. (2022). Current rates of prosthetic usage in upper-limb amputees–have innovations had an impact on device acceptance?. Disability and rehabilitation, 44(14), 3708-3713.
+
+[3] Lalle A, Migliore S, Stevenson J, et al. Multigesture Electromyographic Control Complexity in Upper Limb Prostheses Actuated via Single Sensor Input Contraction Magnitude: Qualitative Study for Evaluating Performance and Cognitive Load[J]. JMIR Rehabilitation and Assistive Technologies, 2026, 13(1): e88528.
+
+[4] Trout M A, Mino F R, Olsen C D, et al. Shared human-machine control of an intelligent bionic hand improves grasping and decreases cognitive burden for transradial amputees[J]. Nature Communications, 2025, 16(1): 10418.
+
+[4] Thomas, N., Miller, A. J., Ayaz, H., & Brown, J. D. (2023). Haptic shared control improves neural efficiency during myoelectric prosthesis use. Scientific reports, 13(1), 484.
+
+[5] Jeannerod M. The timing of natural prehension movements[J]. Journal of motor behavior, 1984, 16(3): 235-254.
+
+[6] Smeets J B J, Brenner E. A new view on grasping[J]. Motor control, 1999, 3(3): 237-271.
+
+[7] Goodale M A, Milner A D, Jakobson L S, et al. A neurological dissociation between perceiving objects and grasping them[J]. Nature, 1991, 349(6305): 154-156.
+
+[8] Rand M K, Squire L M, Stelmach G E. Effect of speed manipulation on the control of aperture closure during reach-to-grasp movements[J]. Experimental Brain Research, 2006, 174(1): 74-85.
+
+=== SLIDE 27 ===
+References
+[9] Marković M, Došen S, Cipriani C, et al. Stereovision and augmented reality for closed-loop control of grasping in hand prostheses[J]. J. Neural Engineering, 2014, 11(4): 046001.
+
+[10] Markovic M, Dosen S, Popovic D, et al. Sensor fusion and computer vision for context-aware control of a multi degree-of-freedom prosthesis[J]. Journal of neural engineering, 2015, 12(6): 066022.
+
+[11] Wang S, Zheng J, Huang Z, et al. Integrating computer vision to prosthetic hand control with sEMG: Preliminary results in grasp classification[J]. Frontiers in Robotics and AI, 2022, 9: 948238.
+
+[12] Ghazaei G, Alameer A, Degenaar P, et al. Deep learning-based artificial vision for grasp classification in myoelectric hands[J]. Journal of neural engineering, 2017, 14(3): 036025.
+
+[13] Vasile F, Maiettini E, Pasquale G, et al. Continuous wrist control on the hannes prosthesis: A vision-based shared autonomy framework[C]//2025 IEEE International Conference on Robotics and Automation (ICRA). IEEE, 2025: 15107-15113.
+
+[14] He Y, Shima R, Fukuda O, et al. Development of distributed control system for vision-based myoelectric prosthetic hand[J]. IEEE Access, 2019, 7: 54542-54549.
+
+[15] Liangsorn N, Tretriluxana S. Evaluating Marker-Based and Markerless Motion Capture Systems in Reach-to-Grasp Task[C]//2024 16th Biomedical Engineering International Conference (BMEiCON). IEEE, 2024: 1-4.
+
+=== SLIDE 28 ===
+Offline Prediction Performance
+
+MAE [mm]
+RMSE [mm]
+R²
+Function Approximation
+4.26 ± 2.22
+5.49 ± 2.86
+0.928 ± 0.063
+MLP (5 Frame)
+3.76 ± 1.97
+5.09 ± 2.67
+0.936 ± 0.061
+LSTM (Full)
+3.22 ± 1.60
+4.25 ± 2.11
+0.950 ± 0.058
+5-fold cross-validation 丨 n = 2
+
+=== SLIDE 29 ===
+Detailed Prediction by Cube Size
+Cube size
+Model
+MAE [mm]
+RMSE [mm]
+R²
+20mm
+Function Approximation
+4.37 ± 2.46
+5.61 ± 3.11
+0.904 ± 0.088
+
+MLP (5 Frame)
+3.86 ± 2.22
+5.08 ± 2.85
+0.916 ± 0.088
+
+LSTM (Full)
+3.19 ± 1.88
+4.14 ± 2.39
+0.934 ± 0.086
+30mm
+Function Approximation
+4.30 ± 2.21
+5.55 ± 2.87
+0.929 ± 0.043
+
+MLP (5 Frame)
+3.75 ± 1.98
+5.16 ± 2.75
+0.938 ± 0.042
+
+LSTM (Full)
+3.25 ± 1.53
+4.33 ± 2.08
+0.951 ± 0.038
+40mm
+Function Approximation
+4.09 ± 1.94
+5.30 ± 2.57
+0.951 ± 0.032
+
+MLP (5 Frame)
+3.68 ± 1.68
+5.02 ± 2.39
+0.956 ± 0.030
+
+LSTM (Full)
+3.23 ± 1.35
+4.27 ± 1.83
+0.965 ± 0.027
+n = 2
+
+=== SLIDE 30 ===
+Participant 1
+Participant 2
+The models capture the trend in grip aperture across hand-object distance, velocity, object size.
+LSTM Full achieved the lowest error, History information can improves the fit.
+However, peak grip aperture varies across trials, and these inputs alone may not fully explain this variation.
+Prediction Examples
+Analysis：
+
+=== SLIDE 31 ===
+Prediction With and Without Velocity
+Adding velocity as an input improved prediction performance across all three models
+ Function approximation showed the largest reduction
+5.05 → 4.26
+MAE
+-15.7%
+6.44 → 5.49
+RMSE
+-14.9%
+0.902 → 0.928
++0.026
+R²
+velocity gave the function approximation model information about recent motion
