@@ -1,3 +1,18 @@
+1.大家好，我是D，我的研究是 Modeling Unconscious Grip Aperture Control from an Overhead Camera: Toward Semi-Autonomous Prosthetic Hands
+
+2.世界上大致有...人患有残疾，义手的目标失去还原人手功能，但现在义手的弃置率为44%，这是因为控制负担很重，需要有效控制
+
 3.
 当前的义手的主流控制方法中，EMG-only Control的控制，仅凭肌电信号难以控制假肢的多种功能。而结合视觉与肌电的控制方法，也没能提供连续的抓握开合的精细、连续调整。而当前的假肢手仍依赖使用者有意识发出的指令，或工程师设计的规则
 尚无假肢手能够复现人类在自然抓握中使用的无意识抓握开口控制
+
+4.而在自然抓取中，人是下意识的自然地根据物体大小，距离和速度来抓取物体。
+
+5.所以我们设想，是否可以还原人自然抓取的这一过程
+
+6.此研究的研究问题是...
+
+7.这是系统的特征提取和预测流程，利用一台俯视的web camera，进行特征提取。
+
+On slide 15, what do you think causes the variation in peak aperture between trials?
+抓取模式不是每次都都相同，特别是体现在peak aperture上，可能之后需要补充相关文献去解释这个现象
