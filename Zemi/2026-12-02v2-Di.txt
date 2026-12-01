@@ -1,18 +1,79 @@
 1.大家好，我是D，我的研究是 Modeling Unconscious Grip Aperture Control from an Overhead Camera: Toward Semi-Autonomous Prosthetic Hands
 
-2.世界上大致有...人患有残疾，义手的目标失去还原人手功能，但现在义手的弃置率为44%，这是因为控制负担很重，需要有效控制
+2.世界上大致有...人患有残疾，义手的目标失去还原人手功能，但现在义手的弃置率为44%，这是因为当前义手控制负担很重，需要有效控制
+the one reseon is current prosthetic hands controlling requires a high cognitive load.
+
 
 3.
-当前的义手的主流控制方法中，EMG-only Control的控制，仅凭肌电信号难以控制假肢的多种功能。而结合视觉与肌电的控制方法，也没能提供连续的抓握开合的精细、连续调整。而当前的假肢手仍依赖使用者有意识发出的指令，或工程师设计的规则
-尚无假肢手能够复现人类在自然抓握中使用的无意识抓握开口控制
+首先是仅使用肌电信号的控制, 它们主要依靠肌电信号提供控制指令，但是Controlling many functions with EMG signals alone is difficult。
+其次，研究者将视觉与肌电结合，利用摄像头辅助抓握，不过，这些研究中都Not provide continuous grip aperture adjustment.
+此外，这些系统仍需要使用者主动发出指令，或进行有意识的观察和调整。
+因此，所以本研究关注的研究空白是是No prosthetic hand reproduces the unconscious grip aperture control that humans use in natural grasping.
+
 
 4.而在自然抓取中，人是下意识的自然地根据物体大小，距离和速度来抓取物体。
+In contrast, humans adjust their grip aperture unconsciously and smoothly, regardless of object size, distance and speed.
 
 5.所以我们设想，是否可以还原人自然抓取的这一过程
 
 6.此研究的研究问题是...
+为了回答这个问题，我们从三个方面展开研究。
+关于Distance–Aperture RelationshipHow does grip aperture
+vary with hand–object
+distance?
+，和Which model best predicts grip aperture?，和Can the model predict grip aperture in real time?
 
-7.这是系统的特征提取和预测流程，利用一台俯视的web camera，进行特征提取。
+7.这是我们搭建的实验装置，摄像头固定在距离实验平面约 900 mm 的位置，从俯视角s收集抓取动作，手与物体的距离设置在物体正前方的约 250 到 350 mm 之间。
+这是提取的视觉信息，食指根部到物体中心的距离定义为手与物体的距离 L，图中是橙色线，拇指尖与食指尖之间的距离，定义为抓握开口 d，蓝色线表示。速度由最近的5帧距离计算，物体尺寸用方块边长代表。
+这是流程图，从摄像头图像中提取特征，再将三个变量，输入模型，得到预测的抓握开口 d̂。
+
+8.
+这是一次单次抓取的演示流程。一个试次，从静止到抓取住cube，记录采用30FPS，CUBE种类有三种size，初始位置在250mm-350之间，Trial duration在1-s之间
+
+9.这是研究中使用的三个模型，输入为归一化距离、近5帧计算的速度和物体尺寸，输出为预测开口值。
+近似函数，使用当前的距离、速度和尺寸，通过三次 B 样条拟合这些特征与抓握开口之间的关系。
+MLP，输入近5帧的距离值，和速度和物体尺寸，通过两个 32 单元的隐藏层，进行预测
+LSTM，接收的是当前距离、速度和尺寸，同时更新并传递隐藏状态和记忆状态，这些状态包含此前运动的信息。
+这三个模型的一个主要的区别就是，利用历史信息的方式不同。
+in this study we use these three models . The inputs are normalized distance, velocity calculated over the most recent five frames, and object size. The output is the predicted grip aperture.
+
+10.
+每个参与者最终收集600组试次，作为一组数据集。这是数据的分布图，数据在条件区间中都有分布。
+这是距离与抓握开口的曲线图，可以看到参与者各自的抓取都呈现出一些pattern，而不同参与者之间又不完全相似。
+
+11.这是从participant1中选出了3组数据，不同尺寸，不同速度，不同距离的演示动画，同步展示抓取的过程，和曲线的变化。
+
+12.
+为了验证模型能力，我们进行了实时实验...，不同尺寸，不同距离，不同时间进行3次。
+All three models predict grip aperture simultaneously during each trial.
+评价的指标为....
+
+13.
+这是实时实验中具体的几个例子，在这儿演示视频中，左侧是摄像头的画面，右侧黑色是原曲线，彩色线是模型的预测曲线。
+可以看到，三个模型总体上能够跟随开口先增大、再减小的变化，但在一些阶段仍有偏差。
+
+14.
+这里展示了，当前两名参与者下的整体误差表现。从左到右分别是 RMSE、NRMSE 和 R²。蓝色和橙色的点表示两名参与者各自的平均结果；浅绿色柱表示两个参与者均值的平均，误差棒表示参与者之间的标准差。
+可以看到三个模型平均归一化误差只有约为 6%–8%。R2在大约0.9附近，可以说明模型能较好地跟随变化 in real time。其中LSTM表现最好，这表明了History information can improves the fit.
+此外，Offline evaluation (5-fold cross-validation) showed the same ranking.
+
+15.
+这是更详细的数据结果，也符合规律。
+在 20、30 和 40 mm 三种尺寸下，LSTM 都取得了最好的表现。
+当前只有两位参与者，随着参与者增加，可以观察到三种不同方块种类也会呈现出某种规律
+
+16.
+同时我们还评估了每帧画面的处理时间，包含手与物体的检测与模型推理时间。使用的PYthon计时器，在Intel i5 cpu运行。
+在图表中，蓝色部分是手与物体的检测耗时，占据大头，为16毫秒。橙色部分为模型推理耗时。
+LSTM推理最慢，其中一个原因是他的计算最为复杂。但当前的处理时间小于33ms是满足实时要求的条件之一。但这不是总的消耗时间，之后会统计更全面的滞后时间。
+
+17.
+我们利用俯视摄像头提取手与物体的运动特征，对抓握开口进行预测，并比较了函数近似、MLP 和 LSTM 三个模型。在两名参与者的评价中，LSTM 都取得了最低的平均预测误差。
+
+目前，我们已经完成两名参与者的数据集收集，建模和实时评价。
+
+下一步，我们将增加更多的参与者，验证模型。更长期的目标，是将预测的抓握开口用于机器人手或假肢手的开合控制。
+
 
 On slide 15, what do you think causes the variation in peak aperture between trials?
 抓取模式不是每次都都相同，特别是体现在peak aperture上，可能之后需要补充相关文献去解释这个现象
