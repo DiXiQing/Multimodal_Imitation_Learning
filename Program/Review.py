@@ -10,7 +10,7 @@ os.environ.setdefault('MPLCONFIGDIR',str(Path(__file__).parent/'.mplconfig'))
 import numpy as np
 from matplotlib.figure import Figure
 
-DATA_ROOT = r'C:\MineApp\Code\Multimodal_Imitation_Learning\Data\1101_D\40mm'
+DATA_ROOT = r'C:\MineApp\Code\Multimodal_Imitation_Learning\Data\1205_Collected\4'
 
 
 def read_trials(base, distance_mode=None):
@@ -21,12 +21,14 @@ def read_trials(base, distance_mode=None):
     if group_file.is_file():
         with group_file.open(encoding='utf-8-sig',newline='') as f:
             recording_map={r['trial']:r['recording'] for r in csv.DictReader(f)}
+    standalone = (base/'camera.csv').is_file() or (base/'predictions.csv').is_file()
     for home,group in [(base,'usable'),(base/'backup','reserve')]:
         if not home.is_dir():continue
-        for folder in sorted(home.iterdir()):
-            if not folder.is_dir() or not re.fullmatch(r'(?:\d{8}_\d{6}|grasp_\d+)',folder.name):continue
-            path=folder/'camera.csv'
-            if not path.is_file() or not (folder/'segment.json').is_file():continue
+        for folder in ([base] if standalone and home==base else sorted(home.iterdir())):
+            if not folder.is_dir() or (folder!=base and not re.fullmatch(r'(?:\d{8}_\d{6}|grasp_\d+|trial_\d{8}_\d{6}_\d+)',folder.name)):continue
+            realtime=(folder/'predictions.csv').is_file()
+            path=folder/('predictions.csv' if realtime else 'camera.csv')
+            if not path.is_file() or (not realtime and not (folder/'segment.json').is_file()):continue
             settings=json.loads((folder/'settings.json').read_text(encoding='utf-8-sig'))
             scale=(settings.get('pixel_calibration') or {}).get('mm_per_px')
             if scale is None or not np.isfinite(float(scale)) or float(scale)<=0:
@@ -34,6 +36,7 @@ def read_trials(base, distance_mode=None):
             with path.open(encoding='utf-8-sig',newline='') as f:rows=list(csv.DictReader(f))
             if not rows:raise ValueError(f'{folder.name}: empty CSV')
             required=['index_mcp_object_distance_mm','finger_width_mm','frame','t_camera','valid','index_mcp_distance_valid']
+            if realtime:required.remove('index_mcp_distance_valid')
             if any(k not in rows[0] for k in required):raise ValueError(f'{folder.name}: missing required mm/detection/timestamp columns')
             def values(key):
                 result=[]
@@ -44,8 +47,9 @@ def read_trials(base, distance_mode=None):
             d,a,frame,t=map(values,('index_mcp_object_distance_mm','finger_width_mm','frame','t_camera'))
             if not np.isfinite(t).all() or np.any(np.diff(t)<=0):raise ValueError(f'{folder.name}: invalid camera timestamps')
             if not np.isfinite(frame).all() or np.any(np.diff(frame)<=0):raise ValueError(f'{folder.name}: invalid source frame IDs')
-            valid=np.array([r['valid']=='1' and r['index_mcp_distance_valid']=='1' for r in rows])&np.isfinite(d)&np.isfinite(a)
-            if not valid[0] or d[0]<=0:raise ValueError(f'{folder.name}: first frame cannot define initial distance')
+            valid=np.array([str(r['valid']).lower() in ('1','true') and (realtime or str(r.get('index_mcp_distance_valid','')).lower() in ('1','true')) for r in rows])&np.isfinite(d)&np.isfinite(a)
+            initial=float(rows[0].get('initial_distance_mm','nan')) if realtime else float(d[0])
+            if not np.isfinite(initial) or initial<=0 or (not realtime and not valid[0]):raise ValueError(f'{folder.name}: cannot define initial distance')
             # Read finger_width_mm directly; manually corrected targets need not equal px * scale.
             for mm,px in [('index_mcp_object_distance_mm','index_mcp_object_distance')]:
                 if px in rows[0]:
@@ -55,7 +59,7 @@ def read_trials(base, distance_mode=None):
                 expected=np.hypot(values('index_mcp_x')-values('object_x'),values('index_mcp_y')-values('object_y'))*float(scale)
                 mask=np.isfinite(expected)&np.isfinite(d)
                 if not np.allclose(expected[mask],d[mask],rtol=1e-5,atol=1e-4):raise ValueError(f'{folder.name}: input is not index MCP Euclidean distance')
-            initial=float(d[0]);d=d.copy();a=a.copy();d[~valid]=np.nan;a[~valid]=np.nan
+            d=d.copy();a=a.copy();d[~valid]=np.nan;a[~valid]=np.nan
             # Insert display-only gaps; original samples and measurements stay intact.
             gaps=np.flatnonzero((np.diff(frame)!=1)|(np.diff(t)>.1))+1
             def display(v):return np.insert(v,gaps,np.nan)
@@ -188,6 +192,14 @@ def open_selector(base,trials,output,dpi):
         names=', '.join(trials[i]['label'] for i in sorted(selected))
         selection_text.set(f'当前选中：{names}' if selected else '当前选中：无')
         status.set('有未保存分类' if groups!=saved else '分类已保存')
+    base_line_colors={line:line.get_color() for line,i in lines}
+    def style_selection():
+        for line,i in lines:
+            active=i in selected
+            line.set_color("#E64B35" if active else base_line_colors[line])
+            line.set_linewidth(3.2 if active else 1.1)
+            line.set_alpha(1 if active else (.45 if not selected else .10))
+            line.set_zorder(10 if active else 2)
     def redraw():
         for key,box in boxes.items():
             box.delete(0,'end');ids[key]=[i for i in groups if groups[i]==key]
@@ -197,8 +209,7 @@ def open_selector(base,trials,output,dpi):
                 if i in selected:box.selection_set(position)
         for line,i in lines:
             line.set_visible(view.get()=='all' or groups[i]==view.get())
-            line.set_linewidth(2.8 if i in selected else 1.1)
-            line.set_alpha(1 if i in selected else (.45 if not selected else .10))
+        style_selection()
         for ax in axes:ax.relim(visible_only=True);ax.autoscale_view()
         axes[0].set_title(f'{sum(view.get()=="all" or g==view.get() for g in groups.values())} trials | raw measurements')
         canvas.draw_idle();update_status()
@@ -208,7 +219,7 @@ def open_selector(base,trials,output,dpi):
         selected.clear();selected.update(chosen)
         for other,box in boxes.items():
             if other!=key:box.selection_clear(0,'end')
-        for line,i in lines:line.set_linewidth(2.8 if i in selected else 1.1);line.set_alpha(1 if i in selected else (.45 if not selected else .10))
+        style_selection()
         canvas.draw_idle();update_status()
     def click(event):
         if event.button!=1 or event.inaxes is None or toolbar.mode:return
@@ -253,7 +264,8 @@ def open_selector(base,trials,output,dpi):
     def open_video():
         import os
         if len(selected)!=1:messagebox.showinfo('选择一组','请先只选择一组实验。',parent=root);return
-        p=trials[next(iter(selected))]['path']/'grasp_video.mp4'
+        folder=trials[next(iter(selected))]['path']
+        p=next((folder/name for name in ('grasp_video.mp4','synchronized_demo.mp4','annotated_video.mp4','raw_video.mp4') if (folder/name).is_file()),folder/'grasp_video.mp4')
         if p.is_file():os.startfile(str(p))
         else:messagebox.showerror('视频不存在',str(p),parent=root)
     ttk.Button(actions,text='打开选中实验视频',command=open_video).grid(row=2,column=1,sticky='ew',padx=3,pady=3)

@@ -1,0 +1,44 @@
+{
+  "suspicious_segments": [
+    {
+      "segment": 1,
+      "start_row": 2,
+      "end_row": 22,
+      "onset_row": 2,
+      "peak_row": 2,
+      "closure_confirmed_row": 12,
+      "near_rows": [
+        2,
+        29
+      ],
+      "source_start_frame": 2,
+      "source_end_frame": 22,
+      "frames": 21,
+      "pre_action_frames": 0,
+      "post_closure_frames": 10,
+      "duration_s": 0.6720454692840576,
+      "distance_column": "index_mcp_object_distance_mm",
+      "aperture_column": "finger_width_mm",
+      "unit": "mm",
+      "mm_per_px": 1.2,
+      "review_flags": [
+        "Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review",
+        "No confirmed distant closed rest before action",
+        "Pre-action 10-frame rest not confirmed; retained for review",
+        "Insufficient pre-action margin"
+      ],
+      "trial_name": "20261205_112957",
+      "relative_folder": "review_segments/20261205_112957"
+    }
+  ],
+  "missing_intervals": [
+    {
+      "start_row": 1,
+      "end_row": 1,
+      "source_start_frame": "1",
+      "source_end_frame": "1",
+      "frames": 1
+    }
+  ],
+  "near_candidate_count": 3
+}

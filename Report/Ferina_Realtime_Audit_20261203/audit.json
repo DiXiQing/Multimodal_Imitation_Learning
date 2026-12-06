@@ -1,0 +1,3554 @@
+{
+  "summary": {
+    "session": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\Ferina_Realtime\\three_model_live_20261203_143434_370846",
+    "trials": 74,
+    "groups": {
+      "20": 72,
+      "30": 0,
+      "40": 2
+    },
+    "errors": 0,
+    "warnings": 7,
+    "total_rows": 7434,
+    "no_predictions": [],
+    "below90_detection": [
+      {
+        "trial": "trial_20261203_143504_336704",
+        "percent": 37.1
+      },
+      {
+        "trial": "trial_20261203_143519_463971",
+        "percent": 56.7
+      },
+      {
+        "trial": "trial_20261203_143844_990461",
+        "percent": 73.6
+      },
+      {
+        "trial": "trial_20261203_143906_751467",
+        "percent": 77.5
+      }
+    ],
+    "below80_prediction": [
+      {
+        "trial": "trial_20261203_143504_336704",
+        "percent": 0.6
+      },
+      {
+        "trial": "trial_20261203_143519_463971",
+        "percent": 13.4
+      },
+      {
+        "trial": "trial_20261203_143844_990461",
+        "percent": 69.2
+      },
+      {
+        "trial": "trial_20261203_143906_751467",
+        "percent": 70.8
+      },
+      {
+        "trial": "trial_20261203_144805_880527",
+        "percent": 76.3
+      }
+    ],
+    "missing_or_corrupt": []
+  },
+  "trials": [
+    {
+      "trial": "trial_20261203_143449_071700",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 257,
+      "duration_s": 8.791551351547241,
+      "observed_fps": 29.118865347348063,
+      "valid_frames": 257,
+      "prediction_frames": 253,
+      "valid_percent": 100.0,
+      "prediction_percent": 98.44357976653697,
+      "eligible_frames": 253,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 47.11151123046875,
+      "aperture_min": 1.8925593075269378,
+      "aperture_max": 109.90788970495991,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 257,
+          "expected_rows": 257,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 257799
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 257,
+          "expected_rows": 257,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 1486610
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 257,
+          "expected_rows": 257,
+          "fps": 29.119,
+          "width": 1452,
+          "height": 380,
+          "bytes": 2734062
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_143504_336704",
+      "errors": [],
+      "warnings": [
+        "detection coverage below 90%",
+        "prediction coverage below 80%"
+      ],
+      "size_mm": 20,
+      "rows": 159,
+      "duration_s": 5.3865065574646,
+      "observed_fps": 29.33255502697648,
+      "valid_frames": 59,
+      "prediction_frames": 1,
+      "valid_percent": 37.10691823899371,
+      "prediction_percent": 0.628930817610063,
+      "eligible_frames": 1,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 47.5010871887207,
+      "aperture_min": 4.398207189955271,
+      "aperture_max": 23.49778727492423,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 159,
+          "expected_rows": 159,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 111807
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 159,
+          "expected_rows": 159,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 825611
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 159,
+          "expected_rows": 159,
+          "fps": 29.333,
+          "width": 1452,
+          "height": 380,
+          "bytes": 1012771
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_143519_463971",
+      "errors": [],
+      "warnings": [
+        "detection coverage below 90%",
+        "prediction coverage below 80%"
+      ],
+      "size_mm": 20,
+      "rows": 97,
+      "duration_s": 3.2846415042877197,
+      "observed_fps": 29.226933860113228,
+      "valid_frames": 55,
+      "prediction_frames": 13,
+      "valid_percent": 56.70103092783505,
+      "prediction_percent": 13.402061855670103,
+      "eligible_frames": 13,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 48.99859428405762,
+      "aperture_min": 4.569574974751345,
+      "aperture_max": 29.89483259862344,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 97,
+          "expected_rows": 97,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 72193
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 97,
+          "expected_rows": 97,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 518950
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 97,
+          "expected_rows": 97,
+          "fps": 29.227,
+          "width": 1452,
+          "height": 380,
+          "bytes": 675795
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_143820_542109",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 40,
+      "rows": 130,
+      "duration_s": 4.483827829360962,
+      "observed_fps": 28.770060963376725,
+      "valid_frames": 130,
+      "prediction_frames": 126,
+      "valid_percent": 100.0,
+      "prediction_percent": 96.92307692307692,
+      "eligible_frames": 126,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 63.649654388427734,
+      "aperture_min": 4.678090411593684,
+      "aperture_max": 106.4233969599401,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 130,
+          "expected_rows": 130,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 132424
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 130,
+          "expected_rows": 130,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 749572
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 130,
+          "expected_rows": 130,
+          "fps": 28.77,
+          "width": 1452,
+          "height": 380,
+          "bytes": 1171774
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_143831_682384",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 40,
+      "rows": 90,
+      "duration_s": 3.042741060256958,
+      "observed_fps": 29.24994215330436,
+      "valid_frames": 90,
+      "prediction_frames": 86,
+      "valid_percent": 100.0,
+      "prediction_percent": 95.55555555555556,
+      "eligible_frames": 86,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 46.86880111694336,
+      "aperture_min": 6.306268692547946,
+      "aperture_max": 105.86702500833378,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 90,
+          "expected_rows": 90,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 98980
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 90,
+          "expected_rows": 90,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 517939
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 90,
+          "expected_rows": 90,
+          "fps": 29.25,
+          "width": 1452,
+          "height": 380,
+          "bytes": 865124
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_143844_990461",
+      "errors": [],
+      "warnings": [
+        "detection coverage below 90%",
+        "prediction coverage below 80%"
+      ],
+      "size_mm": 20,
+      "rows": 91,
+      "duration_s": 3.0752687454223633,
+      "observed_fps": 29.265734948845658,
+      "valid_frames": 67,
+      "prediction_frames": 63,
+      "valid_percent": 73.62637362637363,
+      "prediction_percent": 69.23076923076923,
+      "eligible_frames": 63,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 43.53904724121094,
+      "aperture_min": 6.180855342712829,
+      "aperture_max": 100.70716127932837,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 91,
+          "expected_rows": 91,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 94948
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 91,
+          "expected_rows": 91,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 519983
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 91,
+          "expected_rows": 91,
+          "fps": 29.266,
+          "width": 1452,
+          "height": 380,
+          "bytes": 811808
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_143857_722867",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 134,
+      "duration_s": 4.552205562591553,
+      "observed_fps": 29.21660680109613,
+      "valid_frames": 134,
+      "prediction_frames": 130,
+      "valid_percent": 100.0,
+      "prediction_percent": 97.01492537313433,
+      "eligible_frames": 130,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 43.99728775024414,
+      "aperture_min": 3.5357357497553803,
+      "aperture_max": 100.97840644337766,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 134,
+          "expected_rows": 134,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 147705
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 134,
+          "expected_rows": 134,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 922406
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 134,
+          "expected_rows": 134,
+          "fps": 29.217,
+          "width": 1452,
+          "height": 380,
+          "bytes": 1329977
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_143906_751467",
+      "errors": [],
+      "warnings": [
+        "detection coverage below 90%",
+        "prediction coverage below 80%"
+      ],
+      "size_mm": 20,
+      "rows": 89,
+      "duration_s": 3.0160648822784424,
+      "observed_fps": 29.17709115512186,
+      "valid_frames": 69,
+      "prediction_frames": 63,
+      "valid_percent": 77.52808988764045,
+      "prediction_percent": 70.78651685393258,
+      "eligible_frames": 63,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 43.02811622619629,
+      "aperture_min": 5.136729514167522,
+      "aperture_max": 104.56378605505857,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 89,
+          "expected_rows": 89,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 94796
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 89,
+          "expected_rows": 89,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 544127
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 89,
+          "expected_rows": 89,
+          "fps": 29.177,
+          "width": 1452,
+          "height": 380,
+          "bytes": 806576
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_143912_864860",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 112,
+      "duration_s": 3.8081154823303223,
+      "observed_fps": 29.14827570619658,
+      "valid_frames": 112,
+      "prediction_frames": 108,
+      "valid_percent": 100.0,
+      "prediction_percent": 96.42857142857143,
+      "eligible_frames": 108,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 47.52063751220703,
+      "aperture_min": 3.9524011559056733,
+      "aperture_max": 100.3748559444702,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 112,
+          "expected_rows": 112,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 120910
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 112,
+          "expected_rows": 112,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 667315
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 112,
+          "expected_rows": 112,
+          "fps": 29.148,
+          "width": 1452,
+          "height": 380,
+          "bytes": 1096987
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_143920_075095",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 81,
+      "duration_s": 2.744643449783325,
+      "observed_fps": 29.147684012040095,
+      "valid_frames": 81,
+      "prediction_frames": 77,
+      "valid_percent": 100.0,
+      "prediction_percent": 95.06172839506173,
+      "eligible_frames": 77,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 48.900604248046875,
+      "aperture_min": 5.658172743671854,
+      "aperture_max": 101.95526684198931,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 81,
+          "expected_rows": 81,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 88780
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 81,
+          "expected_rows": 81,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 490909
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 81,
+          "expected_rows": 81,
+          "fps": 29.148,
+          "width": 1452,
+          "height": 380,
+          "bytes": 778904
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144342_760132",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 185,
+      "duration_s": 6.29328989982605,
+      "observed_fps": 29.237489918442478,
+      "valid_frames": 185,
+      "prediction_frames": 181,
+      "valid_percent": 100.0,
+      "prediction_percent": 97.83783783783784,
+      "eligible_frames": 181,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 47.58882522583008,
+      "aperture_min": 6.7031010336642405,
+      "aperture_max": 44.5782312696931,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 185,
+          "expected_rows": 185,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 184987
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 185,
+          "expected_rows": 185,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 984583
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 185,
+          "expected_rows": 185,
+          "fps": 29.237,
+          "width": 1452,
+          "height": 380,
+          "bytes": 1430772
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144355_987358",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 170,
+      "duration_s": 5.79172682762146,
+      "observed_fps": 29.17955301241387,
+      "valid_frames": 170,
+      "prediction_frames": 166,
+      "valid_percent": 100.0,
+      "prediction_percent": 97.6470588235294,
+      "eligible_frames": 166,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 48.032522201538086,
+      "aperture_min": 8.01038387775736,
+      "aperture_max": 48.79797068712892,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 170,
+          "expected_rows": 170,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 178797
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 170,
+          "expected_rows": 170,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 919791
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 170,
+          "expected_rows": 170,
+          "fps": 29.18,
+          "width": 1452,
+          "height": 380,
+          "bytes": 1385203
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144410_848467",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 100,
+      "duration_s": 3.403217315673828,
+      "observed_fps": 29.0901199709012,
+      "valid_frames": 100,
+      "prediction_frames": 96,
+      "valid_percent": 100.0,
+      "prediction_percent": 96.0,
+      "eligible_frames": 96,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 46.996116638183594,
+      "aperture_min": 10.558795226061156,
+      "aperture_max": 58.20970688028328,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 100,
+          "expected_rows": 100,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 107874
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 100,
+          "expected_rows": 100,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 573709
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 100,
+          "expected_rows": 100,
+          "fps": 29.09,
+          "width": 1452,
+          "height": 380,
+          "bytes": 860086
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144419_178339",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 141,
+      "duration_s": 4.800300598144531,
+      "observed_fps": 29.164840229821117,
+      "valid_frames": 141,
+      "prediction_frames": 137,
+      "valid_percent": 100.0,
+      "prediction_percent": 97.16312056737588,
+      "eligible_frames": 137,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 44.95429992675781,
+      "aperture_min": 9.999065701929174,
+      "aperture_max": 50.900829615136416,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 141,
+          "expected_rows": 141,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 142925
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 141,
+          "expected_rows": 141,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 771859
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 141,
+          "expected_rows": 141,
+          "fps": 29.165,
+          "width": 1452,
+          "height": 380,
+          "bytes": 1139278
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144429_335735",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 110,
+      "duration_s": 3.7287302017211914,
+      "observed_fps": 29.23247167351645,
+      "valid_frames": 110,
+      "prediction_frames": 106,
+      "valid_percent": 100.0,
+      "prediction_percent": 96.36363636363636,
+      "eligible_frames": 106,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 48.09141159057617,
+      "aperture_min": 7.7934223525008886,
+      "aperture_max": 53.14335198194957,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 110,
+          "expected_rows": 110,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 117266
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 110,
+          "expected_rows": 110,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 614351
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 110,
+          "expected_rows": 110,
+          "fps": 29.232,
+          "width": 1452,
+          "height": 380,
+          "bytes": 935299
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144444_029172",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 82,
+      "duration_s": 2.776658535003662,
+      "observed_fps": 29.17175409899409,
+      "valid_frames": 82,
+      "prediction_frames": 78,
+      "valid_percent": 100.0,
+      "prediction_percent": 95.1219512195122,
+      "eligible_frames": 78,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 46.54121398925781,
+      "aperture_min": 6.288672748499633,
+      "aperture_max": 45.36067202174937,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 82,
+          "expected_rows": 82,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 94053
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 82,
+          "expected_rows": 82,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 485845
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 82,
+          "expected_rows": 82,
+          "fps": 29.172,
+          "width": 1452,
+          "height": 380,
+          "bytes": 668691
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144451_951765",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 92,
+      "duration_s": 3.1478447914123535,
+      "observed_fps": 28.908668003027792,
+      "valid_frames": 92,
+      "prediction_frames": 88,
+      "valid_percent": 100.0,
+      "prediction_percent": 95.65217391304348,
+      "eligible_frames": 88,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 63.96365165710449,
+      "aperture_min": 8.626603291554202,
+      "aperture_max": 41.153360761446265,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 92,
+          "expected_rows": 92,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 100884
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 92,
+          "expected_rows": 92,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 534486
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 92,
+          "expected_rows": 92,
+          "fps": 28.909,
+          "width": 1452,
+          "height": 380,
+          "bytes": 731388
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144518_239255",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 193,
+      "duration_s": 6.6149280071258545,
+      "observed_fps": 29.02525920057939,
+      "valid_frames": 193,
+      "prediction_frames": 189,
+      "valid_percent": 100.0,
+      "prediction_percent": 97.92746113989638,
+      "eligible_frames": 189,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 47.51920700073242,
+      "aperture_min": 7.715245060614169,
+      "aperture_max": 55.56730383640577,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 193,
+          "expected_rows": 193,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 175057
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 193,
+          "expected_rows": 193,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 1008046
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 193,
+          "expected_rows": 193,
+          "fps": 29.025,
+          "width": 1452,
+          "height": 380,
+          "bytes": 1406356
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144540_865337",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 187,
+      "duration_s": 6.367377042770386,
+      "observed_fps": 29.211400353806148,
+      "valid_frames": 187,
+      "prediction_frames": 183,
+      "valid_percent": 100.0,
+      "prediction_percent": 97.86096256684492,
+      "eligible_frames": 183,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 46.724557876586914,
+      "aperture_min": 5.968781758675129,
+      "aperture_max": 63.65337898148823,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 187,
+          "expected_rows": 187,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 174776
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 187,
+          "expected_rows": 187,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 969969
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 187,
+          "expected_rows": 187,
+          "fps": 29.211,
+          "width": 1452,
+          "height": 380,
+          "bytes": 1488883
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144554_286863",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 117,
+      "duration_s": 3.9649441242218018,
+      "observed_fps": 29.25640220031279,
+      "valid_frames": 117,
+      "prediction_frames": 113,
+      "valid_percent": 100.0,
+      "prediction_percent": 96.58119658119658,
+      "eligible_frames": 113,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 42.06442832946777,
+      "aperture_min": 5.891101710037093,
+      "aperture_max": 57.0064050233796,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 117,
+          "expected_rows": 117,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 129020
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 117,
+          "expected_rows": 117,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 706698
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 117,
+          "expected_rows": 117,
+          "fps": 29.256,
+          "width": 1452,
+          "height": 380,
+          "bytes": 1076527
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144610_964251",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 141,
+      "duration_s": 4.810403347015381,
+      "observed_fps": 29.103588597588832,
+      "valid_frames": 141,
+      "prediction_frames": 137,
+      "valid_percent": 100.0,
+      "prediction_percent": 97.16312056737588,
+      "eligible_frames": 137,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 47.057151794433594,
+      "aperture_min": 3.94317256043051,
+      "aperture_max": 56.46024779863949,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 141,
+          "expected_rows": 141,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 129810
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 141,
+          "expected_rows": 141,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 766952
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 141,
+          "expected_rows": 141,
+          "fps": 29.104,
+          "width": 1452,
+          "height": 380,
+          "bytes": 1097032
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144624_986945",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 85,
+      "duration_s": 2.869281768798828,
+      "observed_fps": 29.275619046352862,
+      "valid_frames": 85,
+      "prediction_frames": 81,
+      "valid_percent": 100.0,
+      "prediction_percent": 95.29411764705881,
+      "eligible_frames": 81,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 47.521352767944336,
+      "aperture_min": 7.58263126145381,
+      "aperture_max": 48.45075276348238,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 85,
+          "expected_rows": 85,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 91922
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 85,
+          "expected_rows": 85,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 491661
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 85,
+          "expected_rows": 85,
+          "fps": 29.276,
+          "width": 1452,
+          "height": 380,
+          "bytes": 723445
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144634_672224",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 109,
+      "duration_s": 3.6976542472839355,
+      "observed_fps": 29.20770650185317,
+      "valid_frames": 109,
+      "prediction_frames": 105,
+      "valid_percent": 100.0,
+      "prediction_percent": 96.3302752293578,
+      "eligible_frames": 105,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 43.02692413330078,
+      "aperture_min": 6.1125590757004105,
+      "aperture_max": 50.57259797142057,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 109,
+          "expected_rows": 109,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 110505
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 109,
+          "expected_rows": 109,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 602732
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 109,
+          "expected_rows": 109,
+          "fps": 29.208,
+          "width": 1452,
+          "height": 380,
+          "bytes": 887084
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144701_914527",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 85,
+      "duration_s": 2.8728418350219727,
+      "observed_fps": 29.239340285281504,
+      "valid_frames": 85,
+      "prediction_frames": 81,
+      "valid_percent": 100.0,
+      "prediction_percent": 95.29411764705881,
+      "eligible_frames": 81,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 48.00105094909668,
+      "aperture_min": 9.69327187194932,
+      "aperture_max": 53.64749630062686,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 85,
+          "expected_rows": 85,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 93423
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 85,
+          "expected_rows": 85,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 507092
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 85,
+          "expected_rows": 85,
+          "fps": 29.24,
+          "width": 1452,
+          "height": 380,
+          "bytes": 733244
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144709_562019",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 114,
+      "duration_s": 3.8792665004730225,
+      "observed_fps": 29.129218110233268,
+      "valid_frames": 114,
+      "prediction_frames": 110,
+      "valid_percent": 100.0,
+      "prediction_percent": 96.49122807017544,
+      "eligible_frames": 110,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 44.826507568359375,
+      "aperture_min": 8.016954189877953,
+      "aperture_max": 57.4085469442311,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 114,
+          "expected_rows": 114,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 119008
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 114,
+          "expected_rows": 114,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 641156
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 114,
+          "expected_rows": 114,
+          "fps": 29.13,
+          "width": 1452,
+          "height": 380,
+          "bytes": 911508
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144716_769143",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 86,
+      "duration_s": 2.912480592727661,
+      "observed_fps": 29.18474382704604,
+      "valid_frames": 86,
+      "prediction_frames": 82,
+      "valid_percent": 100.0,
+      "prediction_percent": 95.34883720930233,
+      "eligible_frames": 82,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 47.65892028808594,
+      "aperture_min": 7.2125352716981865,
+      "aperture_max": 69.63464290070254,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 86,
+          "expected_rows": 86,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 99011
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 86,
+          "expected_rows": 86,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 508251
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 86,
+          "expected_rows": 86,
+          "fps": 29.185,
+          "width": 1452,
+          "height": 380,
+          "bytes": 792121
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144724_022681",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 83,
+      "duration_s": 2.8023324012756348,
+      "observed_fps": 29.261339576516054,
+      "valid_frames": 83,
+      "prediction_frames": 79,
+      "valid_percent": 100.0,
+      "prediction_percent": 95.18072289156626,
+      "eligible_frames": 79,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 44.71731185913086,
+      "aperture_min": 9.58004840369609,
+      "aperture_max": 58.4251270125458,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 83,
+          "expected_rows": 83,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 93074
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 83,
+          "expected_rows": 83,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 486724
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 83,
+          "expected_rows": 83,
+          "fps": 29.261,
+          "width": 1452,
+          "height": 380,
+          "bytes": 704343
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144731_269181",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 88,
+      "duration_s": 2.9702494144439697,
+      "observed_fps": 29.290469540008775,
+      "valid_frames": 88,
+      "prediction_frames": 84,
+      "valid_percent": 100.0,
+      "prediction_percent": 95.45454545454545,
+      "eligible_frames": 84,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 38.9552116394043,
+      "aperture_min": 8.651609590178255,
+      "aperture_max": 63.14368281529373,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 88,
+          "expected_rows": 88,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 98462
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 88,
+          "expected_rows": 88,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 531475
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 88,
+          "expected_rows": 88,
+          "fps": 29.29,
+          "width": 1452,
+          "height": 380,
+          "bytes": 811021
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144738_274162",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 77,
+      "duration_s": 2.6011786460876465,
+      "observed_fps": 29.217524184395902,
+      "valid_frames": 77,
+      "prediction_frames": 73,
+      "valid_percent": 100.0,
+      "prediction_percent": 94.8051948051948,
+      "eligible_frames": 73,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 45.89128494262695,
+      "aperture_min": 7.886040125641461,
+      "aperture_max": 59.80502909635296,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 77,
+          "expected_rows": 77,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 86453
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 77,
+          "expected_rows": 77,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 449906
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 77,
+          "expected_rows": 77,
+          "fps": 29.218,
+          "width": 1452,
+          "height": 380,
+          "bytes": 681718
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144805_880527",
+      "errors": [],
+      "warnings": [
+        "prediction coverage below 80%"
+      ],
+      "size_mm": 20,
+      "rows": 97,
+      "duration_s": 3.316676139831543,
+      "observed_fps": 28.944640945520817,
+      "valid_frames": 91,
+      "prediction_frames": 74,
+      "valid_percent": 93.81443298969072,
+      "prediction_percent": 76.28865979381443,
+      "eligible_frames": 74,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 47.963857650756836,
+      "aperture_min": 6.487988154749739,
+      "aperture_max": 55.554397828841765,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 97,
+          "expected_rows": 97,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 99277
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 97,
+          "expected_rows": 97,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 564844
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 97,
+          "expected_rows": 97,
+          "fps": 28.945,
+          "width": 1452,
+          "height": 380,
+          "bytes": 824869
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144825_336215",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 143,
+      "duration_s": 4.85584831237793,
+      "observed_fps": 29.243088100184494,
+      "valid_frames": 143,
+      "prediction_frames": 139,
+      "valid_percent": 100.0,
+      "prediction_percent": 97.2027972027972,
+      "eligible_frames": 139,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 43.57504844665527,
+      "aperture_min": 7.782677780987317,
+      "aperture_max": 62.3784814086664,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 143,
+          "expected_rows": 143,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 140917
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 143,
+          "expected_rows": 143,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 774255
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 143,
+          "expected_rows": 143,
+          "fps": 29.243,
+          "width": 1452,
+          "height": 380,
+          "bytes": 1172532
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144835_332075",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 85,
+      "duration_s": 2.920579433441162,
+      "observed_fps": 28.761415984165616,
+      "valid_frames": 84,
+      "prediction_frames": 76,
+      "valid_percent": 98.82352941176471,
+      "prediction_percent": 89.41176470588236,
+      "eligible_frames": 76,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 54.286956787109375,
+      "aperture_min": 6.650932826452217,
+      "aperture_max": 52.741303038947386,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 85,
+          "expected_rows": 85,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 98544
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 85,
+          "expected_rows": 85,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 513612
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 85,
+          "expected_rows": 85,
+          "fps": 28.761,
+          "width": 1452,
+          "height": 380,
+          "bytes": 737845
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144846_230683",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 114,
+      "duration_s": 3.874549388885498,
+      "observed_fps": 29.164681788326384,
+      "valid_frames": 113,
+      "prediction_frames": 105,
+      "valid_percent": 99.12280701754386,
+      "prediction_percent": 92.10526315789474,
+      "eligible_frames": 105,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 47.21236228942871,
+      "aperture_min": 7.259310857075579,
+      "aperture_max": 65.0722461484959,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 114,
+          "expected_rows": 114,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 118377
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 114,
+          "expected_rows": 114,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 643468
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 114,
+          "expected_rows": 114,
+          "fps": 29.165,
+          "width": 1452,
+          "height": 380,
+          "bytes": 933469
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144902_664694",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 118,
+      "duration_s": 4.018580436706543,
+      "observed_fps": 29.114758766876445,
+      "valid_frames": 118,
+      "prediction_frames": 114,
+      "valid_percent": 100.0,
+      "prediction_percent": 96.61016949152543,
+      "eligible_frames": 114,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 48.51412773132324,
+      "aperture_min": 6.569619452847971,
+      "aperture_max": 64.41828618840135,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 118,
+          "expected_rows": 118,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 117298
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 118,
+          "expected_rows": 118,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 673753
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 118,
+          "expected_rows": 118,
+          "fps": 29.115,
+          "width": 1452,
+          "height": 380,
+          "bytes": 1016156
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144913_715138",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 79,
+      "duration_s": 2.6534500122070312,
+      "observed_fps": 29.395692265226728,
+      "valid_frames": 79,
+      "prediction_frames": 75,
+      "valid_percent": 100.0,
+      "prediction_percent": 94.9367088607595,
+      "eligible_frames": 75,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 44.04592514038086,
+      "aperture_min": 5.581338129089471,
+      "aperture_max": 52.22060356889935,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 79,
+          "expected_rows": 79,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 93176
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 79,
+          "expected_rows": 79,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 471947
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 79,
+          "expected_rows": 79,
+          "fps": 29.396,
+          "width": 1452,
+          "height": 380,
+          "bytes": 705887
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144919_487012",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 70,
+      "duration_s": 2.3603365421295166,
+      "observed_fps": 29.233119416838576,
+      "valid_frames": 70,
+      "prediction_frames": 66,
+      "valid_percent": 100.0,
+      "prediction_percent": 94.28571428571428,
+      "eligible_frames": 66,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 41.71156883239746,
+      "aperture_min": 7.287254777778939,
+      "aperture_max": 61.10582562401255,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 70,
+          "expected_rows": 70,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 82152
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 70,
+          "expected_rows": 70,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 433163
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 70,
+          "expected_rows": 70,
+          "fps": 29.233,
+          "width": 1452,
+          "height": 380,
+          "bytes": 633582
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144924_931845",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 70,
+      "duration_s": 2.3507089614868164,
+      "observed_fps": 29.352846792381182,
+      "valid_frames": 70,
+      "prediction_frames": 66,
+      "valid_percent": 100.0,
+      "prediction_percent": 94.28571428571428,
+      "eligible_frames": 66,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 40.44222831726074,
+      "aperture_min": 8.938187655825908,
+      "aperture_max": 68.87371426122417,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 70,
+          "expected_rows": 70,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 79410
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 70,
+          "expected_rows": 70,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 428388
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 70,
+          "expected_rows": 70,
+          "fps": 29.353,
+          "width": 1452,
+          "height": 380,
+          "bytes": 627724
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144930_047201",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 74,
+      "duration_s": 2.496044635772705,
+      "observed_fps": 29.246271863003468,
+      "valid_frames": 74,
+      "prediction_frames": 70,
+      "valid_percent": 100.0,
+      "prediction_percent": 94.5945945945946,
+      "eligible_frames": 70,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 46.01025581359863,
+      "aperture_min": 9.541891375051168,
+      "aperture_max": 56.35943178579706,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 74,
+          "expected_rows": 74,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 85900
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 74,
+          "expected_rows": 74,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 452459
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 74,
+          "expected_rows": 74,
+          "fps": 29.246,
+          "width": 1452,
+          "height": 380,
+          "bytes": 664094
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144937_643779",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 67,
+      "duration_s": 2.258115291595459,
+      "observed_fps": 29.227914201567653,
+      "valid_frames": 67,
+      "prediction_frames": 63,
+      "valid_percent": 100.0,
+      "prediction_percent": 94.02985074626866,
+      "eligible_frames": 63,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 49.02076721191406,
+      "aperture_min": 8.176719487734108,
+      "aperture_max": 59.228582787191364,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 67,
+          "expected_rows": 67,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 80412
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 67,
+          "expected_rows": 67,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 403284
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 67,
+          "expected_rows": 67,
+          "fps": 29.228,
+          "width": 1452,
+          "height": 380,
+          "bytes": 619331
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144942_702210",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 65,
+      "duration_s": 2.1956920623779297,
+      "observed_fps": 29.147985319347622,
+      "valid_frames": 65,
+      "prediction_frames": 61,
+      "valid_percent": 100.0,
+      "prediction_percent": 93.84615384615384,
+      "eligible_frames": 61,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 46.51522636413574,
+      "aperture_min": 10.248884388405743,
+      "aperture_max": 54.506853697128925,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 65,
+          "expected_rows": 65,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 77280
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 65,
+          "expected_rows": 65,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 398464
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 65,
+          "expected_rows": 65,
+          "fps": 29.148,
+          "width": 1452,
+          "height": 380,
+          "bytes": 582411
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_144959_442335",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 105,
+      "duration_s": 3.5769271850585938,
+      "observed_fps": 29.07523542397645,
+      "valid_frames": 105,
+      "prediction_frames": 101,
+      "valid_percent": 100.0,
+      "prediction_percent": 96.19047619047619,
+      "eligible_frames": 101,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 56.55264854431152,
+      "aperture_min": 8.126803132243625,
+      "aperture_max": 51.491934853109385,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 105,
+          "expected_rows": 105,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 106032
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 105,
+          "expected_rows": 105,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 579529
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 105,
+          "expected_rows": 105,
+          "fps": 29.075,
+          "width": 1452,
+          "height": 380,
+          "bytes": 833388
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145006_403362",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 83,
+      "duration_s": 2.8094987869262695,
+      "observed_fps": 29.18670062488692,
+      "valid_frames": 83,
+      "prediction_frames": 79,
+      "valid_percent": 100.0,
+      "prediction_percent": 95.18072289156626,
+      "eligible_frames": 79,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 42.34790802001953,
+      "aperture_min": 11.028321195029633,
+      "aperture_max": 47.20397183957913,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 83,
+          "expected_rows": 83,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 90221
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 83,
+          "expected_rows": 83,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 484845
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 83,
+          "expected_rows": 83,
+          "fps": 29.187,
+          "width": 1452,
+          "height": 380,
+          "bytes": 669192
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145012_616317",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 78,
+      "duration_s": 2.632014751434326,
+      "observed_fps": 29.255155184080394,
+      "valid_frames": 78,
+      "prediction_frames": 74,
+      "valid_percent": 100.0,
+      "prediction_percent": 94.87179487179486,
+      "eligible_frames": 74,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 40.04025459289551,
+      "aperture_min": 10.748619355353135,
+      "aperture_max": 48.00718101276386,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 78,
+          "expected_rows": 78,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 87012
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 78,
+          "expected_rows": 78,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 461756
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 78,
+          "expected_rows": 78,
+          "fps": 29.255,
+          "width": 1452,
+          "height": 380,
+          "bytes": 676934
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145018_309565",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 76,
+      "duration_s": 2.5710718631744385,
+      "observed_fps": 29.170713224405702,
+      "valid_frames": 76,
+      "prediction_frames": 72,
+      "valid_percent": 100.0,
+      "prediction_percent": 94.73684210526315,
+      "eligible_frames": 72,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 46.00381851196289,
+      "aperture_min": 10.604470292085061,
+      "aperture_max": 53.14993363991122,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 76,
+          "expected_rows": 76,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 85941
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 76,
+          "expected_rows": 76,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 443973
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 76,
+          "expected_rows": 76,
+          "fps": 29.17,
+          "width": 1452,
+          "height": 380,
+          "bytes": 654345
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145025_095751",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 79,
+      "duration_s": 2.7215094566345215,
+      "observed_fps": 28.660565485029224,
+      "valid_frames": 79,
+      "prediction_frames": 75,
+      "valid_percent": 100.0,
+      "prediction_percent": 94.9367088607595,
+      "eligible_frames": 75,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 61.67960166931152,
+      "aperture_min": 8.04284068462159,
+      "aperture_max": 49.97991228218091,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 79,
+          "expected_rows": 79,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 90552
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 79,
+          "expected_rows": 79,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 461018
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 79,
+          "expected_rows": 79,
+          "fps": 28.66,
+          "width": 1452,
+          "height": 380,
+          "bytes": 648084
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145042_258930",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 98,
+      "duration_s": 3.31074857711792,
+      "observed_fps": 29.298509911145427,
+      "valid_frames": 98,
+      "prediction_frames": 94,
+      "valid_percent": 100.0,
+      "prediction_percent": 95.91836734693877,
+      "eligible_frames": 94,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 47.50990867614746,
+      "aperture_min": 7.185382651316639,
+      "aperture_max": 46.75398692176298,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 98,
+          "expected_rows": 98,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 104188
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 98,
+          "expected_rows": 98,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 546623
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 98,
+          "expected_rows": 98,
+          "fps": 29.299,
+          "width": 1452,
+          "height": 380,
+          "bytes": 760836
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145048_555496",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 65,
+      "duration_s": 2.1831326484680176,
+      "observed_fps": 29.315671699981717,
+      "valid_frames": 65,
+      "prediction_frames": 61,
+      "valid_percent": 100.0,
+      "prediction_percent": 93.84615384615384,
+      "eligible_frames": 61,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 44.92497444152832,
+      "aperture_min": 7.676510271761344,
+      "aperture_max": 47.526235949777465,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 65,
+          "expected_rows": 65,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 78960
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 65,
+          "expected_rows": 65,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 400616
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 65,
+          "expected_rows": 65,
+          "fps": 29.316,
+          "width": 1452,
+          "height": 380,
+          "bytes": 567222
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145053_391953",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 69,
+      "duration_s": 2.315375804901123,
+      "observed_fps": 29.368882518362458,
+      "valid_frames": 69,
+      "prediction_frames": 65,
+      "valid_percent": 100.0,
+      "prediction_percent": 94.20289855072464,
+      "eligible_frames": 65,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 37.51182556152344,
+      "aperture_min": 6.567728774565319,
+      "aperture_max": 50.522150086982016,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 69,
+          "expected_rows": 69,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 81447
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 69,
+          "expected_rows": 69,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 419377
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 69,
+          "expected_rows": 69,
+          "fps": 29.369,
+          "width": 1452,
+          "height": 380,
+          "bytes": 579232
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145058_358239",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 69,
+      "duration_s": 2.3156466484069824,
+      "observed_fps": 29.36544746443922,
+      "valid_frames": 69,
+      "prediction_frames": 65,
+      "valid_percent": 100.0,
+      "prediction_percent": 94.20289855072464,
+      "eligible_frames": 65,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 42.522430419921875,
+      "aperture_min": 6.798397326989185,
+      "aperture_max": 55.07090818290418,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 69,
+          "expected_rows": 69,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 82368
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 69,
+          "expected_rows": 69,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 437105
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 69,
+          "expected_rows": 69,
+          "fps": 29.365,
+          "width": 1452,
+          "height": 380,
+          "bytes": 602274
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145103_528017",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 62,
+      "duration_s": 2.081289768218994,
+      "observed_fps": 29.30874928203729,
+      "valid_frames": 62,
+      "prediction_frames": 58,
+      "valid_percent": 100.0,
+      "prediction_percent": 93.54838709677419,
+      "eligible_frames": 58,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 45.27473449707031,
+      "aperture_min": 9.436106412708398,
+      "aperture_max": 50.50645977333577,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 62,
+          "expected_rows": 62,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 80205
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 62,
+          "expected_rows": 62,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 408580
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 62,
+          "expected_rows": 62,
+          "fps": 29.309,
+          "width": 1452,
+          "height": 380,
+          "bytes": 559971
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145117_973764",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 74,
+      "duration_s": 2.506622552871704,
+      "observed_fps": 29.12285294663442,
+      "valid_frames": 74,
+      "prediction_frames": 70,
+      "valid_percent": 100.0,
+      "prediction_percent": 94.5945945945946,
+      "eligible_frames": 70,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 42.540550231933594,
+      "aperture_min": 4.184013922660741,
+      "aperture_max": 50.14950517444392,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 74,
+          "expected_rows": 74,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 86724
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 74,
+          "expected_rows": 74,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 440177
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 74,
+          "expected_rows": 74,
+          "fps": 29.123,
+          "width": 1452,
+          "height": 380,
+          "bytes": 626618
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145123_556182",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 69,
+      "duration_s": 2.330361843109131,
+      "observed_fps": 29.180017773237957,
+      "valid_frames": 69,
+      "prediction_frames": 65,
+      "valid_percent": 100.0,
+      "prediction_percent": 94.20289855072464,
+      "eligible_frames": 65,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 46.00048065185547,
+      "aperture_min": 7.865203695740744,
+      "aperture_max": 49.711034983856514,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 69,
+          "expected_rows": 69,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 79116
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 69,
+          "expected_rows": 69,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 410395
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 69,
+          "expected_rows": 69,
+          "fps": 29.18,
+          "width": 1452,
+          "height": 380,
+          "bytes": 571548
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145128_406969",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 64,
+      "duration_s": 2.187621593475342,
+      "observed_fps": 28.798399224024717,
+      "valid_frames": 64,
+      "prediction_frames": 60,
+      "valid_percent": 100.0,
+      "prediction_percent": 93.75,
+      "eligible_frames": 60,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 63.97747993469238,
+      "aperture_min": 6.266492514408986,
+      "aperture_max": 51.074058930927336,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 64,
+          "expected_rows": 64,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 79290
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 64,
+          "expected_rows": 64,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 402913
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 64,
+          "expected_rows": 64,
+          "fps": 28.798,
+          "width": 1452,
+          "height": 380,
+          "bytes": 563682
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145133_312720",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 64,
+      "duration_s": 2.155938148498535,
+      "observed_fps": 29.221617532894083,
+      "valid_frames": 64,
+      "prediction_frames": 60,
+      "valid_percent": 100.0,
+      "prediction_percent": 93.75,
+      "eligible_frames": 60,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 47.99842834472656,
+      "aperture_min": 6.979649519275211,
+      "aperture_max": 52.13277808151403,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 64,
+          "expected_rows": 64,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 80820
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 64,
+          "expected_rows": 64,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 400624
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 64,
+          "expected_rows": 64,
+          "fps": 29.222,
+          "width": 1452,
+          "height": 380,
+          "bytes": 571942
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145138_894183",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 63,
+      "duration_s": 2.1093125343322754,
+      "observed_fps": 29.393463031606522,
+      "valid_frames": 63,
+      "prediction_frames": 59,
+      "valid_percent": 100.0,
+      "prediction_percent": 93.65079365079364,
+      "eligible_frames": 59,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 41.98265075683594,
+      "aperture_min": 7.021248805684922,
+      "aperture_max": 51.09665140404158,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 63,
+          "expected_rows": 63,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 79207
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 63,
+          "expected_rows": 63,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 377867
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 63,
+          "expected_rows": 63,
+          "fps": 29.393,
+          "width": 1452,
+          "height": 380,
+          "bytes": 554613
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145150_148906",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 73,
+      "duration_s": 2.49436616897583,
+      "observed_fps": 28.865048321900034,
+      "valid_frames": 73,
+      "prediction_frames": 69,
+      "valid_percent": 100.0,
+      "prediction_percent": 94.52054794520548,
+      "eligible_frames": 69,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 58.5169792175293,
+      "aperture_min": 7.3458770369031665,
+      "aperture_max": 43.72095316322628,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 73,
+          "expected_rows": 73,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 89449
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 73,
+          "expected_rows": 73,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 432849
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 73,
+          "expected_rows": 73,
+          "fps": 28.865,
+          "width": 1452,
+          "height": 380,
+          "bytes": 608811
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145155_596244",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 85,
+      "duration_s": 2.8766214847564697,
+      "observed_fps": 29.200922139087517,
+      "valid_frames": 85,
+      "prediction_frames": 81,
+      "valid_percent": 100.0,
+      "prediction_percent": 95.29411764705881,
+      "eligible_frames": 81,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 42.95682907104492,
+      "aperture_min": 9.432620027432016,
+      "aperture_max": 52.296529016466586,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 85,
+          "expected_rows": 85,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 103250
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 85,
+          "expected_rows": 85,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 517352
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 85,
+          "expected_rows": 85,
+          "fps": 29.2,
+          "width": 1452,
+          "height": 380,
+          "bytes": 725257
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145201_922454",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 76,
+      "duration_s": 2.5648298263549805,
+      "observed_fps": 29.241706108270968,
+      "valid_frames": 76,
+      "prediction_frames": 72,
+      "valid_percent": 100.0,
+      "prediction_percent": 94.73684210526315,
+      "eligible_frames": 72,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 39.57366943359375,
+      "aperture_min": 8.408666372385138,
+      "aperture_max": 44.66327867181086,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 76,
+          "expected_rows": 76,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 92953
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 76,
+          "expected_rows": 76,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 446719
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 76,
+          "expected_rows": 76,
+          "fps": 29.242,
+          "width": 1452,
+          "height": 380,
+          "bytes": 620357
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145207_563282",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 92,
+      "duration_s": 3.1569037437438965,
+      "observed_fps": 28.825712592706267,
+      "valid_frames": 92,
+      "prediction_frames": 88,
+      "valid_percent": 100.0,
+      "prediction_percent": 95.65217391304348,
+      "eligible_frames": 88,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 53.98869514465332,
+      "aperture_min": 7.958382521637946,
+      "aperture_max": 57.51879403521972,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 92,
+          "expected_rows": 92,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 101573
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 92,
+          "expected_rows": 92,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 521381
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 92,
+          "expected_rows": 92,
+          "fps": 28.826,
+          "width": 1452,
+          "height": 380,
+          "bytes": 753886
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145213_574910",
+      "errors": [],
+      "warnings": [
+        "gaps over 100ms reset model input"
+      ],
+      "size_mm": 20,
+      "rows": 93,
+      "duration_s": 3.2540595531463623,
+      "observed_fps": 28.272377471102168,
+      "valid_frames": 93,
+      "prediction_frames": 85,
+      "valid_percent": 100.0,
+      "prediction_percent": 91.39784946236558,
+      "eligible_frames": 85,
+      "gaps_gt100ms": 1,
+      "max_gap_ms": 146.53778076171875,
+      "aperture_min": 9.178524086355766,
+      "aperture_max": 65.97123357678824,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 93,
+          "expected_rows": 93,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 105270
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 93,
+          "expected_rows": 93,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 545270
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 93,
+          "expected_rows": 93,
+          "fps": 28.272,
+          "width": 1452,
+          "height": 380,
+          "bytes": 798680
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145230_137665",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 105,
+      "duration_s": 3.560068368911743,
+      "observed_fps": 29.21292211918704,
+      "valid_frames": 105,
+      "prediction_frames": 101,
+      "valid_percent": 100.0,
+      "prediction_percent": 96.19047619047619,
+      "eligible_frames": 101,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 47.73998260498047,
+      "aperture_min": 10.480562157341316,
+      "aperture_max": 57.04359673831238,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 105,
+          "expected_rows": 105,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 112660
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 105,
+          "expected_rows": 105,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 612818
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 105,
+          "expected_rows": 105,
+          "fps": 29.213,
+          "width": 1452,
+          "height": 380,
+          "bytes": 859155
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145236_602374",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 87,
+      "duration_s": 2.9301512241363525,
+      "observed_fps": 29.35002101311275,
+      "valid_frames": 87,
+      "prediction_frames": 83,
+      "valid_percent": 100.0,
+      "prediction_percent": 95.40229885057471,
+      "eligible_frames": 83,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 46.72074317932129,
+      "aperture_min": 9.63383798550309,
+      "aperture_max": 64.30919156324593,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 87,
+          "expected_rows": 87,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 101775
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 87,
+          "expected_rows": 87,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 520966
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 87,
+          "expected_rows": 87,
+          "fps": 29.35,
+          "width": 1452,
+          "height": 380,
+          "bytes": 763777
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145242_363819",
+      "errors": [],
+      "warnings": [
+        "gaps over 100ms reset model input"
+      ],
+      "size_mm": 20,
+      "rows": 86,
+      "duration_s": 3.0226216316223145,
+      "observed_fps": 28.121283560846628,
+      "valid_frames": 86,
+      "prediction_frames": 78,
+      "valid_percent": 100.0,
+      "prediction_percent": 90.69767441860465,
+      "eligible_frames": 78,
+      "gaps_gt100ms": 1,
+      "max_gap_ms": 151.44014358520508,
+      "aperture_min": 10.805440692728963,
+      "aperture_max": 61.71906581241569,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 86,
+          "expected_rows": 86,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 100481
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 86,
+          "expected_rows": 86,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 519186
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 86,
+          "expected_rows": 86,
+          "fps": 28.121,
+          "width": 1452,
+          "height": 380,
+          "bytes": 737321
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145249_311923",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 114,
+      "duration_s": 3.8749136924743652,
+      "observed_fps": 29.161939843837583,
+      "valid_frames": 114,
+      "prediction_frames": 110,
+      "valid_percent": 100.0,
+      "prediction_percent": 96.49122807017544,
+      "eligible_frames": 110,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 47.16801643371582,
+      "aperture_min": 7.41346037806694,
+      "aperture_max": 69.99577489485573,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 114,
+          "expected_rows": 114,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 127679
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 114,
+          "expected_rows": 114,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 696579
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 114,
+          "expected_rows": 114,
+          "fps": 29.162,
+          "width": 1452,
+          "height": 380,
+          "bytes": 1001647
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145256_797196",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 98,
+      "duration_s": 3.3434906005859375,
+      "observed_fps": 29.011596438464945,
+      "valid_frames": 98,
+      "prediction_frames": 94,
+      "valid_percent": 100.0,
+      "prediction_percent": 95.91836734693877,
+      "eligible_frames": 94,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 46.99420928955078,
+      "aperture_min": 8.951856564924352,
+      "aperture_max": 63.38260303856117,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 98,
+          "expected_rows": 98,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 114540
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 98,
+          "expected_rows": 98,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 579668
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 98,
+          "expected_rows": 98,
+          "fps": 29.012,
+          "width": 1452,
+          "height": 380,
+          "bytes": 832137
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145332_625986",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 114,
+      "duration_s": 3.881460189819336,
+      "observed_fps": 29.112755116331524,
+      "valid_frames": 114,
+      "prediction_frames": 110,
+      "valid_percent": 100.0,
+      "prediction_percent": 96.49122807017544,
+      "eligible_frames": 110,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 47.846078872680664,
+      "aperture_min": 8.856632291757796,
+      "aperture_max": 41.245924429675895,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 114,
+          "expected_rows": 114,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 122619
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 114,
+          "expected_rows": 114,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 640467
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 114,
+          "expected_rows": 114,
+          "fps": 29.113,
+          "width": 1452,
+          "height": 380,
+          "bytes": 901216
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145339_770044",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 104,
+      "duration_s": 3.5251455307006836,
+      "observed_fps": 29.218651855070213,
+      "valid_frames": 104,
+      "prediction_frames": 100,
+      "valid_percent": 100.0,
+      "prediction_percent": 96.15384615384616,
+      "eligible_frames": 100,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 46.19240760803223,
+      "aperture_min": 10.256705031064948,
+      "aperture_max": 46.326554818067656,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 104,
+          "expected_rows": 104,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 113688
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 104,
+          "expected_rows": 104,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 596366
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 104,
+          "expected_rows": 104,
+          "fps": 29.219,
+          "width": 1452,
+          "height": 380,
+          "bytes": 827253
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145354_753954",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 114,
+      "duration_s": 3.9383842945098877,
+      "observed_fps": 28.691968977614025,
+      "valid_frames": 114,
+      "prediction_frames": 110,
+      "valid_percent": 100.0,
+      "prediction_percent": 96.49122807017544,
+      "eligible_frames": 110,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 78.99618148803711,
+      "aperture_min": 8.983723243494573,
+      "aperture_max": 47.656178762389025,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 114,
+          "expected_rows": 114,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 120359
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 114,
+          "expected_rows": 114,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 640025
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 114,
+          "expected_rows": 114,
+          "fps": 28.692,
+          "width": 1452,
+          "height": 380,
+          "bytes": 892998
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145401_827564",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 98,
+      "duration_s": 3.322885036468506,
+      "observed_fps": 29.191500438754154,
+      "valid_frames": 98,
+      "prediction_frames": 94,
+      "valid_percent": 100.0,
+      "prediction_percent": 95.91836734693877,
+      "eligible_frames": 94,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 48.50602149963379,
+      "aperture_min": 10.312290838534086,
+      "aperture_max": 49.94817191184449,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 98,
+          "expected_rows": 98,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 115246
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 98,
+          "expected_rows": 98,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 574122
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 98,
+          "expected_rows": 98,
+          "fps": 29.192,
+          "width": 1452,
+          "height": 380,
+          "bytes": 799968
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145407_949572",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 105,
+      "duration_s": 3.5563299655914307,
+      "observed_fps": 29.24363065470063,
+      "valid_frames": 105,
+      "prediction_frames": 101,
+      "valid_percent": 100.0,
+      "prediction_percent": 96.19047619047619,
+      "eligible_frames": 101,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 46.41556739807129,
+      "aperture_min": 8.93513479985361,
+      "aperture_max": 46.58082969154801,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 105,
+          "expected_rows": 105,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 117212
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 105,
+          "expected_rows": 105,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 599626
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 105,
+          "expected_rows": 105,
+          "fps": 29.244,
+          "width": 1452,
+          "height": 380,
+          "bytes": 830283
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145414_386105",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 100,
+      "duration_s": 3.378754138946533,
+      "observed_fps": 29.300741021324313,
+      "valid_frames": 100,
+      "prediction_frames": 96,
+      "valid_percent": 100.0,
+      "prediction_percent": 96.0,
+      "eligible_frames": 96,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 48.005104064941406,
+      "aperture_min": 9.822891527791104,
+      "aperture_max": 46.643169793339695,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 100,
+          "expected_rows": 100,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 110671
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 100,
+          "expected_rows": 100,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 584487
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 100,
+          "expected_rows": 100,
+          "fps": 29.3,
+          "width": 1452,
+          "height": 380,
+          "bytes": 812254
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145421_365689",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 97,
+      "duration_s": 3.298784017562866,
+      "observed_fps": 29.101632446650623,
+      "valid_frames": 97,
+      "prediction_frames": 93,
+      "valid_percent": 100.0,
+      "prediction_percent": 95.87628865979381,
+      "eligible_frames": 93,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 49.58915710449219,
+      "aperture_min": 10.537980162734872,
+      "aperture_max": 51.55263470754895,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 97,
+          "expected_rows": 97,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 114199
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 97,
+          "expected_rows": 97,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 575553
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 97,
+          "expected_rows": 97,
+          "fps": 29.102,
+          "width": 1452,
+          "height": 380,
+          "bytes": 802119
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145428_690348",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 112,
+      "duration_s": 3.8035831451416016,
+      "observed_fps": 29.183008695835316,
+      "valid_frames": 112,
+      "prediction_frames": 108,
+      "valid_percent": 100.0,
+      "prediction_percent": 96.42857142857143,
+      "eligible_frames": 108,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 47.1043586730957,
+      "aperture_min": 9.9531601570335,
+      "aperture_max": 44.82662967774987,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 112,
+          "expected_rows": 112,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 120157
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 112,
+          "expected_rows": 112,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 618145
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 112,
+          "expected_rows": 112,
+          "fps": 29.183,
+          "width": 1452,
+          "height": 380,
+          "bytes": 851520
+        }
+      }
+    },
+    {
+      "trial": "trial_20261203_145435_425120",
+      "errors": [],
+      "warnings": [],
+      "size_mm": 20,
+      "rows": 96,
+      "duration_s": 3.280327320098877,
+      "observed_fps": 28.960524584826025,
+      "valid_frames": 96,
+      "prediction_frames": 92,
+      "valid_percent": 100.0,
+      "prediction_percent": 95.83333333333334,
+      "eligible_frames": 92,
+      "gaps_gt100ms": 0,
+      "max_gap_ms": 46.82779312133789,
+      "aperture_min": 9.603994280852097,
+      "aperture_max": 46.04523908206898,
+      "videos": {
+        "raw_video.mp4": {
+          "opened": true,
+          "decoded_frames": 96,
+          "expected_rows": 96,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 105753
+        },
+        "annotated_video.mp4": {
+          "opened": true,
+          "decoded_frames": 96,
+          "expected_rows": 96,
+          "fps": 30.0,
+          "width": 540,
+          "height": 380,
+          "bytes": 558862
+        },
+        "synchronized_demo.mp4": {
+          "opened": true,
+          "decoded_frames": 96,
+          "expected_rows": 96,
+          "fps": 28.96,
+          "width": 1452,
+          "height": 380,
+          "bytes": 766600
+        }
+      }
+    }
+  ]
+}

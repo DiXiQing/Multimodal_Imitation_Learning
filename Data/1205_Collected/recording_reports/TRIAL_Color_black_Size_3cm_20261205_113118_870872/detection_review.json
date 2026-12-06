@@ -1,0 +1,731 @@
+{
+  "suspicious_segments": [
+    {
+      "segment": 1,
+      "start_row": 76,
+      "end_row": 123,
+      "onset_row": 86,
+      "peak_row": 99,
+      "closure_confirmed_row": null,
+      "near_rows": [
+        99,
+        123
+      ],
+      "source_start_frame": 76,
+      "source_end_frame": 123,
+      "frames": 48,
+      "pre_action_frames": 10,
+      "post_closure_frames": null,
+      "duration_s": 1.5549166202545166,
+      "distance_column": "index_mcp_object_distance_mm",
+      "aperture_column": "finger_width_mm",
+      "unit": "mm",
+      "mm_per_px": 1.2,
+      "review_flags": [
+        "No confirmed closure plus 10-frame hold; retained for review"
+      ],
+      "trial_name": "20261205_113121",
+      "relative_folder": "review_segments/20261205_113121"
+    },
+    {
+      "segment": 3,
+      "start_row": 238,
+      "end_row": 287,
+      "onset_row": 248,
+      "peak_row": 265,
+      "closure_confirmed_row": null,
+      "near_rows": [
+        265,
+        287
+      ],
+      "source_start_frame": 238,
+      "source_end_frame": 287,
+      "frames": 50,
+      "pre_action_frames": 10,
+      "post_closure_frames": null,
+      "duration_s": 1.6448769569396973,
+      "distance_column": "index_mcp_object_distance_mm",
+      "aperture_column": "finger_width_mm",
+      "unit": "mm",
+      "mm_per_px": 1.2,
+      "review_flags": [
+        "No confirmed closure plus 10-frame hold; retained for review"
+      ],
+      "trial_name": "20261205_113127",
+      "relative_folder": "review_segments/20261205_113127"
+    },
+    {
+      "segment": 4,
+      "start_row": 319,
+      "end_row": 369,
+      "onset_row": 329,
+      "peak_row": 339,
+      "closure_confirmed_row": null,
+      "near_rows": [
+        345,
+        369
+      ],
+      "source_start_frame": 319,
+      "source_end_frame": 369,
+      "frames": 51,
+      "pre_action_frames": 10,
+      "post_closure_frames": null,
+      "duration_s": 1.6644606590270996,
+      "distance_column": "index_mcp_object_distance_mm",
+      "aperture_column": "finger_width_mm",
+      "unit": "mm",
+      "mm_per_px": 1.2,
+      "review_flags": [
+        "No confirmed closure plus 10-frame hold; retained for review"
+      ],
+      "trial_name": "20261205_113129",
+      "relative_folder": "review_segments/20261205_113129"
+    },
+    {
+      "segment": 5,
+      "start_row": 403,
+      "end_row": 449,
+      "onset_row": 413,
+      "peak_row": 424,
+      "closure_confirmed_row": null,
+      "near_rows": [
+        424,
+        449
+      ],
+      "source_start_frame": 403,
+      "source_end_frame": 449,
+      "frames": 47,
+      "pre_action_frames": 10,
+      "post_closure_frames": null,
+      "duration_s": 1.5354764461517334,
+      "distance_column": "index_mcp_object_distance_mm",
+      "aperture_column": "finger_width_mm",
+      "unit": "mm",
+      "mm_per_px": 1.2,
+      "review_flags": [
+        "Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review",
+        "Pre-action 10-frame rest not confirmed; retained for review",
+        "No confirmed closure plus 10-frame hold; retained for review"
+      ],
+      "trial_name": "20261205_113132",
+      "relative_folder": "review_segments/20261205_113132"
+    },
+    {
+      "segment": 7,
+      "start_row": 808,
+      "end_row": 859,
+      "onset_row": 818,
+      "peak_row": 834,
+      "closure_confirmed_row": 849,
+      "near_rows": [
+        836,
+        871
+      ],
+      "source_start_frame": 808,
+      "source_end_frame": 859,
+      "frames": 52,
+      "pre_action_frames": 10,
+      "post_closure_frames": 10,
+      "duration_s": 1.7611899375915527,
+      "distance_column": "index_mcp_object_distance_mm",
+      "aperture_column": "finger_width_mm",
+      "unit": "mm",
+      "mm_per_px": 1.2,
+      "review_flags": [
+        "Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review",
+        "Pre-action 10-frame rest not confirmed; retained for review"
+      ],
+      "trial_name": "20261205_113146",
+      "relative_folder": "review_segments/20261205_113146"
+    },
+    {
+      "segment": 8,
+      "start_row": 910,
+      "end_row": 970,
+      "onset_row": 920,
+      "peak_row": 940,
+      "closure_confirmed_row": null,
+      "near_rows": [
+        940,
+        970
+      ],
+      "source_start_frame": 910,
+      "source_end_frame": 970,
+      "frames": 61,
+      "pre_action_frames": 10,
+      "post_closure_frames": null,
+      "duration_s": 2.02964186668396,
+      "distance_column": "index_mcp_object_distance_mm",
+      "aperture_column": "finger_width_mm",
+      "unit": "mm",
+      "mm_per_px": 1.2,
+      "review_flags": [
+        "No confirmed closure plus 10-frame hold; retained for review"
+      ],
+      "trial_name": "20261205_113149",
+      "relative_folder": "review_segments/20261205_113149"
+    },
+    {
+      "segment": 9,
+      "start_row": 1026,
+      "end_row": 1084,
+      "onset_row": 1036,
+      "peak_row": 1054,
+      "closure_confirmed_row": null,
+      "near_rows": [
+        1054,
+        1084
+      ],
+      "source_start_frame": 1026,
+      "source_end_frame": 1084,
+      "frames": 59,
+      "pre_action_frames": 10,
+      "post_closure_frames": null,
+      "duration_s": 1.941521406173706,
+      "distance_column": "index_mcp_object_distance_mm",
+      "aperture_column": "finger_width_mm",
+      "unit": "mm",
+      "mm_per_px": 1.2,
+      "review_flags": [
+        "Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review",
+        "Pre-action 10-frame rest not confirmed; retained for review",
+        "No confirmed closure plus 10-frame hold; retained for review"
+      ],
+      "trial_name": "20261205_113153",
+      "relative_folder": "review_segments/20261205_113153"
+    },
+    {
+      "segment": 10,
+      "start_row": 1108,
+      "end_row": 1194,
+      "onset_row": 1118,
+      "peak_row": 1172,
+      "closure_confirmed_row": 1184,
+      "near_rows": [
+        1172,
+        1207
+      ],
+      "source_start_frame": 1108,
+      "source_end_frame": 1194,
+      "frames": 87,
+      "pre_action_frames": 10,
+      "post_closure_frames": 10,
+      "duration_s": 2.863062858581543,
+      "distance_column": "index_mcp_object_distance_mm",
+      "aperture_column": "finger_width_mm",
+      "unit": "mm",
+      "mm_per_px": 1.2,
+      "review_flags": [
+        "Quiet pause between detected departure and main opening; onset requires review"
+      ],
+      "trial_name": "20261205_113156",
+      "relative_folder": "review_segments/20261205_113156"
+    },
+    {
+      "segment": 11,
+      "start_row": 1568,
+      "end_row": 1607,
+      "onset_row": 1578,
+      "peak_row": 1590,
+      "closure_confirmed_row": null,
+      "near_rows": [
+        1590,
+        1607
+      ],
+      "source_start_frame": 1568,
+      "source_end_frame": 1607,
+      "frames": 40,
+      "pre_action_frames": 10,
+      "post_closure_frames": null,
+      "duration_s": 1.3106977939605713,
+      "distance_column": "index_mcp_object_distance_mm",
+      "aperture_column": "finger_width_mm",
+      "unit": "mm",
+      "mm_per_px": 1.2,
+      "review_flags": [
+        "No confirmed closure plus 10-frame hold; retained for review"
+      ],
+      "trial_name": "20261205_113211",
+      "relative_folder": "review_segments/20261205_113211"
+    },
+    {
+      "segment": 12,
+      "start_row": 1643,
+      "end_row": 1666,
+      "onset_row": 1643,
+      "peak_row": 1644,
+      "closure_confirmed_row": null,
+      "near_rows": [
+        1645,
+        1666
+      ],
+      "source_start_frame": 1643,
+      "source_end_frame": 1666,
+      "frames": 24,
+      "pre_action_frames": 0,
+      "post_closure_frames": null,
+      "duration_s": 0.7898123264312744,
+      "distance_column": "index_mcp_object_distance_mm",
+      "aperture_column": "finger_width_mm",
+      "unit": "mm",
+      "mm_per_px": 1.2,
+      "review_flags": [
+        "Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review",
+        "No confirmed distant closed rest before action",
+        "Pre-action 10-frame rest not confirmed; retained for review",
+        "No confirmed closure plus 10-frame hold; retained for review",
+        "Insufficient pre-action margin"
+      ],
+      "trial_name": "20261205_113214",
+      "relative_folder": "review_segments/20261205_113214"
+    },
+    {
+      "segment": 13,
+      "start_row": 1687,
+      "end_row": 1725,
+      "onset_row": 1697,
+      "peak_row": 1704,
+      "closure_confirmed_row": 1715,
+      "near_rows": [
+        1706,
+        1728
+      ],
+      "source_start_frame": 1687,
+      "source_end_frame": 1725,
+      "frames": 39,
+      "pre_action_frames": 10,
+      "post_closure_frames": 10,
+      "duration_s": 1.2610869407653809,
+      "distance_column": "index_mcp_object_distance_mm",
+      "aperture_column": "finger_width_mm",
+      "unit": "mm",
+      "mm_per_px": 1.2,
+      "review_flags": [
+        "Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review"
+      ],
+      "trial_name": "20261205_113215",
+      "relative_folder": "review_segments/20261205_113215"
+    },
+    {
+      "segment": 14,
+      "start_row": 1792,
+      "end_row": 1816,
+      "onset_row": 1792,
+      "peak_row": 1795,
+      "closure_confirmed_row": null,
+      "near_rows": [
+        1795,
+        1816
+      ],
+      "source_start_frame": 1792,
+      "source_end_frame": 1816,
+      "frames": 25,
+      "pre_action_frames": 0,
+      "post_closure_frames": null,
+      "duration_s": 0.799152135848999,
+      "distance_column": "index_mcp_object_distance_mm",
+      "aperture_column": "finger_width_mm",
+      "unit": "mm",
+      "mm_per_px": 1.2,
+      "review_flags": [
+        "Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review",
+        "No confirmed distant closed rest before action",
+        "Pre-action 10-frame rest not confirmed; retained for review",
+        "No confirmed closure plus 10-frame hold; retained for review",
+        "Insufficient pre-action margin"
+      ],
+      "trial_name": "20261205_113219",
+      "relative_folder": "review_segments/20261205_113219"
+    },
+    {
+      "segment": 15,
+      "start_row": 1840,
+      "end_row": 1885,
+      "onset_row": 1850,
+      "peak_row": 1860,
+      "closure_confirmed_row": null,
+      "near_rows": [
+        1862,
+        1885
+      ],
+      "source_start_frame": 1840,
+      "source_end_frame": 1885,
+      "frames": 46,
+      "pre_action_frames": 10,
+      "post_closure_frames": null,
+      "duration_s": 1.500554084777832,
+      "distance_column": "index_mcp_object_distance_mm",
+      "aperture_column": "finger_width_mm",
+      "unit": "mm",
+      "mm_per_px": 1.2,
+      "review_flags": [
+        "No confirmed closure plus 10-frame hold; retained for review"
+      ],
+      "trial_name": "20261205_113220",
+      "relative_folder": "review_segments/20261205_113220"
+    },
+    {
+      "segment": 16,
+      "start_row": 2500,
+      "end_row": 2519,
+      "onset_row": 2500,
+      "peak_row": 2504,
+      "closure_confirmed_row": null,
+      "near_rows": [
+        2505,
+        2519
+      ],
+      "source_start_frame": 2500,
+      "source_end_frame": 2519,
+      "frames": 20,
+      "pre_action_frames": 0,
+      "post_closure_frames": null,
+      "duration_s": 0.6377320289611816,
+      "distance_column": "index_mcp_object_distance_mm",
+      "aperture_column": "finger_width_mm",
+      "unit": "mm",
+      "mm_per_px": 1.2,
+      "review_flags": [
+        "Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review",
+        "No confirmed distant closed rest before action",
+        "Pre-action 10-frame rest not confirmed; retained for review",
+        "No confirmed closure plus 10-frame hold; retained for review",
+        "Insufficient pre-action margin"
+      ],
+      "trial_name": "20261205_113242",
+      "relative_folder": "review_segments/20261205_113242"
+    },
+    {
+      "segment": 17,
+      "start_row": 2555,
+      "end_row": 2577,
+      "onset_row": 2555,
+      "peak_row": 2557,
+      "closure_confirmed_row": null,
+      "near_rows": [
+        2558,
+        2577
+      ],
+      "source_start_frame": 2555,
+      "source_end_frame": 2577,
+      "frames": 23,
+      "pre_action_frames": 0,
+      "post_closure_frames": null,
+      "duration_s": 0.7391993999481201,
+      "distance_column": "index_mcp_object_distance_mm",
+      "aperture_column": "finger_width_mm",
+      "unit": "mm",
+      "mm_per_px": 1.2,
+      "review_flags": [
+        "Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review",
+        "No confirmed distant closed rest before action",
+        "Pre-action 10-frame rest not confirmed; retained for review",
+        "No confirmed closure plus 10-frame hold; retained for review",
+        "Insufficient pre-action margin"
+      ],
+      "trial_name": "20261205_113244",
+      "relative_folder": "review_segments/20261205_113244"
+    },
+    {
+      "segment": 18,
+      "start_row": 2625,
+      "end_row": 2649,
+      "onset_row": 2625,
+      "peak_row": 2626,
+      "closure_confirmed_row": null,
+      "near_rows": [
+        2627,
+        2649
+      ],
+      "source_start_frame": 2625,
+      "source_end_frame": 2649,
+      "frames": 25,
+      "pre_action_frames": 0,
+      "post_closure_frames": null,
+      "duration_s": 0.8018176555633545,
+      "distance_column": "index_mcp_object_distance_mm",
+      "aperture_column": "finger_width_mm",
+      "unit": "mm",
+      "mm_per_px": 1.2,
+      "review_flags": [
+        "Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review",
+        "No confirmed distant closed rest before action",
+        "Pre-action 10-frame rest not confirmed; retained for review",
+        "No confirmed closure plus 10-frame hold; retained for review",
+        "Insufficient pre-action margin"
+      ],
+      "trial_name": "20261205_113246",
+      "relative_folder": "review_segments/20261205_113246"
+    },
+    {
+      "segment": 19,
+      "start_row": 2687,
+      "end_row": 2707,
+      "onset_row": 2687,
+      "peak_row": 2687,
+      "closure_confirmed_row": 2697,
+      "near_rows": [
+        2689,
+        2712
+      ],
+      "source_start_frame": 2687,
+      "source_end_frame": 2707,
+      "frames": 21,
+      "pre_action_frames": 0,
+      "post_closure_frames": 10,
+      "duration_s": 0.6867401599884033,
+      "distance_column": "index_mcp_object_distance_mm",
+      "aperture_column": "finger_width_mm",
+      "unit": "mm",
+      "mm_per_px": 1.2,
+      "review_flags": [
+        "Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review",
+        "No confirmed distant closed rest before action",
+        "Pre-action 10-frame rest not confirmed; retained for review",
+        "Insufficient pre-action margin"
+      ],
+      "trial_name": "20261205_113248",
+      "relative_folder": "review_segments/20261205_113248"
+    },
+    {
+      "segment": 20,
+      "start_row": 2768,
+      "end_row": 2791,
+      "onset_row": 2768,
+      "peak_row": 2772,
+      "closure_confirmed_row": 2781,
+      "near_rows": [
+        2773,
+        2797
+      ],
+      "source_start_frame": 2768,
+      "source_end_frame": 2791,
+      "frames": 24,
+      "pre_action_frames": 0,
+      "post_closure_frames": 10,
+      "duration_s": 0.767946720123291,
+      "distance_column": "index_mcp_object_distance_mm",
+      "aperture_column": "finger_width_mm",
+      "unit": "mm",
+      "mm_per_px": 1.2,
+      "review_flags": [
+        "Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review",
+        "No confirmed distant closed rest before action",
+        "Pre-action 10-frame rest not confirmed; retained for review",
+        "Insufficient pre-action margin"
+      ],
+      "trial_name": "20261205_113251",
+      "relative_folder": "review_segments/20261205_113251"
+    },
+    {
+      "segment": 21,
+      "start_row": 3018,
+      "end_row": 3067,
+      "onset_row": 3028,
+      "peak_row": 3044,
+      "closure_confirmed_row": null,
+      "near_rows": [
+        3044,
+        3067
+      ],
+      "source_start_frame": 3018,
+      "source_end_frame": 3067,
+      "frames": 50,
+      "pre_action_frames": 10,
+      "post_closure_frames": null,
+      "duration_s": 1.6230390071868896,
+      "distance_column": "index_mcp_object_distance_mm",
+      "aperture_column": "finger_width_mm",
+      "unit": "mm",
+      "mm_per_px": 1.2,
+      "review_flags": [
+        "No confirmed closure plus 10-frame hold; retained for review"
+      ],
+      "trial_name": "20261205_113300",
+      "relative_folder": "review_segments/20261205_113300"
+    },
+    {
+      "segment": 27,
+      "start_row": 3813,
+      "end_row": 3902,
+      "onset_row": 3823,
+      "peak_row": 3873,
+      "closure_confirmed_row": null,
+      "near_rows": [
+        3874,
+        3902
+      ],
+      "source_start_frame": 3813,
+      "source_end_frame": 3902,
+      "frames": 90,
+      "pre_action_frames": 10,
+      "post_closure_frames": null,
+      "duration_s": 2.965273141860962,
+      "distance_column": "index_mcp_object_distance_mm",
+      "aperture_column": "finger_width_mm",
+      "unit": "mm",
+      "mm_per_px": 1.2,
+      "review_flags": [
+        "No confirmed closure plus 10-frame hold; retained for review"
+      ],
+      "trial_name": "20261205_113326",
+      "relative_folder": "review_segments/20261205_113326"
+    },
+    {
+      "segment": 29,
+      "start_row": 4100,
+      "end_row": 4147,
+      "onset_row": 4110,
+      "peak_row": 4124,
+      "closure_confirmed_row": null,
+      "near_rows": [
+        4124,
+        4147
+      ],
+      "source_start_frame": 4100,
+      "source_end_frame": 4147,
+      "frames": 48,
+      "pre_action_frames": 10,
+      "post_closure_frames": null,
+      "duration_s": 1.5999364852905273,
+      "distance_column": "index_mcp_object_distance_mm",
+      "aperture_column": "finger_width_mm",
+      "unit": "mm",
+      "mm_per_px": 1.2,
+      "review_flags": [
+        "No confirmed closure plus 10-frame hold; retained for review"
+      ],
+      "trial_name": "20261205_113336",
+      "relative_folder": "review_segments/20261205_113336"
+    },
+    {
+      "segment": 30,
+      "start_row": 4374,
+      "end_row": 4505,
+      "onset_row": 4384,
+      "peak_row": 4481,
+      "closure_confirmed_row": 4495,
+      "near_rows": [
+        4481,
+        4514
+      ],
+      "source_start_frame": 4374,
+      "source_end_frame": 4505,
+      "frames": 132,
+      "pre_action_frames": 10,
+      "post_closure_frames": 10,
+      "duration_s": 4.366724729537964,
+      "distance_column": "index_mcp_object_distance_mm",
+      "aperture_column": "finger_width_mm",
+      "unit": "mm",
+      "mm_per_px": 1.2,
+      "review_flags": [
+        "Opening attempt followed by >=8 closed frames before main opening; review repeated action or detection interruption",
+        "Pre-action 10-frame rest not confirmed; retained for review"
+      ],
+      "trial_name": "20261205_113345",
+      "relative_folder": "review_segments/20261205_113345"
+    }
+  ],
+  "missing_intervals": [
+    {
+      "start_row": 1642,
+      "end_row": 1642,
+      "source_start_frame": "1642",
+      "source_end_frame": "1642",
+      "frames": 1
+    },
+    {
+      "start_row": 1791,
+      "end_row": 1791,
+      "source_start_frame": "1791",
+      "source_end_frame": "1791",
+      "frames": 1
+    },
+    {
+      "start_row": 2020,
+      "end_row": 2024,
+      "source_start_frame": "2020",
+      "source_end_frame": "2024",
+      "frames": 5
+    },
+    {
+      "start_row": 2026,
+      "end_row": 2027,
+      "source_start_frame": "2026",
+      "source_end_frame": "2027",
+      "frames": 2
+    },
+    {
+      "start_row": 2030,
+      "end_row": 2080,
+      "source_start_frame": "2030",
+      "source_end_frame": "2080",
+      "frames": 51
+    },
+    {
+      "start_row": 2499,
+      "end_row": 2499,
+      "source_start_frame": "2499",
+      "source_end_frame": "2499",
+      "frames": 1
+    },
+    {
+      "start_row": 2525,
+      "end_row": 2525,
+      "source_start_frame": "2525",
+      "source_end_frame": "2525",
+      "frames": 1
+    },
+    {
+      "start_row": 2554,
+      "end_row": 2554,
+      "source_start_frame": "2554",
+      "source_end_frame": "2554",
+      "frames": 1
+    },
+    {
+      "start_row": 2624,
+      "end_row": 2624,
+      "source_start_frame": "2624",
+      "source_end_frame": "2624",
+      "frames": 1
+    },
+    {
+      "start_row": 2686,
+      "end_row": 2686,
+      "source_start_frame": "2686",
+      "source_end_frame": "2686",
+      "frames": 1
+    },
+    {
+      "start_row": 2767,
+      "end_row": 2767,
+      "source_start_frame": "2767",
+      "source_end_frame": "2767",
+      "frames": 1
+    },
+    {
+      "start_row": 5034,
+      "end_row": 5038,
+      "source_start_frame": "5034",
+      "source_end_frame": "5038",
+      "frames": 5
+    },
+    {
+      "start_row": 5084,
+      "end_row": 5085,
+      "source_start_frame": "5084",
+      "source_end_frame": "5085",
+      "frames": 2
+    },
+    {
+      "start_row": 5087,
+      "end_row": 5194,
+      "source_start_frame": "5087",
+      "source_end_frame": "5194",
+      "frames": 108
+    }
+  ],
+  "near_candidate_count": 34
+}

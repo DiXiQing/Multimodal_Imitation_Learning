@@ -1,0 +1,49 @@
+{
+  "segment": 70,
+  "start_row": 8247,
+  "end_row": 8307,
+  "onset_row": 8257,
+  "peak_row": 8285,
+  "closure_confirmed_row": 8297,
+  "near_rows": [
+    8285,
+    8324
+  ],
+  "source_start_frame": 8247,
+  "source_end_frame": 8307,
+  "frames": 61,
+  "pre_action_frames": 10,
+  "post_closure_frames": 10,
+  "duration_s": 1.9943749904632568,
+  "distance_column": "index_mcp_object_distance_mm",
+  "aperture_column": "finger_width_mm",
+  "unit": "mm",
+  "mm_per_px": 1.2,
+  "review_flags": [
+    "Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review",
+    "Pre-action 10-frame rest not confirmed; retained for review"
+  ],
+  "trial_name": "20261125_124819",
+  "relative_folder": "review_segments/20261125_124819",
+  "validation": {
+    "csv_rows": 61,
+    "image_frames": 61,
+    "decoded_video_frames": 61,
+    "original_fields_preserved": false,
+    "image_bytes_preserved": true
+  },
+  "aperture_correction": {
+    "pivot_frame": 8253,
+    "adjusted_frames": [
+      8247,
+      8252
+    ],
+    "removed_slope_mm_s": -39.62208321880331,
+    "method": "Fixed-pivot linear detrending",
+    "fields": [
+      "finger_width",
+      "finger_width_mm"
+    ],
+    "backup": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\4\\backup\\aperture_20261125_165644\\original"
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "overall": [
+    {
+      "model": "Function",
+      "metric": "mae_mm",
+      "participant_mean": 4.222449392799837,
+      "sd_across_participants": 1.530677326178796,
+      "n_participants": 3
+    },
+    {
+      "model": "Function",
+      "metric": "rmse_mm",
+      "participant_mean": 5.477831291172746,
+      "sd_across_participants": 2.030221931196869,
+      "n_participants": 3
+    },
+    {
+      "model": "Function",
+      "metric": "r2",
+      "participant_mean": 0.9070564325653684,
+      "sd_across_participants": 0.03679468207230646,
+      "n_participants": 3
+    },
+    {
+      "model": "MLP 5f",
+      "metric": "mae_mm",
+      "participant_mean": 3.7668415773490076,
+      "sd_across_participants": 1.208204514959922,
+      "n_participants": 3
+    },
+    {
+      "model": "MLP 5f",
+      "metric": "rmse_mm",
+      "participant_mean": 5.102430095799243,
+      "sd_across_participants": 1.7681424504212977,
+      "n_participants": 3
+    },
+    {
+      "model": "MLP 5f",
+      "metric": "r2",
+      "participant_mean": 0.917534020395065,
+      "sd_across_participants": 0.03357004507574832,
+      "n_participants": 3
+    },
+    {
+      "model": "LSTM Full",
+      "metric": "mae_mm",
+      "participant_mean": 3.3119870259292483,
+      "sd_across_participants": 0.7855594121624558,
+      "n_participants": 3
+    },
+    {
+      "model": "LSTM Full",
+      "metric": "rmse_mm",
+      "participant_mean": 4.420430234170426,
+      "sd_across_participants": 1.1166528726956577,
+      "n_participants": 3
+    },
+    {
+      "model": "LSTM Full",
+      "metric": "r2",
+      "participant_mean": 0.9331503244918293,
+      "sd_across_participants": 0.032113741332435594,
+      "n_participants": 3
+    }
+  ],
+  "participants": [
+    {
+      "participant": 1,
+      "model": "Function",
+      "metric": "mae_mm",
+      "mean": 5.786320165409575,
+      "trial_sd": 1.9590019721280476
+    },
+    {
+      "participant": 1,
+      "model": "Function",
+      "metric": "rmse_mm",
+      "mean": 7.516245514197032,
+      "trial_sd": 2.4646927052707
+    },
+    {
+      "participant": 1,
+      "model": "Function",
+      "metric": "r2",
+      "mean": 0.9321782397950562,
+      "trial_sd": 0.049444986626158226
+    },
+    {
+      "participant": 1,
+      "model": "MLP 5f",
+      "metric": "mae_mm",
+      "mean": 4.971613993828485,
+      "trial_sd": 1.843867177390112
+    },
+    {
+      "participant": 1,
+      "model": "MLP 5f",
+      "metric": "rmse_mm",
+      "mean": 6.854845154109492,
+      "trial_sd": 2.3874171145520613
+    },
+    {
+      "participant": 1,
+      "model": "MLP 5f",
+      "metric": "r2",
+      "mean": 0.9439804943622687,
+      "trial_sd": 0.04053526042256244
+    },
+    {
+      "participant": 1,
+      "model": "LSTM Full",
+      "metric": "mae_mm",
+      "mean": 3.9952774589786575,
+      "trial_sd": 1.6092259780552807
+    },
+    {
+      "participant": 1,
+      "model": "LSTM Full",
+      "metric": "rmse_mm",
+      "mean": 5.322833900165576,
+      "trial_sd": 2.1104718555956232
+    },
+    {
+      "participant": 1,
+      "model": "LSTM Full",
+      "metric": "r2",
+      "mean": 0.9638642719077829,
+      "trial_sd": 0.03446765244156748
+    },
+    {
+      "participant": 2,
+      "model": "Function",
+      "metric": "mae_mm",
+      "mean": 2.727278959816361,
+      "trial_sd": 1.1425340769834924
+    },
+    {
+      "participant": 2,
+      "model": "Function",
+      "metric": "rmse_mm",
+      "mean": 3.455902043951031,
+      "trial_sd": 1.4354730917450655
+    },
+    {
+      "participant": 2,
+      "model": "Function",
+      "metric": "r2",
+      "mean": 0.9241690816521799,
+      "trial_sd": 0.07322052539208145
+    },
+    {
+      "participant": 2,
+      "model": "MLP 5f",
+      "metric": "mae_mm",
+      "mean": 2.555233965728535,
+      "trial_sd": 1.206971340590058
+    },
+    {
+      "participant": 2,
+      "model": "MLP 5f",
+      "metric": "rmse_mm",
+      "mean": 3.318969116643819,
+      "trial_sd": 1.5200476439761037
+    },
+    {
+      "participant": 2,
+      "model": "MLP 5f",
+      "metric": "r2",
+      "mean": 0.9288543352614764,
+      "trial_sd": 0.0759962078286132
+    },
+    {
+      "participant": 2,
+      "model": "LSTM Full",
+      "metric": "mae_mm",
+      "mean": 2.4536801908238846,
+      "trial_sd": 1.1634518994019316
+    },
+    {
+      "participant": 2,
+      "model": "LSTM Full",
+      "metric": "rmse_mm",
+      "mean": 3.1716292814401688,
+      "trial_sd": 1.4694619595619047
+    },
+    {
+      "participant": 2,
+      "model": "LSTM Full",
+      "metric": "r2",
+      "mean": 0.9357873069348527,
+      "trial_sd": 0.07124483216602734
+    },
+    {
+      "participant": 3,
+      "model": "Function",
+      "metric": "mae_mm",
+      "mean": 4.153749053173577,
+      "trial_sd": 1.6177520235372442
+    },
+    {
+      "participant": 3,
+      "model": "Function",
+      "metric": "rmse_mm",
+      "mean": 5.461346315370176,
+      "trial_sd": 2.16711534309934
+    },
+    {
+      "participant": 3,
+      "model": "Function",
+      "metric": "r2",
+      "mean": 0.8648219762488693,
+      "trial_sd": 0.09519583051752277
+    },
+    {
+      "participant": 3,
+      "model": "MLP 5f",
+      "metric": "mae_mm",
+      "mean": 3.7736767724900027,
+      "trial_sd": 1.619696726804598
+    },
+    {
+      "participant": 3,
+      "model": "MLP 5f",
+      "metric": "rmse_mm",
+      "mean": 5.133476016644417,
+      "trial_sd": 2.3117485749545987
+    },
+    {
+      "participant": 3,
+      "model": "MLP 5f",
+      "metric": "r2",
+      "mean": 0.87976723156145,
+      "trial_sd": 0.09383254413847333
+    },
+    {
+      "participant": 3,
+      "model": "LSTM Full",
+      "metric": "mae_mm",
+      "mean": 3.4870034279852016,
+      "trial_sd": 1.4670541007543838
+    },
+    {
+      "participant": 3,
+      "model": "LSTM Full",
+      "metric": "rmse_mm",
+      "mean": 4.766827520905534,
+      "trial_sd": 2.1320669673098265
+    },
+    {
+      "participant": 3,
+      "model": "LSTM Full",
+      "metric": "r2",
+      "mean": 0.8997993946328525,
+      "trial_sd": 0.07181009257230667
+    }
+  ],
+  "sources": [
+    {
+      "participant": 1,
+      "results": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1101_D_PreAction15\\Result\\Joint_Three_Models_LinearFit5_CurrentV_CV5_20261123_153838",
+      "oof_sha256": "ace0ddffc9798ba87bb6c10567138baa82bc0254a879488cf8b838c0e547d0c1"
+    },
+    {
+      "participant": 2,
+      "results": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1115_Song\\Result\\Joint_Three_Models_LinearFit5_CurrentV_CV5_20261123_153753",
+      "oof_sha256": "be15cb658f58aa7aff3b8f294d06d321161d712f62212ebd58d4d29ddf016ee0"
+    },
+    {
+      "participant": 3,
+      "results": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\Result\\Ferina_Three_Models_LinearFit5_CurrentV_CV5_20261202_195842_233260",
+      "oof_sha256": "e6366b80515d79630b608da093f88feef27e382455cef6c6a6fa377304a7b232"
+    }
+  ],
+  "table_sd_definition": "Sample standard deviation of three participant means; not pooled trial SD",
+  "bar_error_definition": "Sample SD across 600 trial scores per participant",
+  "mlp_inference": "128-sample MC Dropout median"
+}

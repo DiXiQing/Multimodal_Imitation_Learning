@@ -1,0 +1,14 @@
+{
+  "metric": "Curve consistency R2, not model prediction",
+  "reference": "Mean of all combined direct trials, includes trial itself, fixed before selection",
+  "grid": [
+    0.15,
+    1,
+    300
+  ],
+  "normalization": "MCP-object distance divided by first distance; aperture in mm",
+  "excluded": [
+    "backup",
+    "review_segments"
+  ]
+}

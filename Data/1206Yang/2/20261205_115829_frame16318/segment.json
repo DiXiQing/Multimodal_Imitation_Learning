@@ -1,0 +1,44 @@
+{
+  "segment": 56,
+  "start_row": 16318,
+  "end_row": 16333,
+  "onset_row": 16318,
+  "peak_row": 16321,
+  "closure_confirmed_row": null,
+  "near_rows": [
+    16328,
+    16333
+  ],
+  "source_start_frame": 16318,
+  "source_end_frame": 16333,
+  "frames": 16,
+  "pre_action_frames": 0,
+  "post_closure_frames": null,
+  "duration_s": 0.4958806037902832,
+  "distance_column": "index_mcp_object_distance_mm",
+  "aperture_column": "finger_width_mm",
+  "unit": "mm",
+  "mm_per_px": 1.2,
+  "review_flags": [
+    "Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review",
+    "No confirmed distant closed rest before action",
+    "Near-object interval shorter than closure+hold confirmation; possible detection artifact or incomplete grasp",
+    "Pre-action 10-frame rest not confirmed; retained for review",
+    "No confirmed closure plus 10-frame hold; retained for review",
+    "Insufficient aperture excursion; incomplete action or detection artifact",
+    "Insufficient pre-action margin",
+    "Distance jump >45 px/frame",
+    "Multiple candidates within one second; inspect fragmentation"
+  ],
+  "trial_name": "20261205_115829_frame16318",
+  "relative_folder": "2\\review_segments\\20261205_115829_frame16318",
+  "validation": {
+    "csv_rows": 16,
+    "image_frames": 16,
+    "decoded_video_frames": 16,
+    "original_fields_preserved": true,
+    "image_bytes_preserved": true
+  },
+  "recording_source": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\TopView\\TRIAL_Color_black_Size_2cm_20261205_114923_697228",
+  "actual_size_cm": 2
+}

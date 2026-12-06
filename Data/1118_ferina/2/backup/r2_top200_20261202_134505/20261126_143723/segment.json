@@ -1,0 +1,44 @@
+{
+  "segment": 1,
+  "start_row": 86,
+  "end_row": 140,
+  "onset_row": 56,
+  "peak_row": 109,
+  "closure_confirmed_row": null,
+  "near_rows": [
+    124,
+    148
+  ],
+  "source_start_frame": 86,
+  "source_end_frame": 140,
+  "frames": 55,
+  "pre_action_frames": null,
+  "post_closure_frames": null,
+  "duration_s": 1.8077905178070068,
+  "distance_column": "index_mcp_object_distance_mm",
+  "aperture_column": "finger_width_mm",
+  "unit": "mm",
+  "mm_per_px": 1.2,
+  "review_flags": [
+    "Quiet pause between detected departure and main opening; onset requires review",
+    "Pre-action 10-frame rest not confirmed; retained for review",
+    "No confirmed closure plus 10-frame hold; retained for review"
+  ],
+  "trial_name": "20261126_143723",
+  "relative_folder": "20261126_143723",
+  "validation": {
+    "csv_rows": 55,
+    "image_frames": 55,
+    "decoded_video_frames": 55,
+    "original_fields_preserved": true,
+    "image_bytes_preserved": true
+  },
+  "manual_crop": {
+    "original_time_range": [
+      1.3215901851654053,
+      3.129380702972412
+    ],
+    "backup": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\2\\backup\\manual_crop_20261202_132534\\20261126_143723",
+    "note": "User screenshot selection; original acquisition measurements unchanged; onset/closure annotations inherited and may require review."
+  }
+}

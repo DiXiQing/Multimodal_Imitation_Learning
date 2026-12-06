@@ -1,0 +1,454 @@
+                                                                      Journal of Biomechanics 174 (2024) 112262
+
+
+                                                                       Contents lists available at ScienceDirect
+
+
+                                                                     Journal of Biomechanics
+                                                           journal homepage: www.elsevier.com/locate/jbiomech
+
+
+
+
+Time-independent relationship between digits closure velocity and hand
+transport acceleration during reach-to-grasp movements
+Enzo Mastinu * , Anna Coletti , Carlo Preziuso , Christian Cipriani
+Artificial Hands Area, BioRobotics Institute, Scuola Superiore Sant’Anna, Pisa, Italy
+
+
+
+
+A R T I C L E I N F O                                        A B S T R A C T
+
+Keywords:                                                    Prehension movements in primates have been extensively studied for decades, and hand transport and hand grip
+Prehension                                                   adjustment are usually considered as the main components of any object reach-to-grasp action. Evident temporal
+Hand kinematics                                              patterns were found for the velocity of the hand during the transport phase and for the digits kinematics during
+Models
+                                                             pre-shaping and enclosing phases. However, such kinematics were always analysed separately in regard to time,
+Reach-to-grasp
+Prosthetics
+                                                             and never studied in terms of dependence one from another. Nevertheless, if a reliable one-to-one relationship is
+                                                             proven, it would allow reconstructing the digit velocity (and position) simply by knowing the hand acceleration
+                                                             during reaching motions towards the target object, ceasing the usual dependence seen in literature from time of
+                                                             movement and distance from the target. In this study, the aim was precisely to analyse reach-to-grasp motions to
+                                                             explore if such relationship exists and how it can be formulated. Offline and real-time results not only seem to
+                                                             suggest the existence of a time-independent, one-to-one relationship between hand transport and hand grip
+                                                             adjustment, but also that such relationship is quite resilient to the different intrinsic and extrinsic properties of
+                                                             the target objects such as size, shape and position.
+
+
+
+
+1. Introduction                                                                                loop control of two independent visuomotor channels”, independent in
+                                                                                               both terms of anatomy and information processing. Such proposition
+    Hands are essential organic tools for primates. Reach-to-grasp                             was quite tempting as it would simplify the brain task of visuomotor
+movements have been extensively studied for decades as these repre-                            coordination to a rather simpler time-synchronization between these
+sent a stereotypical human-object interaction. Neurophysiological data                         two specialized modules. However, for how tempting this simplification
+provide strong evidence about “where in the brain” certain prehension-                         was, it shortly became clear that it had to be amended (Smeets et al.,
+related processes happen (Oztop and Kawato, 2009). However, the                                2019). Indeed in the two decades following Jeannerod‘s early work, new
+“how” is still quite uncertain and even though several behavioural                             experimental evidence clearly showed considerable coupling between
+models were suggested, the complexity of neural circuitries prevents the                       these two visuomotor channels. Specifically, it was shown that hand
+identification of a clear winner. This uncertainty reflects itself on the                      transport time increased with object distance as expected, but surpris-
+challenges posed on control engineering when designing high- and low-                          ingly also decreased with object size (Marteniuk et al., 1990). It was also
+level grasping paradigms for robotic limbs. This ultimately translates in                      shown that maximum grip aperture increased with object size as ex-
+poorly performing and poorly accepted robotics assistive devices.                              pected, but surprisingly also increased with object distance (Jakobson
+    Thanks to the pioneering work of Marc Jeannerod (Jeannerod, 1984,                          and Goodale, 1991). Moreover, it was shown that sudden changes in the
+1981), hand transport and hand grip adjustment are usually considered                          location of the target object during reaching produced rapid adjustments
+as the main components of any object reach-to-grasp action. Guided by                          in the hand transport as expected, but surprisingly also in the hand
+preliminary observations for which the hand transport component                                aperture (Paulignan et al., 1991). Therefore, the independent
+appeared governed by extrinsic properties of the target object (i.e., its                      visuomotor-channels hypothesis had to be amended by assuming certain
+location) and the grip adjustment component appeared governed by                               level of interaction between the two channels, an interaction perhaps
+intrinsic properties of the target object (i.e., its size and shape), Jean-                    more related to functionality rather than temporality. More recently,
+nerod argued that the prehension behaviour was shaped by an “open-                             Smeets et Al. suggested an alternative framework by which the grip
+
+
+
+ * Corresponding author.
+   E-mail address: enzo.mastinu@santannapisa.it (E. Mastinu).
+
+https://doi.org/10.1016/j.jbiomech.2024.112262
+Accepted 5 August 2024
+Available online 14 August 2024
+0021-9290/© 2024 The Author(s). Published by Elsevier Ltd. This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+E. Mastinu et al.                                                                                                          Journal of Biomechanics 174 (2024) 112262
+
+
+formation emerges from controlling the movements of the digits in space
+(Smeets and Brenner, 2001; Smeets et al., 2019). Arguments for this
+framework are that the individual digits trajectories for reaching-to-
+grasp an object and for moving-to-tap the same position are remark-
+ably similar (Smeets et al., 2010). Moreover, such similarity holds even
+under disturbances, i.e., when displacing the object.
+    Regardless to the underlying theoretical framework, a clear coupling
+between hand transport and hand grip adjustment was revealed by the
+abundant experimental data on reaching actions. Evident temporal
+patterns were found for the velocity of the hand during the transport
+phase (i.e., ballistic bell-shaped curve), and for the digit kinematics
+during pre-shaping and enclosing phases. However, such kinematics
+were always analysed separately in regard to time, and never studied in
+terms of dependence one from another. Nevertheless, there would be
+clear benefits from unveiling a potential one-to-one relationship be-
+tween the kinematics of hand transport and digit closure around the
+target object. For instance, if a reliable relationship is proven, it would
+allow reconstructing the digit velocity (and position) simply by knowing
+the hand acceleration during reaching motions towards the target ob-              Fig. 1. Instrumented glove, target objects and object manipulation with the
+ject, ceasing the usual dependence seen in literature from time of                instrumented platforms. The dataset analysed in this study includes human-
+movement and distance from the target. In regard to upper limb pros-              object interaction data acquired from 29 participants manipulating 10
+thetic devices, ultimate focus of the authors, this relationship would            different objects while wearing an instrumented glove. The instrumented glove
+                                                                                  (top-left) was based on a CyberGlove to which an inertial sensor was added via
+allow autonomous object grasping by using the residual limb inertia as
+                                                                                  a custom circuit board mounted on a customizable wrist band. Ten different
+the main control input.
+                                                                                  target objects were used (top-right), each linked to a particular hand grasp.
+    In this study, we sought to precisely analyse reach-to-grasp motions          Abstract objects like a sphere, a cylinder, a triangular prism, a cuboid with a
+to explore whether a relationship between hand transport and hand grip            thin rectangular prism ‘handle’ and a thin rectangular prism were meant to
+adjustment existed and how it can be formulated. To this goal, an                 trigger the spherical, power, tri-digit, lateral and pinch grip pattern, respec-
+extensive human-object interaction dataset was collected, aiming to               tively. All objects were manipulated over one or two instrumented platforms
+wide data diversity regarding target objects size, shape, weight, and             (bottom) in two human-object interaction scenarios with increasing complexity,
+position in respect to the participant. Offline and real-time results not         pick-and-lift and pick-lift-and-move.
+only seem to suggest the existence of a time-independent, one-to-one
+relationships, but also that such relationships are quite resilient to the        manipulated over one or two instrumented platforms (Fig. 1, bottom), to
+different intrinsic and extrinsic properties of the target objects.               detect instants of contact. Each was 9 cm tall from the support desk and
+                                                                                  with landing areas of 60 cm2. When two platforms were used, their
+2. Methods                                                                        landing areas were spaced out by 40 cm. Each platform was instru-
+                                                                                  mented by a strain gauges-based load cell to allow tracking the instant of
+2.1. Human-object interactions dataset                                            first contact with the object as well as lift off and replace from/to the
+                                                                                  platforms. Data was streamed at 80 Hz and acquired via wired USB
+    The analyses reported in the following were performed on the                  connection.
+HANDdata dataset (Mastinu et al., 2023), a data collection specifically               The dataset included human-object interactions from two scenarios
+tailored for autonomous grasping of a robotic hand and with particular            with increasing complexity (Fig. 1, bottom), namely:
+attention to the reaching phase.
+    29 healthy adults participated to the data collection (ethical                1) Pick-and-lift: participants were asked to reach the target, pick it, lift
+approval 12/2022 by the Ethical Committee of the Scuola Superiore                    it about 10 cm, and then reposition it on the same start-area.
+Sant’Anna). Participants were asked to reach-grasp-lift-and-replace               2) Pick-lift-and-move: participants asked to reach the target, pick it, lift
+different target objects while wearing an instrumented glove that                    it about 10 cm while transporting it to a land-area different from the
+could track digits and forearm kinematics (Fig. 1, top-left). The instru-            start-area, 40 cm away. Start- and land-area were alternated at each
+mented glove was based on a CyberGlove II (CyberGlove Systems, USA)                  trial ultimately providing data for pick-and-lift from two different
+to which an inertial sensor was added via a custom circuit board                     approach directions.
+mounted on a customizable wrist band. The CyberGlove included 18
+strain gauges and data acquisition electronics which allowed tracking                 For each scenario, the participants were asked to start and end each
+the joints angles of the digits with a resolution of less than one degree         trial with the arm in rest position. The rest position was defined as the
+and a frequency of 90 Hz. Fingertips were not occluded to prevent non-            upper arm adjacent to the body trunk, with elbow joint bent at 90de-
+normal human-object interactions. Forearm kinematic was tracked via               grees, and with the hand palm perpendicular to the floor. Moreover, the
+3-axes accelerometer and gyroscope inertial sensor acquiring at 120               participant’s alignment in respect to the target object changed
+samples-per-second.                                                               depending on the scenario. For the pick-and-lift scenario, the subject’s
+    Ten different target objects were used in the data collection protocol        arm in rest position was aligned on the single area of interest where the
+and each object required a certain grasp pattern (Fig. 1, top-right).             target objects were located (i.e., straight prehensive motion). Instead,
+Specifically, abstract objects like a sphere, a cylinder, a triangular            for the pick-lift-and-move scenario, the subject’s arm in rest position was
+prism, a cuboid with a thin rectangular prism ‘handle’ and a thin rect-           aligned with the centre of the two start and land areas (i.e., slightly
+angular prism were meant to trigger the spherical, power, tri-digit,              curved leftwards and rightwards prehensive motion).
+lateral and pinch grip pattern, respectively. Each object was available
+in two materials, wood or aluminium. Objects dimensions, materials and
+weights are standardized within the Southampton Hand Assessment                   2.2. Data temporal analysis
+Procedure (Light et al., 2002), a well-established clinically validated
+functional assessment tool, in the field of prosthetics. All objects were            All analyses reported in the following were performed via MATLAB
+
+                                                                              2
+E. Mastinu et al.                                                                                                           Journal of Biomechanics 174 (2024) 112262
+
+
+(R2022b, MathWorks) on the HANDdata files in *.mat format.                           trial start. Lastly, only pick-and-lift trials were considered for modelling
+    An initial data analysis was performed on the dataset trying to                  leaving the pick-lift-and-move trials for inference testing.
+characterize the temporal evolution of the pick-and-lift trials for three                The CyberGlove readings were considered to be linearly proportional
+different hand grasps:                                                               to the angular position of the digit joints. Subject-specific baseline
+                                                                                     values of the hand starting position were used to remove readings off-
+  - power grasp, including data from the sphere and the cylinder in both             sets. Angular velocities were calculated from the first difference of the
+    wood and metal materials,                                                        angular position data divided by the time step. The end of each trial was
+  - precision grasp, including data from the triangular prism and the thin           redefined as the instant of contact with the target object. Trials in which
+    rectangular prism in both wood and metal materials,                              the contact occurred earlier than 0.5 s or later than 1.5 s were considered
+  - lateral grasp, including data from the cuboid with a thin rectangular            as outlier thus discarded. Then, the start of each trial was redefined as
+    prism ‘handle’ in both wood and metal materials.                                 the reaching onset (see temporal analysis section). Digits angular ve-
+                                                                                     locities and z-axis acceleration data were Gaussian smoothed, max–min
+    The temporal evolution of the pick-and-lift trials was characterized             normalized         and      resampled        (modified      Akima     cubic
+in terms of:                                                                         interpolation + antialiasing filter) to have same length across all trials.
+                                                                                         The following steps were meant to create models from time and
+  - Reaching time, as the time needed to reach and touch the target                  amplitude max–min normalized, smoothed curves of acceleration to-
+    object.                                                                          wards the object (i.e., input) and digits angular velocity (i.e., output)
+  - Reaching onset, as the time needed to start the positive acceleration            during reach-to-grasp motions for each hand grasp (i.e., power, preci-
+    towards the target object.                                                       sion and lateral grasp). At first, the extracted data was divided into
+  - Deceleration onset, as the time needed to start the deceleration phase           training and testing sets for each hand grasp with percentages of 70 %
+    while approaching the target object.                                             and 30 %, respectively. Then, empirical models were created by fourth-
+  - Closure onset, as the time needed to preshape the hand for the correct           order polynomial fitting of the median of the training set (Polyfit Matlab
+    grasp and thus start the digits closure.                                         built-in function).
+
+    The reaching time to touch the target was found as the first maxima              2.4. Model offline testing and inference
+within the normalized, zero-offset instrumented platform data.
+    The reaching onset was found as the first minima of the normalized,                  The quartic models were offline tested for each hand grasp at two
+Gaussian smoothed z-axis acceleration curves, aiming for the start of                different levels:
+positive acceleration towards the target object and thus neglecting the
+earliest portion of the arm movement typically including some elbow                   - via the test set previously partitioned from the pick-and-lift pro-
+backward swing for wrist height adjustments in respect to the target.                   cessed trials (i.e., model testing),
+    The deceleration onset was found as the first maxima of the                       - via an additional test set extracted from the pick-lift-and-move pro-
+normalized, derived and Gaussian smoothed z-axis acceleration curves,                   cessed trials (i.e., model inference).
+aiming for the instant of change of the acceleration towards the target.
+    The closure onset was found for all different objects as the absolute                In both cases, the Root-Mean-Square-Error was calculated between
+minima of the participant-normalized, Gaussian smoothed sum of the                   the predicted values of the max–min normalized angular velocity of the
+angular positions of thumb-index abduction and index proximal joints,                digits and ground-truth observed ones. Such RMSE is to be intended as
+thus aiming for the instant of maximum hand aperture.                                unitless and normalized between 0 and 1.
+    The rationale for grouping considerably different objects within the                 The pick-lift-and-move trials were processed with same methods as
+same grasp was to collocate the modelling part in a worst-case scenario,             above. These trials ultimately provided a complementary test set of
+and thus to show model performance to a preliminary objects catego-                  unseen pick-and-lift trials with several fundamental differences from the
+rization which will be mandatory in any future real application. Indeed,             training data:
+grouping different materials (i.e., different weights and frictions) as well
+as different shapes expectedly induced high variability in the timing of              - Two different, alternating target object positions, forcing the
+the major grasping events considered. In order to understand such                       participant to proceed with slightly curved leftwards and rightwards
+variability, statistical tests were performed on the distributions of                   prehensive movements. Curved prehension was shown to delay the
+deceleration and closure onsets as percentages of the whole movement                    hand aperture kinematics (Haggard and Wing, 1998).
+time (two-sided Wilcoxon rank sum test with significance for p < 0.05).               - Different task presentation and goal, arguably influencing the par-
+                                                                                        ticipant’s grasping kinematics (Ansuini et al., 2008, 2006).
+2.3. Data extraction and modelling
+                                                                                     2.5. Model online bench-validation
+    The steps reported in the following were meant to extract the rele-
+vant data from the HANDdata dataset, namely kinematic channels of the                   Aiming to a preliminary practical validation, the models were further
+digits (i.e., CyberGlove readings) and acceleration of the forearm (i.e.,            online tested with an experimental bench setup (Fig. 2). More details can
+inertial sensor readings). Here, the aim was to create an input–output               be found in the Supplementary Material b. The setup consisted of:
+data structure composed of length-consistent, time and amplitude
+max–min normalized, smoothed curves of acceleration towards the ob-                   - a prosthetic hand (Mia Hand, Prensilia SRL, Italy) mounted on a
+ject (i.e., input) and digits angular velocity (i.e., output) during reach-to-          bench support,
+grasp motions.                                                                        - six couples of test objects, three from the HANDdata dataset and
+    Only a subset of the available kinematic channels of the digits was                 three from domestic environment,
+considered. Specifically, the thumb-index abduction joint and the four                - an instrumented bracelet to measure acceleration during hand
+metacarpal-phalangeal joints (i.e., proximal joint between hand palm                    transport towards the target,
+and the long fingers), as these were found via principal component                    - two instrumented platforms to measure instants of contact with
+analysis to have the most informative content (Ingram et al., 2008).                    target objects,
+Moreover, only the z-axis accelerometer channel was considered,                       - a real-time Matlab app for data acquisition, normalization, models
+approximately parallel to the direction of reaching towards the object at               evaluation and prosthesis control.
+
+                                                                                 3
+E. Mastinu et al.                                                                                                         Journal of Biomechanics 174 (2024) 112262
+
+
+
+
+Fig. 2. Experimental setup for online bench-validation (top). Via an instrumented bracelet (bottom-left), the acquired hand transport acceleration was real-time
+translated into speed commands to the hand prosthesis. Then, the delay between the instants of contact of the human and robotic hands was measured via two
+instrumented platforms. Six couples of test objects were used (bottom-right), three from the HANDdata dataset and three from domestic environment. Each couple
+was assigned to the testing of a particular hand grasp.
+
+
+    Three healthy adults participated to the experiment. Participants               - digit control, in which the models of the thumb, index and middle
+stood in front of the target object and were asked to reach-grasp-lift-and-           digits controlled the respective closure in the prosthetic hand digits.
+replace it while wearing the instrumented bracelet. Each couple of test               By design, on the prosthesis the ring and little digits were mechan-
+objects was divided between the two instrumented platforms, one for                   ically coupled to the middle digit.
+the participant and one for the hand prosthesis. The prosthesis was
+mounted on a bench support and aligned with its target object so to                3. Results
+correctly grasp it with the pre-assigned hand posture. The acquired hand
+transport acceleration was real-time translated into velocity closure              3.1. Data temporal analysis
+commands to the hand prosthesis. Then, the delay between the instants
+of contact of the human and robotic hands was measured via the                         The aggregated times of reaching onset and reaching time were
+instrumented platforms.                                                            0.31:0.12 (MEDIAN:IQR) and 0.99:0.24 s, respectively (Fig. 3). The
+    Six experimental conditions were defined, with 10 trials for each              aggregated times of deceleration onset and closure onset were 0.48:0.13
+target object.                                                                     and 0.66:0.23 s, respectively. As seen in previous literature, the peak
+    Three pick-and-lift scenarios, namely:                                         wrist velocity (deceleration onset, DO) was on average reached at about
+                                                                                   a third of the transport phase and the maximum hand grip aperture
+  - scenario0, straight prehensive motion similarly to the training data;          (closure onset, CO) was on average reached at about midway into the
+  - scenario1, curved leftwards prehensive motion with the target                  transport phase (Fig. 3). The dataset proved consistent with previous
+    positioned at 20 cm higher position;                                           literature.
+  - scenario2, random standing positioning of the participant, without                 Regarding the within-grasp timings variability, the object material
+    restrictions.                                                                  had statistically significant effect on the distributions of the deceleration
+                                                                                   and closure onsets for the cuboid with handle (pDO=0.011, pCO<0.001),
+    Two hand control conditions, namely:                                           for the cylinder (pDO=0.034, pCO<0.001) and for the triangular prism
+                                                                                   (pDO<0.001, pCO=0.003). On average, participants behaved slower
+  - grasp control, in which the model of the thumb digit controlled the            when handling the heavier metallic objects. Additionally, the different
+    entire grasp closure;                                                          shapes of the sphere and cylinder grouped within the same power grasp
+                                                                                   also significantly affected the timing of the deceleration and closure
+
+
+                                                                               4
+E. Mastinu et al.                                                                                                                   Journal of Biomechanics 174 (2024) 112262
+
+
+
+
+Fig. 3. Temporal analysis of pick-and-lift trials. The temporal evolution of these trials was characterized in terms of Reaching onset (RO, purple), Deceleration onset
+(DO, yellow), Closure onset (CO, blue) and Reaching time (RT, orange). These events are highlighted in a representative trial along the data from the acceleration,
+instrumented platform and glove (left panel). These same events are shown also as time-distributions for the five differently shaped objects (mid panel) as well as
+movement completion percentage-distributions for the three different hand grasps (right panel). The completion percentage-distributions are shown as thick lines
+and coloured areas for the median values and for the interquartile ranges, respectively. (For interpretation of the references to colour in this figure legend, the reader
+is referred to the web version of this article.)
+
+
+onsets (pDO=0.020, pCO<0.001). Similar results were found also for the                    considered for the analysis, of which 1549 trials for training and 662
+shapes of the triangular and rectangular prisms grouped within the                        trials for testing. Regarding the training set, Fig. 4 depicts the relation-
+precision grasp (pDO=0.001, pCO<0.001). A considerably slower                             ship between the curves of acceleration towards the object and digits
+behaviour was observed when preshaping the hand for grasping the                          angular velocity. Even though large data variability can be observed, the
+sphere compared to grasping the cylinder. These significant differences                   median proved considerably stable across different joints and grasps.
+underline the temporal diversity purposely included within the three                      During fitting, the coefficients of determination R2 for power, precision
+hand grasps considered here, arguably collocating the modelling part in                   and lateral grasp were remarkably high, 0.97:0.01, 0.91:0.04 and
+a worst-case scenario.                                                                    0.94:0.04, respectively. Testing RMSEs were also quite promising
+                                                                                          (Fig. 5, upper panel). The aggregated RMSE (i.e., for all outputs and all
+                                                                                          grasps) were 0.26:0.16, 0.25:16 and 0.31:12 for power, precision and
+3.2. Model offline testing: Can models properly reconstruct pick-and-lift
+                                                                                          lateral grasp, respectively. Commonly, relative RMSE values lower than
+trial?
+                                                                                          0.2 are considered good, and between 0.2 and 0.3 are considered
+                                                                                          satisfactory. These results would imply that, knowing a priori the
+    A total of 2211 trials (85 % of available pick-and-lift trials) were
+
+
+
+
+Fig. 4. Relationship between acceleration towards the object and digits angular velocity. The relationship is qualitatively shown on max–min normalized values for
+all considered digits joints and hand grasps. The thin grey lines depict all training set trials and provide an idea of the large data variability. The blue areas depict the
+interquartile area of data dispersion. The thick black lines depict the median of the trials, and the white area around its 95% confidence interval. (For interpretation
+of the references to colour in this figure legend, the reader is referred to the web version of this article.)
+
+                                                                                      5
+E. Mastinu et al.                                                                                                                        Journal of Biomechanics 174 (2024) 112262
+
+
+
+
+Fig. 5. Models testing results on unseen data. Tests were performed on both pick-and-lift trials (upper panel) and on pick-lift-and-move trials (lower panel). The left
+side of each panel represent the RMSE boxplots of the estimates. For qualitative evaluation, the right side of each panel represents the median trajectory of the
+normalized estimates (blue thick line) and its 95% confidence interval (cyan area), as well as the median trajectory of the normalized observations (black thick line)
+and its 95% confidence interval (grey area). (For interpretation of the references to colour in this figure legend, the reader is referred to the web version of
+this article.)
+
+
+intended hand grasp, the sole acceleration towards the target can be                         3.3. Model offline inference: What happens if we change the start/end
+sufficient to reconstruct stereotypical prehension movement of the most                      position?
+important digits joints.
+                                                                                                The trained models were further inference tested on a diverse test set
+
+
+
+
+Fig. 6. Distributions of the delay between the instants of contact of the human and robotic hands for the bench-validation. The delays are shown here for all bench-
+testing conditions, thus control strategies (i.e., grasp vs digit in red and blue colour, respectively), scenarios (i.e., 0 vs 1 vs 2) and grasps (i.e., target objects). The ideal
+range of 0 ÷ 300 ms for the delay is shown as a green area. (For interpretation of the references to colour in this figure legend, the reader is referred to the web
+version of this article.)
+
+                                                                                         6
+E. Mastinu et al.                                                                                                          Journal of Biomechanics 174 (2024) 112262
+
+
+based on pick-lift-and-move trials. A total of 2190 trials (84 % of                (Movie 1), the digits actuation for grasping can be derived from the
+available trials) were considered. The models proved impressive resil-             intuitive reaching movement towards an object. Such route will soon be
+ience (Fig. 5, lower panel). The aggregated RMSE were 0.28:0.17,                   tested in a more realistic prosthetic application. Lastly, we cannot
+0.27:16 and 0.31:11 for power, precision and lateral grasp, respectively.          exclude that a similar reasoning of proximal-to-distal escalation of
+These results are particularly remarkable considering the diversity of             actuation could also benefit the control of other kinds of robotic arms in
+such test set (i.e., two different target positions, and different task pre-       industrial or domestic applications.
+sentation and goal), and although preliminary they nevertheless offer a                Prehension movements in primates have been extensively studied for
+quite promising insight on the generalizability of the models: models              decades, and hand transport and hand grip adjustment are usually
+trained on stereotypical pick-and-lift actions can be sufficient to                considered as the main components of any object reach-to-grasp action.
+reconstruct prehensions in less controlled scenarios.                              Initially conceived in literature as two independent but time-
+                                                                                   synchronized black-boxes (Hoff and Arbib, 1993; Jeannerod, 1981),
+3.4. Model online bench-validation: Does it work in real-time?                     these are now largely considered to have a strong interplay. Such
+                                                                                   interaction between hand transport and hand closure is imperative to
+    A total of 480 trials were performed and analysed. Again, the models           match experimental evidence. The results from our study seem to
+proved feasibility and potential (see Movie 1). Overall, the distributions         endorse such strong interaction, actually elevating it to an unprece-
+of the delay between the instants of contact of the human and robotic              dented level in literature. Indeed, our results would imply the existence
+hands were in large part contained within the ideal range of 0 ÷ 300 ms            of a time-independent, one-to-one, strong relationship between digit
+(Fig. 6). Such range was deemed as the target because negative delays              angular velocity and forearm acceleration during reaching movements,
+would imply a too early closure of the prosthesis, likely interfering with         a relationship that appears to be independent also from intrinsic and
+the grasp of the target; and 300 ms is the conventional threshold for              extrinsic properties of the target object (i.e., its size, shape and location).
+human perceivable lag in prosthetics (Englehart and Hudgins, 2003).                Arguably, such direct relationship does not find an easy interpretation
+Beside certain distribution divergence for the lateral grasp (especially in        within the classic visuomotor channels behavioural framework. Rather,
+digit control condition), the aggregated delays were 0.13:0.17 and                 it would call for alternative frameworks, such as the digit-in-space
+0.20:0.20 s for grasp and digit control, respectively. Moreover, the weak          framework proposed by Smeets et Al. (Smeets et al., 2019). Indeed, a
+correlation found between contact delay vs estimated input range would             framework of proximal-to-distal harmonized movements of the upper
+suggest overall robustness with respect to normalization errors                    limb would better explain such digit aperture vs transport acceleration
+(Fig. 4Sb, bottom-panel).                                                          direct mapping, as well as the better results for sequentially-activating
+                                                                                   linear models (e.g., relative digits independence when moving in
+4. Discussion                                                                      space). Moreover, our results are also aligned with classic synergies
+                                                                                   theories (d’Avella et al., 2003; Grinyagin et al., 2005). There is no
+    This study aimed to investigate reach-to-grasp actions so to unveil            debate on the fact that digits move in harmony when grasping an object:
+whether a time-independent, one-to-one relationship existed between                PCA analyses indicated strong linear relationships between digits
+the digits angular velocity and the acceleration towards the target ob-            angular positions during reaching motions, where over 70 % of the
+ject. To this aim, an extensive human-object interaction dataset was               variance could be explained by 2 principal components (Ingram et al.,
+collected and analysed, and different model formulations were evalu-               2008; Santello et al., 2002). Moreover, even anatomy points towards the
+ated. The evaluation was performed on unseen data at two different                 same direction: cadaver studies found clear mechanical linkages be-
+levels: at first, with data collected from same conditions of training data,       tween digits for which inter-tendons connections act limiting digits in-
+and secondly, with data collected with target objects placed at different          dependence (von Schroeder and Botte, 1993). Perhaps, such synergistic
+positions. At first, a temporal dataset validation showed grasping                 harmony of movements could start and be governed by more proximal
+execution timings aligned with the literature (Haggard and Wing, 1998;             limb parts when considering a reach-to-grasp task. Surely, our results
+Jakobson and Goodale, 1991; Paulignan et al., 1990; Rand et al., 2006;             call for further in-depth investigations including also controlled distur-
+Santello et al., 2002; Santello and Soechting, 1998; Smeets et al., 2010).         bances to the reaching motion as well as more variations on the target
+Then, results for fourth-order models fitting and evaluation proved to be          position.
+considerably promising towards the main hypothesis of existence of a
+time-independent, one-to-one relationship between digits angular ve-               CRediT authorship contribution statement
+locity and forearm reaching acceleration. Further, results improved by
+simplifying the fourth-order models to simpler sequentially-activating                Enzo Mastinu: Writing – original draft, Visualization, Supervision,
+linear models (see Supplementary Material a). Interestingly, these re-             Software, Project administration, Methodology, Funding acquisition,
+lationships appeared quite resilient to the different intrinsic and                Formal analysis, Data curation, Conceptualization. Anna Coletti:
+extrinsic properties of the target objects. Our results showed accurate            Writing – original draft, Visualization, Software, Resources, Methodol-
+model performances even when dealing with considerably different                   ogy, Formal analysis, Data curation. Carlo Preziuso: Visualization,
+objects (i.e., different material, weight, size and shape) categorized             Software, Methodology, Formal analysis. Christian Cipriani: Supervi-
+together within the same hand grasp. Such results enclose a double-                sion, Resources, Project administration, Funding acquisition,
+folded potential benefit: 1) a short-term potential to automatise reach-           Conceptualization.
+to-grasp actions in prosthetic arms by using reaching inertia as the
+main control input; 2) a long-term potential to revisit historical reach-to-       Declaration of competing interest
+grasp behavioural models by incorporating the apparent strong time-
+and object-independent relationship between hand transport and hand                    The authors declare the following financial interests/personal re-
+grip adjustment parameters.                                                        lationships which may be considered as potential competing interests:
+    When it comes to the potential benefit for the development of semi-            [Prof. Christian Cipriani (last author) is the founder of Prensilia SRL, a
+autonomous upper limb prosthetic components, ultimate focus of the                 university spin-off that develops multi-articulated and sensorized ro-
+authors, the one-to-one relationship explored here would allow recon-              botic hands. All authors declare this research was conducted in the
+structing the end-effector digits velocity (and position) simply from the          absence of any commercial or financial relationships that could consti-
+reaching acceleration of the residual limb towards the target object,              tute a potential conflict of interest].
+heavily reducing the usual dependence of prosthetic devices from the
+myoelectric signals alone. As demonstrated in the bench-validation
+
+                                                                               7
+E. Mastinu et al.                                                                                                                                  Journal of Biomechanics 174 (2024) 112262
+
+
+Acknowledgements                                                                                     Ingram, J.N., Körding, K.P., Howard, I.S., Wolpert, D.M., 2008. The statistics of natural
+                                                                                                         hand movements. Exp. Brain Res. 188, 223–236. https://doi.org/10.1007/s00221-
+                                                                                                         008-1355-3.
+   This project has received funding from the European Union’s Hori-                                 Jakobson, L.S., Goodale, M.A., 1991. Factors affecting higher-order movement planning:
+zon 2020 research and innovation programme under the Marie Skło-                                         a kinematic analysis of human prehension. Exp. Brain Res. 86, 199–208. https://doi.
+dowska-Curie grant agreement No. 101029946. Anna Coletti is a PhD                                        org/10.1007/BF00231054.
+                                                                                                     Jeannerod, M., 1981. Intersegmental coordination during reaching at natural visual
+student enrolled in the National PhD in Artificial Intelligence, XXXVIII                                 objects. Atten. Perform IX.
+cycle, course on Health and Life Sciences, organized by Università                                  Jeannerod, M., 1984. The timing of natural prehension movements. J. Mot. Behav. 16,
+Campus Bio-Medico di Roma.                                                                               235–254. https://doi.org/10.1080/00222895.1984.10735319.
+                                                                                                     Light, C.M., Chappell, P.H., Kyberd, P.J., 2002. Establishing a standardized clinical
+                                                                                                         assessment tool of pathologic and prosthetic hand function: Normative data,
+Author contributions                                                                                     reliability, and validity. Arch. Phys. Med. Rehabil. 83, 776–783. https://doi.org/
+                                                                                                         10.1053/apmr.2002.32737.
+                                                                                                     Marteniuk, R.G., Leavitt, J.L., MacKenzie, C.L., Athenes, S., 1990. Functional
+    EM and CC conceptualized and received the funding for the auton-                                     relationships between grasp and transport components in a prehension task. Hum.
+omous hand research project; EM ideated and supervised the dataset                                       Mov. Sci. 9, 149–176. https://doi.org/10.1016/0167-9457(90)90025-9.
+collection, analysis and bench-testing; CP, AC and EM designed and                                   Mastinu, E., Coletti, A., Mohammad, S.H.A., van den Berg, J., Cipriani, C., 2023.
+                                                                                                         HANDdata – first-person dataset including proximity and kinematics measurements
+performed the analysis; CP and AC performed the bench-tests; EM and                                      from reach-to-grasp actions. Sci. Data 10, 405. https://doi.org/10.1038/s41597-
+AC drafted the manuscript; CC supervised the whole research project; all                                 023-02313-w.
+authors reviewed and approved the submitted manuscript.                                              Oztop, E., Kawato, M., 2009. Models for the control of grasping. In: Sensorimotor Control
+                                                                                                         of Grasping. Cambridge University Press, pp. 110–124, 10.1017/
+                                                                                                         CBO9780511581267.010.
+Appendix A. Supplementary data                                                                       Paulignan, Y., MacKenzie, C., Marteniuk, R., Jeannerod, M., 1990. The coupling of arm
+                                                                                                         and finger movements during prehension. Exp. Brain Res. 79, 431–435. https://doi.
+   Supplementary data to this article can be found online at https://doi.                                org/10.1007/BF00608255.
+                                                                                                     Paulignan, Y., MacKenzie, C., Marteniuk, R., Jeannerod, M., 1991. Selective perturbation
+org/10.1016/j.jbiomech.2024.112262.                                                                      of visual input during prehension movements. Exp. Brain Res. 83, 502–512. https://
+                                                                                                         doi.org/10.1007/BF00229827.
+References                                                                                           Rand, M.K., Squire, L.M., Stelmach, G.E., 2006. Effect of speed manipulation on the
+                                                                                                         control of aperture closure during reach-to-grasp movements. Exp. Brain Res. 174,
+                                                                                                         74–85. https://doi.org/10.1007/s00221-006-0423-9.
+Ansuini, C., Santello, M., Massaccesi, S., Castiello, U., 2006. Effects of end-goal on hand          Santello, M., Flanders, M., Soechting, J.F., 2002. Patterns of hand motion during
+    shaping. J. Neurophysiol. 95, 2456–2465. https://doi.org/10.1152/jn.01107.2005.                      grasping and the influence of sensory guidance. J. Neurosci. 22, 1426–1435. https://
+Ansuini, C., Giosa, L., Turella, L., Altoè, G., Castiello, U., 2008. An object for an action,           doi.org/10.1523/JNEUROSCI.22-04-01426.2002.
+    the same object for other actions: effects on hand shaping. Exp. Brain Res. 185,                 Santello, M., Soechting, J.F., 1998. Gradual molding of the hand to object contours.
+    111–119. https://doi.org/10.1007/s00221-007-1136-4.                                                  J. Neurophysiol. 79, 1307–1320. https://doi.org/10.1152/jn.1998.79.3.1307.
+d’Avella, A., Saltiel, P., Bizzi, E., 2003. Combinations of muscle synergies in the                  Smeets, J., Brenner, E., 2001. Independent movements of the digits in grasping. Exp.
+    construction of a natural motor behavior. Nat. Neurosci. 6, 300–308. https://doi.                    Brain Res. 139, 92–100. https://doi.org/10.1007/s002210100748.
+    org/10.1038/nn1010.                                                                              Smeets, J.B.J., Martin, J., Brenner, E., 2010. Similarities between digits’ movements in
+Englehart, K., Hudgins, B., 2003. A robust, real-time control scheme for multifunction                   grasping, touching and pushing. Exp. Brain Res. 203, 339–346. https://doi.org/
+    myoelectric control. IEEE Trans. Biomed. Eng. 50, 848–854. https://doi.org/                          10.1007/s00221-010-2236-0.
+    10.1109/TBME.2003.813539.                                                                        Smeets, J.B.J., van der Kooij, K., Brenner, E., 2019. A review of grasping as the
+Grinyagin, I.V., Biryukova, E.V., Maier, M.A., 2005. Kinematic and dynamic synergies of                  movements of digits in space. J. Neurophysiol. 122, 1578–1597. https://doi.org/
+    human precision-grip movements. J. Neurophysiol. 94, 2284–2294. https://doi.org/                     10.1152/jn.00123.2019.
+    10.1152/jn.01310.2004.                                                                           von Schroeder, H.P., Botte, M.J., 1993. The functional significance of the long extensors
+Haggard, P., Wing, A., 1998. Coordination of hand aperture with the spatial path of hand                 and juncturae tendinum in finger extension. J. Hand Surg. Am. 18, 641–647. https://
+    transport. Exp. Brain Res. 118, 286–292. https://doi.org/10.1007/s002210050283.                      doi.org/10.1016/0363-5023(93)90309-Q.
+Hoff, B., Arbib, M.A., 1993. Models of trajectory formation and temporal interaction of
+    reach and grasp. J. Mot. Behav. 25, 175–192. https://doi.org/10.1080/
+    00222895.1993.9942048.
+
+
+
+
+                                                                                                 8
+

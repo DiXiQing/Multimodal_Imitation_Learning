@@ -1,0 +1,36 @@
+{
+  "segment": 22,
+  "start_row": 1998,
+  "end_row": 2057,
+  "onset_row": 2008,
+  "peak_row": 2032,
+  "closure_confirmed_row": 2047,
+  "near_rows": [
+    2035,
+    2077
+  ],
+  "source_start_frame": 1998,
+  "source_end_frame": 2057,
+  "frames": 60,
+  "pre_action_frames": 10,
+  "post_closure_frames": 10,
+  "duration_s": 1.9878175258636475,
+  "distance_column": "index_mcp_object_distance_mm",
+  "aperture_column": "finger_width_mm",
+  "unit": "mm",
+  "mm_per_px": 1.2,
+  "review_flags": [],
+  "trial_name": "20261126_143020",
+  "relative_folder": "20261126_143020",
+  "validation": {
+    "csv_rows": 60,
+    "image_frames": 60,
+    "decoded_video_frames": 60,
+    "original_fields_preserved": true,
+    "image_bytes_preserved": true
+  },
+  "calibration_update": {
+    "backup": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Report\\Calibration_Ferina2\\20261202_131926\\20261126_143020",
+    "source": "User specified 1.2 mm/px; raw px fields unchanged"
+  }
+}

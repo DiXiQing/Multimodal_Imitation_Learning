@@ -1,0 +1,13 @@
+{
+  "metric": "Curve consistency, not model prediction R2",
+  "reference": "Mean across current direct trials; includes scored trial",
+  "grid": [
+    0.15,
+    1,
+    300
+  ],
+  "excluded": [
+    "backup",
+    "review_segments"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "segment": 7,
+  "start_row": 808,
+  "end_row": 843,
+  "onset_row": 818,
+  "peak_row": 834,
+  "closure_confirmed_row": 849,
+  "near_rows": [
+    836,
+    871
+  ],
+  "source_start_frame": 808,
+  "source_end_frame": 843,
+  "frames": 36,
+  "pre_action_frames": 10,
+  "post_closure_frames": null,
+  "duration_s": 1.232064962387085,
+  "distance_column": "index_mcp_object_distance_mm",
+  "aperture_column": "finger_width_mm",
+  "unit": "mm",
+  "mm_per_px": 1.2,
+  "review_flags": [
+    "Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review",
+    "Pre-action 10-frame rest not confirmed; retained for review"
+  ],
+  "trial_name": "20261205_113146",
+  "relative_folder": "20261205_113146",
+  "validation": {
+    "csv_rows": 36,
+    "image_frames": 36,
+    "decoded_video_frames": 36,
+    "original_fields_preserved": true,
+    "image_bytes_preserved": true
+  },
+  "size_label_correction": {
+    "original_size_cm": 3,
+    "actual_size_cm": 4,
+    "export_csv_before_sha256": "1b4986e85a9670132147720f29caa9e0b7e828e9697cbdc07af7b16462dedabb",
+    "changed_columns": [
+      "size_cm",
+      "object_id"
+    ],
+    "measurement_columns_unchanged": true
+  },
+  "recording_source": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\TopView\\TRIAL_Color_black_Size_3cm_20261205_113118_870872",
+  "actual_size_cm": 4,
+  "manual_crop": {
+    "original_time_range": [
+      0.0,
+      1.232064962387085
+    ],
+    "backup": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1205_Collected\\4\\backup\\manual_crop_20261206_203420\\20261205_113146",
+    "note": "Distance tail departure after stable closure; original acquisition measurements unchanged; onset/closure annotations inherited and may require review."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "segment": 23,
+  "start_row": 3375,
+  "end_row": 3420,
+  "onset_row": 3385,
+  "peak_row": 3398,
+  "closure_confirmed_row": 3410,
+  "near_rows": [
+    3399,
+    3425
+  ],
+  "source_start_frame": 3375,
+  "source_end_frame": 3420,
+  "frames": 46,
+  "pre_action_frames": 10,
+  "post_closure_frames": 10,
+  "duration_s": 1.5007972717285156,
+  "distance_column": "index_mcp_object_distance_mm",
+  "aperture_column": "finger_width_mm",
+  "unit": "mm",
+  "mm_per_px": 1.2,
+  "review_flags": [],
+  "trial_name": "20261205_113312",
+  "relative_folder": "4\\20261205_113312",
+  "validation": {
+    "csv_rows": 46,
+    "image_frames": 46,
+    "decoded_video_frames": 46,
+    "original_fields_preserved": true,
+    "image_bytes_preserved": true
+  },
+  "size_label_correction": {
+    "original_size_cm": 3,
+    "actual_size_cm": 4,
+    "export_csv_before_sha256": "964db9f827d86810326846450a1af355958b360b2107bbb4dd04aec53098057e",
+    "changed_columns": [
+      "size_cm",
+      "object_id"
+    ],
+    "measurement_columns_unchanged": true
+  },
+  "recording_source": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\TopView\\TRIAL_Color_black_Size_3cm_20261205_113118_870872",
+  "actual_size_cm": 4
+}

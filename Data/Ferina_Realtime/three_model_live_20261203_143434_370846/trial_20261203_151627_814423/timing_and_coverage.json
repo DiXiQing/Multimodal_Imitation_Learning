@@ -1,0 +1,11 @@
+{
+  "saved_frames": 94,
+  "valid_frames": 89,
+  "common_frames": 78,
+  "input_gap_resets": 5,
+  "observed_fps": 29.02749383295484,
+  "mean_inference_ms": 1.21293076648353,
+  "p95_inference_ms": 1.59684489481151,
+  "mean_detection_ms": 16.09572446706923,
+  "timing_scope": "processing_before_save_ms excludes CSV/video writing, chart and display; observed_fps includes frame loop and pacing"
+}

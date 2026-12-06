@@ -1,0 +1,13 @@
+{
+  "data_root": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina",
+  "epochs": 250,
+  "velocity_method": "LinearFit5",
+  "velocity_scaling": {
+    "mean_mm_s": -130.42239349207017,
+    "std_mm_s": 149.97003756371015
+  },
+  "mlp_width": 32,
+  "spline_lambda": 0.0001,
+  "trial_count": 600,
+  "note": "Deployment fit on all trials. Performance must be reported from CV out-of-fold results, not this fit."
+}

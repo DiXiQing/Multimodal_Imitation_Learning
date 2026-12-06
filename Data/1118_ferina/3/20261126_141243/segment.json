@@ -1,0 +1,43 @@
+{
+  "segment": 22,
+  "start_row": 2851,
+  "end_row": 2892,
+  "onset_row": 2861,
+  "peak_row": 2879,
+  "closure_confirmed_row": null,
+  "near_rows": [
+    2879,
+    2902
+  ],
+  "source_start_frame": 2851,
+  "source_end_frame": 2892,
+  "frames": 42,
+  "pre_action_frames": 10,
+  "post_closure_frames": null,
+  "duration_s": 1.3696544170379639,
+  "distance_column": "index_mcp_object_distance_mm",
+  "aperture_column": "finger_width_mm",
+  "unit": "mm",
+  "mm_per_px": 1.2,
+  "review_flags": [
+    "Pre-action 10-frame rest not confirmed; retained for review",
+    "No confirmed closure plus 10-frame hold; retained for review"
+  ],
+  "trial_name": "20261126_141243",
+  "relative_folder": "20261126_141243",
+  "validation": {
+    "csv_rows": 42,
+    "image_frames": 42,
+    "decoded_video_frames": 42,
+    "original_fields_preserved": true,
+    "image_bytes_preserved": true
+  },
+  "manual_crop": {
+    "original_time_range": [
+      0.0,
+      1.3696544170379639
+    ],
+    "backup": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\3\\backup\\manual_crop_20261202_140323\\20261126_141243",
+    "note": "User screenshot selection; original acquisition measurements unchanged; onset/closure annotations inherited and may require review."
+  }
+}

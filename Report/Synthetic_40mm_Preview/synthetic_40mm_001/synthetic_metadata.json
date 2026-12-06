@@ -1,0 +1,14 @@
+{
+  "synthetic": true,
+  "not_experimental": true,
+  "all_fields_simulated": true,
+  "samples": 55,
+  "nominal_fps": 30,
+  "mm_per_px": 1.2,
+  "t_camera": "Relative synthetic time, not real acquisition epoch",
+  "object_area": "Assumed square face 40 mm at 1.2 mm/px",
+  "signed_distance": "Horizontal hand-center minus object-center offset",
+  "velocity": "Causal trailing up-to-five-sample least squares slope of MCP distance; first sample 0",
+  "valid": "Synthetic geometry validity; does not imply image detection",
+  "limitations": "Illustrative kinematic simulation; no associated images/video; not a calibrated behavioral or camera noise model"
+}

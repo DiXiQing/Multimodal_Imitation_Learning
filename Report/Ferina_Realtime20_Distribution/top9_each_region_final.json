@@ -1,0 +1,440 @@
+[
+  {
+    "region": 1,
+    "distance": [
+      234,
+      272
+    ],
+    "candidates": 18,
+    "winner_available": 11,
+    "selected": [
+      {
+        "trial": "trial_20261203_145123_556182",
+        "duration": 1.0665559768676758,
+        "initial_distance": 258.0618889038181,
+        "lstm_r2": 0.957301218010471,
+        "common_frames": 36,
+        "model_r2": {
+          "Function": 0.9144721060932233,
+          "MLP": 0.9118605698392334,
+          "LSTM": 0.957301218010471
+        },
+        "winner": true,
+        "gap": 0,
+        "selection_id": "1-1"
+      },
+      {
+        "trial": "trial_20261203_145133_312720",
+        "duration": 0.9942495822906494,
+        "initial_distance": 249.21577316851042,
+        "lstm_r2": 0.9502496292171189,
+        "common_frames": 34,
+        "model_r2": {
+          "Function": 0.9268400658584258,
+          "MLP": 0.930029241155595,
+          "LSTM": 0.9502496292171189
+        },
+        "winner": true,
+        "gap": 0,
+        "selection_id": "1-2"
+      },
+      {
+        "trial": "trial_20261203_144429_335735",
+        "duration": 1.035754919052124,
+        "initial_distance": 256.07334359933895,
+        "lstm_r2": 0.9500791085309614,
+        "common_frames": 35,
+        "model_r2": {
+          "Function": 0.930066596475698,
+          "MLP": 0.9002073872058197,
+          "LSTM": 0.9500791085309614
+        },
+        "winner": true,
+        "gap": 0,
+        "selection_id": "1-3"
+      },
+      {
+        "trial": "trial_20261203_145138_894183",
+        "duration": 1.0243661403656006,
+        "initial_distance": 244.47970386388968,
+        "lstm_r2": 0.9431656880350441,
+        "common_frames": 35,
+        "model_r2": {
+          "Function": 0.8946821520125678,
+          "MLP": 0.8784582898171204,
+          "LSTM": 0.9431656880350441
+        },
+        "winner": true,
+        "gap": 0,
+        "selection_id": "1-4"
+      },
+      {
+        "trial": "trial_20261203_145150_148906",
+        "duration": 1.5073561668395996,
+        "initial_distance": 246.1618420703403,
+        "lstm_r2": 0.9325558795585808,
+        "common_frames": 48,
+        "model_r2": {
+          "Function": 0.9155524427481566,
+          "MLP": 0.9113030734811683,
+          "LSTM": 0.9325558795585808
+        },
+        "winner": true,
+        "gap": 0,
+        "selection_id": "1-5"
+      },
+      {
+        "trial": "trial_20261203_144444_029172",
+        "duration": 1.1754200458526611,
+        "initial_distance": 251.74788654822268,
+        "lstm_r2": 0.9311634309758372,
+        "common_frames": 39,
+        "model_r2": {
+          "Function": 0.9277477398877072,
+          "MLP": 0.9037710100521797,
+          "LSTM": 0.9311634309758372
+        },
+        "winner": true,
+        "gap": 0,
+        "selection_id": "1-6"
+      },
+      {
+        "trial": "trial_20261203_144540_865337",
+        "duration": 0.958380937576294,
+        "initial_distance": 244.18926700688235,
+        "lstm_r2": 0.8783167797032803,
+        "common_frames": 33,
+        "model_r2": {
+          "Function": 0.798862696223656,
+          "MLP": 0.7552633799405566,
+          "LSTM": 0.8783167797032803
+        },
+        "winner": true,
+        "gap": 0,
+        "selection_id": "1-7"
+      },
+      {
+        "trial": "trial_20261203_144554_286863",
+        "duration": 0.965644121170044,
+        "initial_distance": 237.17440292808897,
+        "lstm_r2": 0.7821322481305565,
+        "common_frames": 33,
+        "model_r2": {
+          "Function": 0.729166518392788,
+          "MLP": 0.6649375816948826,
+          "LSTM": 0.7821322481305565
+        },
+        "winner": true,
+        "gap": 0,
+        "selection_id": "1-8"
+      },
+      {
+        "trial": "trial_20261203_145207_563282",
+        "duration": 1.6538007259368896,
+        "initial_distance": 255.55537986954786,
+        "lstm_r2": 0.7545497314854339,
+        "common_frames": 52,
+        "model_r2": {
+          "Function": 0.6157204041304909,
+          "MLP": 0.6153025672695277,
+          "LSTM": 0.7545497314854339
+        },
+        "winner": true,
+        "gap": 0,
+        "selection_id": "1-9"
+      }
+    ]
+  },
+  {
+    "region": 2,
+    "distance": [
+      289,
+      322
+    ],
+    "candidates": 10,
+    "winner_available": 4,
+    "selected": [
+      {
+        "trial": "trial_20261203_144709_562019",
+        "duration": 0.9617717266082764,
+        "initial_distance": 311.97470547625727,
+        "lstm_r2": 0.9368661857540121,
+        "common_frames": 33,
+        "model_r2": {
+          "Function": 0.8366332586995342,
+          "MLP": 0.8921480939269958,
+          "LSTM": 0.9368661857540121
+        },
+        "winner": true,
+        "gap": 0,
+        "selection_id": "2-1"
+      },
+      {
+        "trial": "trial_20261203_144701_914527",
+        "duration": 0.9990410804748535,
+        "initial_distance": 303.3090510150481,
+        "lstm_r2": 0.8801072530477096,
+        "common_frames": 34,
+        "model_r2": {
+          "Function": 0.8230610790162372,
+          "MLP": 0.787369401974241,
+          "LSTM": 0.8801072530477096
+        },
+        "winner": true,
+        "gap": 0,
+        "selection_id": "2-2"
+      },
+      {
+        "trial": "trial_20261203_144738_274162",
+        "duration": 0.8909115791320801,
+        "initial_distance": 306.3707716494038,
+        "lstm_r2": 0.8118635075880988,
+        "common_frames": 31,
+        "model_r2": {
+          "Function": 0.7191800320014341,
+          "MLP": 0.7545466661658818,
+          "LSTM": 0.8118635075880988
+        },
+        "winner": true,
+        "gap": 0,
+        "selection_id": "2-3"
+      },
+      {
+        "trial": "trial_20261203_144731_269181",
+        "duration": 0.9248759746551514,
+        "initial_distance": 309.54345328287883,
+        "lstm_r2": 0.7620745969701861,
+        "common_frames": 32,
+        "model_r2": {
+          "Function": 0.7065670851935909,
+          "MLP": 0.717398784947532,
+          "LSTM": 0.7620745969701861
+        },
+        "winner": true,
+        "gap": 0,
+        "selection_id": "2-4"
+      },
+      {
+        "trial": "trial_20261203_145103_528017",
+        "duration": 1.164872169494629,
+        "initial_distance": 307.0923162903491,
+        "lstm_r2": 0.9665271459458853,
+        "common_frames": 39,
+        "model_r2": {
+          "Function": 0.9666689406108507,
+          "MLP": 0.9490951590119615,
+          "LSTM": 0.9665271459458853
+        },
+        "winner": false,
+        "gap": 0.00014179466496544446,
+        "selection_id": "2-5"
+      },
+      {
+        "trial": "trial_20261203_144724_022681",
+        "duration": 0.9711687564849854,
+        "initial_distance": 304.908044927318,
+        "lstm_r2": 0.8735078651868582,
+        "common_frames": 33,
+        "model_r2": {
+          "Function": 0.8764911457058203,
+          "MLP": 0.8399326916202341,
+          "LSTM": 0.8735078651868582
+        },
+        "winner": false,
+        "gap": 0.002983280518962128,
+        "selection_id": "2-6"
+      },
+      {
+        "trial": "trial_20261203_145048_555496",
+        "duration": 1.0630204677581787,
+        "initial_distance": 299.9294861441133,
+        "lstm_r2": 0.9549042747450235,
+        "common_frames": 36,
+        "model_r2": {
+          "Function": 0.916993923686354,
+          "MLP": 0.9674937532310696,
+          "LSTM": 0.9549042747450235
+        },
+        "winner": false,
+        "gap": 0.01258947848604608,
+        "selection_id": "2-7"
+      },
+      {
+        "trial": "trial_20261203_145042_258930",
+        "duration": 1.200951337814331,
+        "initial_distance": 296.4690156416934,
+        "lstm_r2": 0.9545288309991019,
+        "common_frames": 40,
+        "model_r2": {
+          "Function": 0.930003899759236,
+          "MLP": 0.97310585143465,
+          "LSTM": 0.9545288309991019
+        },
+        "winner": false,
+        "gap": 0.018577020435548097,
+        "selection_id": "2-8"
+      },
+      {
+        "trial": "trial_20261203_145053_391953",
+        "duration": 1.1659083366394043,
+        "initial_distance": 306.5682169661882,
+        "lstm_r2": 0.9142111011580574,
+        "common_frames": 39,
+        "model_r2": {
+          "Function": 0.9506327117748989,
+          "MLP": 0.9240178368022803,
+          "LSTM": 0.9142111011580574
+        },
+        "winner": false,
+        "gap": 0.03642161061684157,
+        "selection_id": "2-9"
+      }
+    ]
+  },
+  {
+    "region": 3,
+    "distance": [
+      329,
+      360
+    ],
+    "candidates": 21,
+    "winner_available": 14,
+    "selected": [
+      {
+        "trial": "trial_20261203_144942_702210",
+        "duration": 1.0375850200653076,
+        "initial_distance": 338.5411720884561,
+        "lstm_r2": 0.9816175320877905,
+        "common_frames": 35,
+        "model_r2": {
+          "Function": 0.8815594242966525,
+          "MLP": 0.9401797063422166,
+          "LSTM": 0.9816175320877905
+        },
+        "winner": true,
+        "gap": 0,
+        "selection_id": "3-1"
+      },
+      {
+        "trial": "trial_20261203_144930_047201",
+        "duration": 1.0758028030395508,
+        "initial_distance": 346.7846363487541,
+        "lstm_r2": 0.9742108517211792,
+        "common_frames": 36,
+        "model_r2": {
+          "Function": 0.8296503079612918,
+          "MLP": 0.927474561081148,
+          "LSTM": 0.9742108517211792
+        },
+        "winner": true,
+        "gap": 0,
+        "selection_id": "3-2"
+      },
+      {
+        "trial": "trial_20261203_144913_715138",
+        "duration": 1.0973196029663086,
+        "initial_distance": 352.5939265693085,
+        "lstm_r2": 0.9565179867553817,
+        "common_frames": 37,
+        "model_r2": {
+          "Function": 0.8338532486332535,
+          "MLP": 0.922332034723838,
+          "LSTM": 0.9565179867553817
+        },
+        "winner": true,
+        "gap": 0,
+        "selection_id": "3-3"
+      },
+      {
+        "trial": "trial_20261203_145006_403362",
+        "duration": 1.3679397106170654,
+        "initial_distance": 344.43884605053734,
+        "lstm_r2": 0.9529187154377682,
+        "common_frames": 45,
+        "model_r2": {
+          "Function": 0.9172716767764159,
+          "MLP": 0.8971601610678249,
+          "LSTM": 0.9529187154377682
+        },
+        "winner": true,
+        "gap": 0,
+        "selection_id": "3-4"
+      },
+      {
+        "trial": "trial_20261203_145025_095751",
+        "duration": 1.2869746685028076,
+        "initial_distance": 341.04413617640824,
+        "lstm_r2": 0.948958788785055,
+        "common_frames": 42,
+        "model_r2": {
+          "Function": 0.9454024782515323,
+          "MLP": 0.8852054736814732,
+          "LSTM": 0.948958788785055
+        },
+        "winner": true,
+        "gap": 0,
+        "selection_id": "3-5"
+      },
+      {
+        "trial": "trial_20261203_145428_690348",
+        "duration": 2.1349527835845947,
+        "initial_distance": 332.71172489046194,
+        "lstm_r2": 0.9477899462328356,
+        "common_frames": 67,
+        "model_r2": {
+          "Function": 0.9002857653105175,
+          "MLP": 0.8716808033642052,
+          "LSTM": 0.9477899462328356
+        },
+        "winner": true,
+        "gap": 0,
+        "selection_id": "3-6"
+      },
+      {
+        "trial": "trial_20261203_145012_616317",
+        "duration": 1.179100751876831,
+        "initial_distance": 340.2818881992335,
+        "lstm_r2": 0.9458170469594848,
+        "common_frames": 39,
+        "model_r2": {
+          "Function": 0.8379128218481698,
+          "MLP": 0.9303409156745206,
+          "LSTM": 0.9458170469594848
+        },
+        "winner": true,
+        "gap": 0,
+        "selection_id": "3-7"
+      },
+      {
+        "trial": "trial_20261203_144959_442335",
+        "duration": 1.0672540664672852,
+        "initial_distance": 336.8634121203304,
+        "lstm_r2": 0.9427189412314978,
+        "common_frames": 36,
+        "model_r2": {
+          "Function": 0.7891530219279952,
+          "MLP": 0.9402776121215131,
+          "LSTM": 0.9427189412314978
+        },
+        "winner": true,
+        "gap": 0,
+        "selection_id": "3-8"
+      },
+      {
+        "trial": "trial_20261203_145018_309565",
+        "duration": 1.0721924304962158,
+        "initial_distance": 344.4441454000329,
+        "lstm_r2": 0.8868927388783527,
+        "common_frames": 36,
+        "model_r2": {
+          "Function": 0.8549414773496051,
+          "MLP": 0.8118610179452509,
+          "LSTM": 0.8868927388783527
+        },
+        "winner": true,
+        "gap": 0,
+        "selection_id": "3-9"
+      }
+    ]
+  }
+]

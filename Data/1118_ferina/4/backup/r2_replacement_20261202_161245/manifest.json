@@ -1,0 +1,46 @@
+{
+  "reference": "Fixed mean of 200 current trials before replacement; not recalculated after selection",
+  "incoming": [
+    {
+      "trial": "20261118_124204",
+      "r2": 0.45705134216079046,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\4\\backup\\20261118_124204",
+      "origin": "backup"
+    },
+    {
+      "trial": "20261118_123837",
+      "r2": -0.001990255011426134,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\4\\backup\\20261118_123837",
+      "origin": "backup"
+    },
+    {
+      "trial": "20261118_124426",
+      "r2": -0.08407892493540281,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\4\\backup\\20261118_124426",
+      "origin": "backup"
+    }
+  ],
+  "outgoing": [
+    {
+      "trial": "20261125_124402",
+      "r2": -0.17542763202102307,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\4\\20261125_124402",
+      "origin": "current"
+    },
+    {
+      "trial": "20261125_124451",
+      "r2": -0.18355956629655834,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\4\\20261125_124451",
+      "origin": "current"
+    },
+    {
+      "trial": "20261118_124329",
+      "r2": -0.21592864515245114,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\4\\20261118_124329",
+      "origin": "current"
+    }
+  ],
+  "candidates": 227,
+  "retained": 200,
+  "cutoff": -0.141810826086479
+}

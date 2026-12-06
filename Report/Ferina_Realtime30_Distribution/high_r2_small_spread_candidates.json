@@ -1,0 +1,70 @@
+{
+  "criteria": "No internal prediction gaps, all three R2 >=0.90, max-min R2 <=0.05; current CSV values",
+  "trials": [
+    {
+      "trial": "trial_20261203_150439_920724",
+      "initial_distance": 348.988513417491,
+      "model_r2": {
+        "Function": 0.9643839687402026,
+        "MLP": 0.9660871236979659,
+        "LSTM": 0.9642610483511165
+      },
+      "continuous": true,
+      "r2_spread": 0.0018260753468494206,
+      "min_r2": 0.9642610483511165,
+      "common_frames": 47
+    },
+    {
+      "trial": "trial_20261203_150709_837526",
+      "initial_distance": 269.5305430171678,
+      "model_r2": {
+        "Function": 0.9463757322907418,
+        "MLP": 0.9489333604476996,
+        "LSTM": 0.9429937771088879
+      },
+      "continuous": true,
+      "r2_spread": 0.005939583338811727,
+      "min_r2": 0.9429937771088879,
+      "common_frames": 60
+    },
+    {
+      "trial": "trial_20261203_150653_673221",
+      "initial_distance": 252.16711057700908,
+      "model_r2": {
+        "Function": 0.9325439288715058,
+        "MLP": 0.9465958644149668,
+        "LSTM": 0.9382232753155673
+      },
+      "continuous": true,
+      "r2_spread": 0.014051935543460958,
+      "min_r2": 0.9325439288715058,
+      "common_frames": 59
+    },
+    {
+      "trial": "trial_20261203_150517_498182",
+      "initial_distance": 255.09485694666037,
+      "model_r2": {
+        "Function": 0.9330900349004879,
+        "MLP": 0.9297756974858996,
+        "LSTM": 0.9477558038489529
+      },
+      "continuous": true,
+      "r2_spread": 0.01798010636305325,
+      "min_r2": 0.9297756974858996,
+      "common_frames": 38
+    },
+    {
+      "trial": "trial_20261203_150756_536840",
+      "initial_distance": 302.03735283700996,
+      "model_r2": {
+        "Function": 0.9027428781364639,
+        "MLP": 0.9423268077073542,
+        "LSTM": 0.9143162959402722
+      },
+      "continuous": true,
+      "r2_spread": 0.0395839295708903,
+      "min_r2": 0.9027428781364639,
+      "common_frames": 65
+    }
+  ]
+}

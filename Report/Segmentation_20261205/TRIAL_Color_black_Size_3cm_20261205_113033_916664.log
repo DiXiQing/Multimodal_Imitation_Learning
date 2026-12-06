@@ -1,0 +1,13 @@
+DETECTED TRIAL_Color_black_Size_3cm_20261205_113033_916664 candidates 5 review 2
+1 45 62 0.59 ['Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review', 'No confirmed distant closed rest before action', 'Pre-action 10-frame rest not confirmed; retained for review', 'No confirmed closure plus 10-frame hold; retained for review', 'Insufficient pre-action margin']
+2 102 122 0.67 ['Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review', 'No confirmed distant closed rest before action', 'Pre-action 10-frame rest not confirmed; retained for review', 'Insufficient pre-action margin']
+3 149 187 1.27 []
+4 222 261 1.32 []
+5 299 340 1.36 []
+Detected 5 candidates; 2 need review; missing intervals [{'start_row': 44, 'end_row': 44, 'source_start_frame': '44', 'source_end_frame': '44', 'frames': 1}, {'start_row': 101, 'end_row': 101, 'source_start_frame': '101', 'source_end_frame': '101', 'frames': 1}]
+001: 45-62, 18 frames, flags=['Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review', 'No confirmed distant closed rest before action', 'Pre-action 10-frame rest not confirmed; retained for review', 'No confirmed closure plus 10-frame hold; retained for review', 'Insufficient pre-action margin']
+002: 102-122, 21 frames, flags=['Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review', 'No confirmed distant closed rest before action', 'Pre-action 10-frame rest not confirmed; retained for review', 'Insufficient pre-action margin']
+003: 149-187, 39 frames, flags=[]
+004: 222-261, 40 frames, flags=[]
+005: 299-340, 42 frames, flags=[]
+ALL VALIDATED

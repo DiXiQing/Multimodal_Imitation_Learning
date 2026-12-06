@@ -1,0 +1,4760 @@
+{
+  "method": "Lowest equal-weight mean MAE across Function, MLP and LSTM on their shared valid frames; exclude review-required, detection<90%, prediction coverage<80%, fewer than 5 common frames",
+  "interpretation": "Post-hoc best-case subset selected on observed errors. Not an unbiased estimate of full-session performance.",
+  "rankings": [
+    {
+      "trial": "trial_20261203_143449_071700",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_143449_071700",
+      "status": "review_required",
+      "rows": 257,
+      "common_frames": 253,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9844357976653697,
+      "eligible": false,
+      "mae_by_model": {
+        "Function": 19.431485287738848,
+        "MLP": 18.636773451771962,
+        "LSTM": 18.375457428293082
+      },
+      "ranking_mean_mae": 18.81457205593463,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_143504_336704",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_143504_336704",
+      "status": "review_required",
+      "rows": 159,
+      "common_frames": 1,
+      "detection_coverage": 0.3710691823899371,
+      "prediction_coverage": 0.006289308176100629,
+      "eligible": false,
+      "mae_by_model": {
+        "Function": 5.916861634230673,
+        "MLP": 5.8377677864024795,
+        "LSTM": 6.894209473437846
+      },
+      "ranking_mean_mae": 6.216279631357,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_143519_463971",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_143519_463971",
+      "status": "review_required",
+      "rows": 97,
+      "common_frames": 13,
+      "detection_coverage": 0.5670103092783505,
+      "prediction_coverage": 0.13402061855670103,
+      "eligible": false,
+      "mae_by_model": {
+        "Function": 7.286820693705521,
+        "MLP": 7.129189548534982,
+        "LSTM": 7.220747341210233
+      },
+      "ranking_mean_mae": 7.212252527816912,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_143844_990461",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_143844_990461",
+      "status": "review_required",
+      "rows": 91,
+      "common_frames": 63,
+      "detection_coverage": 0.7362637362637363,
+      "prediction_coverage": 0.6923076923076923,
+      "eligible": false,
+      "mae_by_model": {
+        "Function": 17.835466196269035,
+        "MLP": 18.26245738533619,
+        "LSTM": 18.077654146137505
+      },
+      "ranking_mean_mae": 18.058525909247578,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_143857_722867",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_143857_722867",
+      "status": "review_required",
+      "rows": 134,
+      "common_frames": 130,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9701492537313433,
+      "eligible": false,
+      "mae_by_model": {
+        "Function": 176436.10601047848,
+        "MLP": 100.6789598331256,
+        "LSTM": 24.67137385411013
+      },
+      "ranking_mean_mae": 58853.818781388574,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_143906_751467",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_143906_751467",
+      "status": "review_required",
+      "rows": 89,
+      "common_frames": 63,
+      "detection_coverage": 0.7752808988764045,
+      "prediction_coverage": 0.7078651685393258,
+      "eligible": false,
+      "mae_by_model": {
+        "Function": 20.191650806396346,
+        "MLP": 20.457061145313606,
+        "LSTM": 20.443213914654308
+      },
+      "ranking_mean_mae": 20.363975288788087,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_143912_864860",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_143912_864860",
+      "status": "retained",
+      "rows": 43,
+      "common_frames": 43,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 25.92026129510898,
+        "MLP": 27.267658641681706,
+        "LSTM": 26.473171292097515
+      },
+      "ranking_mean_mae": 26.553697076296064,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_143920_075095",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_143920_075095",
+      "status": "retained",
+      "rows": 44,
+      "common_frames": 44,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 24.897439458364524,
+        "MLP": 25.788257033122793,
+        "LSTM": 24.99529016019675
+      },
+      "ranking_mean_mae": 25.226995550561355,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_144342_760132",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144342_760132",
+      "status": "retained",
+      "rows": 42,
+      "common_frames": 42,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 7.518681991625904,
+        "MLP": 6.745705250781292,
+        "LSTM": 8.106544796647531
+      },
+      "ranking_mean_mae": 7.456977346351576,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_144355_987358",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144355_987358",
+      "status": "retained",
+      "rows": 71,
+      "common_frames": 71,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 8.216808007285438,
+        "MLP": 9.493471721362527,
+        "LSTM": 7.046335856813202
+      },
+      "ranking_mean_mae": 8.252205195153723,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_144410_848467",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144410_848467",
+      "status": "retained",
+      "rows": 39,
+      "common_frames": 39,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 10.563682179159567,
+        "MLP": 11.17139812835404,
+        "LSTM": 9.703136310122364
+      },
+      "ranking_mean_mae": 10.47940553921199,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_144419_178339",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144419_178339",
+      "status": "retained",
+      "rows": 62,
+      "common_frames": 62,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 8.76774518828574,
+        "MLP": 9.3968483787419,
+        "LSTM": 7.578689291678455
+      },
+      "ranking_mean_mae": 8.581094286235365,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_144429_335735",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144429_335735",
+      "status": "retained",
+      "rows": 35,
+      "common_frames": 35,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.6622547140465427,
+        "MLP": 2.5941809160681615,
+        "LSTM": 2.3713926292982626
+      },
+      "ranking_mean_mae": 2.542609419804322,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_144444_029172",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144444_029172",
+      "status": "retained",
+      "rows": 39,
+      "common_frames": 39,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.8252863089865343,
+        "MLP": 3.3029357143517246,
+        "LSTM": 2.744085044560808
+      },
+      "ranking_mean_mae": 2.957435689299689,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_144451_951765",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144451_951765",
+      "status": "retained",
+      "rows": 57,
+      "common_frames": 57,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.739282472974518,
+        "MLP": 3.4143949184177305,
+        "LSTM": 3.8359842630283394
+      },
+      "ranking_mean_mae": 3.3298872181401955,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_144518_239255",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144518_239255",
+      "status": "retained",
+      "rows": 37,
+      "common_frames": 37,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 1.7737567729403263,
+        "MLP": 2.2008490260739317,
+        "LSTM": 2.189993963992163
+      },
+      "ranking_mean_mae": 2.054866587668807,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_144540_865337",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144540_865337",
+      "status": "retained",
+      "rows": 33,
+      "common_frames": 33,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 6.357439927274134,
+        "MLP": 6.212281621756502,
+        "LSTM": 4.759059644849427
+      },
+      "ranking_mean_mae": 5.77626039796002,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_144554_286863",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144554_286863",
+      "status": "retained",
+      "rows": 33,
+      "common_frames": 33,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 6.292337631598603,
+        "MLP": 6.719495268254064,
+        "LSTM": 5.442205339258767
+      },
+      "ranking_mean_mae": 6.151346079703811,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_144610_964251",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144610_964251",
+      "status": "retained",
+      "rows": 32,
+      "common_frames": 32,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.865583152145918,
+        "MLP": 6.400630422882863,
+        "LSTM": 6.069135600871221
+      },
+      "ranking_mean_mae": 6.111783058633335,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_144624_986945",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144624_986945",
+      "status": "retained",
+      "rows": 35,
+      "common_frames": 35,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.0289752782583923,
+        "MLP": 2.0544303962613455,
+        "LSTM": 2.447792166081789
+      },
+      "ranking_mean_mae": 2.510399280200509,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_144634_672224",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144634_672224",
+      "status": "retained",
+      "rows": 32,
+      "common_frames": 32,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.810535995138423,
+        "MLP": 2.8055558042583293,
+        "LSTM": 2.8854613355721703
+      },
+      "ranking_mean_mae": 3.5005177116563075,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_144701_914527",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144701_914527",
+      "status": "retained",
+      "rows": 34,
+      "common_frames": 34,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.106313693085243,
+        "MLP": 4.340321462269677,
+        "LSTM": 3.2610352087427277
+      },
+      "ranking_mean_mae": 3.9025567880325487,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_144709_562019",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144709_562019",
+      "status": "retained",
+      "rows": 33,
+      "common_frames": 33,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.682931625777046,
+        "MLP": 3.501766774365528,
+        "LSTM": 2.6967410264716567
+      },
+      "ranking_mean_mae": 3.2938131422047436,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_144716_769143",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144716_769143",
+      "status": "retained",
+      "rows": 34,
+      "common_frames": 34,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 8.014088316671376,
+        "MLP": 7.636083643777134,
+        "LSTM": 7.481090977016633
+      },
+      "ranking_mean_mae": 7.710420979155049,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_144724_022681",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144724_022681",
+      "status": "retained",
+      "rows": 33,
+      "common_frames": 33,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.6991352085803637,
+        "MLP": 4.269498163064527,
+        "LSTM": 3.895655730119673
+      },
+      "ranking_mean_mae": 3.954763033921521,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_144731_269181",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144731_269181",
+      "status": "retained",
+      "rows": 32,
+      "common_frames": 32,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.890669727871073,
+        "MLP": 5.073596216834787,
+        "LSTM": 5.171696396809187
+      },
+      "ranking_mean_mae": 5.378654113838349,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_144738_274162",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144738_274162",
+      "status": "retained",
+      "rows": 31,
+      "common_frames": 31,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 6.129285719850612,
+        "MLP": 4.915524707755161,
+        "LSTM": 4.506599193451546
+      },
+      "ranking_mean_mae": 5.183803207019106,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_144805_880527",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144805_880527",
+      "status": "retained",
+      "rows": 33,
+      "common_frames": 18,
+      "detection_coverage": 0.8484848484848485,
+      "prediction_coverage": 0.5454545454545454,
+      "eligible": false,
+      "mae_by_model": {
+        "Function": 7.187935732740284,
+        "MLP": 2.9743523177674316,
+        "LSTM": 6.047046789080219
+      },
+      "ranking_mean_mae": 5.403111613195978,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_144825_336215",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144825_336215",
+      "status": "retained",
+      "rows": 38,
+      "common_frames": 38,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.627527350344169,
+        "MLP": 6.149159467695909,
+        "LSTM": 4.260357527827104
+      },
+      "ranking_mean_mae": 5.345681448622393,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_144835_332075",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144835_332075",
+      "status": "retained",
+      "rows": 38,
+      "common_frames": 33,
+      "detection_coverage": 0.9736842105263158,
+      "prediction_coverage": 0.868421052631579,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.3961438271401496,
+        "MLP": 2.810089003971242,
+        "LSTM": 4.589613379391417
+      },
+      "ranking_mean_mae": 3.265282070167603,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_144846_230683",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144846_230683",
+      "status": "retained",
+      "rows": 36,
+      "common_frames": 31,
+      "detection_coverage": 0.9722222222222222,
+      "prediction_coverage": 0.8611111111111112,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.424839917455959,
+        "MLP": 4.735297713139202,
+        "LSTM": 5.324670192428613
+      },
+      "ranking_mean_mae": 4.828269274341258,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_144902_664694",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144902_664694",
+      "status": "retained",
+      "rows": 42,
+      "common_frames": 42,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.717004406222739,
+        "MLP": 6.722090364392595,
+        "LSTM": 5.235859360915469
+      },
+      "ranking_mean_mae": 5.8916513771769345,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_144913_715138",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144913_715138",
+      "status": "retained",
+      "rows": 37,
+      "common_frames": 37,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.871112693560691,
+        "MLP": 3.59949766029231,
+        "LSTM": 2.533774673969556
+      },
+      "ranking_mean_mae": 3.668128342607519,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_144919_487012",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144919_487012",
+      "status": "retained",
+      "rows": 36,
+      "common_frames": 36,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.161953025716071,
+        "MLP": 4.788449156060697,
+        "LSTM": 4.04650797474873
+      },
+      "ranking_mean_mae": 3.998970052175166,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_144924_931845",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144924_931845",
+      "status": "retained",
+      "rows": 38,
+      "common_frames": 38,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.3442546263146467,
+        "MLP": 6.053328241800269,
+        "LSTM": 4.839481467735061
+      },
+      "ranking_mean_mae": 4.745688111949993,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_144930_047201",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144930_047201",
+      "status": "retained",
+      "rows": 36,
+      "common_frames": 36,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.040831007012979,
+        "MLP": 2.8837038599893017,
+        "LSTM": 1.756775368562824
+      },
+      "ranking_mean_mae": 2.5604367451883685,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_144937_643779",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144937_643779",
+      "status": "retained",
+      "rows": 35,
+      "common_frames": 35,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.339195948554509,
+        "MLP": 4.951665952229908,
+        "LSTM": 4.5904133134167475
+      },
+      "ranking_mean_mae": 4.627091738067055,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_144942_702210",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144942_702210",
+      "status": "retained",
+      "rows": 35,
+      "common_frames": 35,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.7436014443367585,
+        "MLP": 2.6769412903932452,
+        "LSTM": 1.2845169941534127
+      },
+      "ranking_mean_mae": 2.235019909627806,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_144959_442335",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144959_442335",
+      "status": "retained",
+      "rows": 36,
+      "common_frames": 36,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.590671459774292,
+        "MLP": 2.221055435637314,
+        "LSTM": 2.089479877640832
+      },
+      "ranking_mean_mae": 2.6337355910174796,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145006_403362",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145006_403362",
+      "status": "retained",
+      "rows": 45,
+      "common_frames": 45,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.7594677991154026,
+        "MLP": 2.9316449594816167,
+        "LSTM": 2.0268980720456993
+      },
+      "ranking_mean_mae": 2.572670276880906,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145012_616317",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145012_616317",
+      "status": "retained",
+      "rows": 39,
+      "common_frames": 39,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.394315085892057,
+        "MLP": 2.205593439486373,
+        "LSTM": 2.1163081239737087
+      },
+      "ranking_mean_mae": 2.572072216450713,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145018_309565",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145018_309565",
+      "status": "retained",
+      "rows": 36,
+      "common_frames": 36,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.7105356730921937,
+        "MLP": 4.320145913314224,
+        "LSTM": 2.9518606507600262
+      },
+      "ranking_mean_mae": 3.660847412388815,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_145025_095751",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145025_095751",
+      "status": "retained",
+      "rows": 42,
+      "common_frames": 42,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.4318960489346813,
+        "MLP": 3.643065578104677,
+        "LSTM": 2.534596880640078
+      },
+      "ranking_mean_mae": 2.869852835893145,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145042_258930",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145042_258930",
+      "status": "retained",
+      "rows": 40,
+      "common_frames": 40,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.8981755972622443,
+        "MLP": 1.6825044111525522,
+        "LSTM": 2.3924322398479583
+      },
+      "ranking_mean_mae": 2.3243707494209183,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145048_555496",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145048_555496",
+      "status": "retained",
+      "rows": 36,
+      "common_frames": 36,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.933705367073637,
+        "MLP": 1.905363542261176,
+        "LSTM": 2.3507209259360913
+      },
+      "ranking_mean_mae": 2.396596611756968,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145053_391953",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145053_391953",
+      "status": "retained",
+      "rows": 39,
+      "common_frames": 39,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.3836485476488862,
+        "MLP": 3.081712767455217,
+        "LSTM": 3.3604109903614265
+      },
+      "ranking_mean_mae": 2.9419241018218436,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145058_358239",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145058_358239",
+      "status": "retained",
+      "rows": 40,
+      "common_frames": 40,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.8205163537969526,
+        "MLP": 3.971325726872491,
+        "LSTM": 3.8693857831260545
+      },
+      "ranking_mean_mae": 3.5537426212651657,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145103_528017",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145103_528017",
+      "status": "retained",
+      "rows": 39,
+      "common_frames": 39,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 1.697357131959706,
+        "MLP": 2.0112268581940875,
+        "LSTM": 1.6701246327793224
+      },
+      "ranking_mean_mae": 1.7929028743110387,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145117_973764",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145117_973764",
+      "status": "retained",
+      "rows": 38,
+      "common_frames": 38,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.397736330388567,
+        "MLP": 3.5106945327031425,
+        "LSTM": 3.3419275039072747
+      },
+      "ranking_mean_mae": 3.416786122332995,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145123_556182",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145123_556182",
+      "status": "retained",
+      "rows": 36,
+      "common_frames": 36,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.0805218311341984,
+        "MLP": 2.89051053682285,
+        "LSTM": 2.400244074067096
+      },
+      "ranking_mean_mae": 2.790425480674715,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145128_406969",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145128_406969",
+      "status": "retained",
+      "rows": 36,
+      "common_frames": 36,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.303641205137801,
+        "MLP": 2.447343984892183,
+        "LSTM": 2.482762197716847
+      },
+      "ranking_mean_mae": 2.4112491292489437,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145133_312720",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145133_312720",
+      "status": "retained",
+      "rows": 34,
+      "common_frames": 34,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.0741645827127893,
+        "MLP": 3.1783215446846382,
+        "LSTM": 2.8321727043547504
+      },
+      "ranking_mean_mae": 3.0282196105840593,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145138_894183",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145138_894183",
+      "status": "retained",
+      "rows": 35,
+      "common_frames": 35,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.902879482833508,
+        "MLP": 3.7419884855598884,
+        "LSTM": 2.8214319346221473
+      },
+      "ranking_mean_mae": 3.488766634338514,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145150_148906",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145150_148906",
+      "status": "retained",
+      "rows": 48,
+      "common_frames": 48,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.5305208176885023,
+        "MLP": 2.5731795045814585,
+        "LSTM": 2.629250061376147
+      },
+      "ranking_mean_mae": 2.577650127882036,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145155_596244",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145155_596244",
+      "status": "retained",
+      "rows": 56,
+      "common_frames": 56,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 8.32092701311688,
+        "MLP": 8.077237745160007,
+        "LSTM": 6.458502350457148
+      },
+      "ranking_mean_mae": 7.618889036244678,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_145201_922454",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145201_922454",
+      "status": "retained",
+      "rows": 48,
+      "common_frames": 48,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.654983981951086,
+        "MLP": 5.175151453113996,
+        "LSTM": 4.862474765140884
+      },
+      "ranking_mean_mae": 5.230870066735322,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_145207_563282",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145207_563282",
+      "status": "retained",
+      "rows": 52,
+      "common_frames": 52,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 8.011178544307539,
+        "MLP": 7.535237668072914,
+        "LSTM": 6.333776580577212
+      },
+      "ranking_mean_mae": 7.293397597652555,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_145213_574910",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145213_574910",
+      "status": "retained",
+      "rows": 52,
+      "common_frames": 52,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 14.914166367429864,
+        "MLP": 14.800362795036769,
+        "LSTM": 13.589159726744962
+      },
+      "ranking_mean_mae": 14.434562963070531,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_145230_137665",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145230_137665",
+      "status": "retained",
+      "rows": 57,
+      "common_frames": 57,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 8.29431496445095,
+        "MLP": 8.482066393125459,
+        "LSTM": 7.140284443508517
+      },
+      "ranking_mean_mae": 7.972221933694975,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_145236_602374",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145236_602374",
+      "status": "retained",
+      "rows": 54,
+      "common_frames": 54,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 9.719093741388406,
+        "MLP": 9.927855634724684,
+        "LSTM": 8.57215082257008
+      },
+      "ranking_mean_mae": 9.40636673289439,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_145242_363819",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145242_363819",
+      "status": "retained",
+      "rows": 54,
+      "common_frames": 50,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9259259259259259,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 8.68317754299436,
+        "MLP": 9.249024244613674,
+        "LSTM": 10.480055621287308
+      },
+      "ranking_mean_mae": 9.470752469631782,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_145249_311923",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145249_311923",
+      "status": "retained",
+      "rows": 81,
+      "common_frames": 81,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 9.961522783879603,
+        "MLP": 10.17774847191287,
+        "LSTM": 9.644154764867203
+      },
+      "ranking_mean_mae": 9.927808673553224,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_145256_797196",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145256_797196",
+      "status": "retained",
+      "rows": 59,
+      "common_frames": 59,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 10.041740860861749,
+        "MLP": 9.976021190183358,
+        "LSTM": 8.76017580235411
+      },
+      "ranking_mean_mae": 9.592645951133072,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_145332_625986",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145332_625986",
+      "status": "retained",
+      "rows": 60,
+      "common_frames": 60,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 7.291164212855582,
+        "MLP": 6.86538335838674,
+        "LSTM": 8.174594363267857
+      },
+      "ranking_mean_mae": 7.443713978170059,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_145339_770044",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145339_770044",
+      "status": "retained",
+      "rows": 61,
+      "common_frames": 61,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.010151984049434,
+        "MLP": 3.896129966065716,
+        "LSTM": 4.676898434503944
+      },
+      "ranking_mean_mae": 4.194393461539698,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_145354_753954",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145354_753954",
+      "status": "retained",
+      "rows": 62,
+      "common_frames": 62,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 6.796178057256699,
+        "MLP": 6.856512900979859,
+        "LSTM": 7.886452264234519
+      },
+      "ranking_mean_mae": 7.1797144074903585,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_145401_827564",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145401_827564",
+      "status": "retained",
+      "rows": 74,
+      "common_frames": 74,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.567168860627058,
+        "MLP": 4.645170905960032,
+        "LSTM": 3.9214382094033295
+      },
+      "ranking_mean_mae": 4.377925991996807,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_145407_949572",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145407_949572",
+      "status": "retained",
+      "rows": 73,
+      "common_frames": 73,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.906175410690984,
+        "MLP": 4.168819923416933,
+        "LSTM": 4.839182582730106
+      },
+      "ranking_mean_mae": 4.638059305612675,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_145414_386105",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145414_386105",
+      "status": "retained",
+      "rows": 67,
+      "common_frames": 67,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.8754773753254517,
+        "MLP": 3.8561841594640596,
+        "LSTM": 3.9295757813160472
+      },
+      "ranking_mean_mae": 3.8870791053685196,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_145421_365689",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145421_365689",
+      "status": "retained",
+      "rows": 64,
+      "common_frames": 64,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.5376929366851844,
+        "MLP": 4.127421358819894,
+        "LSTM": 3.0630735940128027
+      },
+      "ranking_mean_mae": 3.5760626298392935,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145428_690348",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145428_690348",
+      "status": "retained",
+      "rows": 67,
+      "common_frames": 67,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.91087504211071,
+        "MLP": 3.5097435504652044,
+        "LSTM": 2.1130301736826933
+      },
+      "ranking_mean_mae": 2.8445495887528693,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145435_425120",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145435_425120",
+      "status": "retained",
+      "rows": 70,
+      "common_frames": 70,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 6.289276525400569,
+        "MLP": 5.813388459268232,
+        "LSTM": 5.475546830320873
+      },
+      "ranking_mean_mae": 5.8594039383298915,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150212_055059",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150212_055059",
+      "status": "retained",
+      "rows": 33,
+      "common_frames": 33,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 8.594490865453121,
+        "MLP": 6.5516361143673825,
+        "LSTM": 4.744871539545437
+      },
+      "ranking_mean_mae": 6.630332839788647,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150217_447957",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150217_447957",
+      "status": "retained",
+      "rows": 31,
+      "common_frames": 26,
+      "detection_coverage": 0.967741935483871,
+      "prediction_coverage": 0.8387096774193549,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 7.534523080052646,
+        "MLP": 5.989211801925887,
+        "LSTM": 5.570880193257675
+      },
+      "ranking_mean_mae": 6.364871691745403,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150225_716871",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150225_716871",
+      "status": "retained",
+      "rows": 32,
+      "common_frames": 32,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 6.215379960721438,
+        "MLP": 4.951946896553417,
+        "LSTM": 3.7775740354983647
+      },
+      "ranking_mean_mae": 4.9816336309244065,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150230_711876",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150230_711876",
+      "status": "retained",
+      "rows": 33,
+      "common_frames": 33,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.050734434165562,
+        "MLP": 4.298539988736659,
+        "LSTM": 2.2883056301382974
+      },
+      "ranking_mean_mae": 3.8791933510135053,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150237_063926",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150237_063926",
+      "status": "retained",
+      "rows": 31,
+      "common_frames": 29,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9354838709677419,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.947311886847386,
+        "MLP": 5.639533971857748,
+        "LSTM": 4.9756460435426195
+      },
+      "ranking_mean_mae": 5.520830634082585,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150243_398400",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150243_398400",
+      "status": "retained",
+      "rows": 31,
+      "common_frames": 31,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 6.142670874417178,
+        "MLP": 4.766284310920556,
+        "LSTM": 3.7010708694391785
+      },
+      "ranking_mean_mae": 4.870008684925637,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150250_764796",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150250_764796",
+      "status": "retained",
+      "rows": 31,
+      "common_frames": 31,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 6.304034818043015,
+        "MLP": 4.498483691314306,
+        "LSTM": 3.447710328093845
+      },
+      "ranking_mean_mae": 4.750076279150388,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150302_185094",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150302_185094",
+      "status": "retained",
+      "rows": 31,
+      "common_frames": 28,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9032258064516129,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.457601997942454,
+        "MLP": 3.55703820502466,
+        "LSTM": 2.7029790766331336
+      },
+      "ranking_mean_mae": 3.9058730932000834,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150306_817355",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150306_817355",
+      "status": "retained",
+      "rows": 33,
+      "common_frames": 33,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 6.262611262067796,
+        "MLP": 4.032099114960771,
+        "LSTM": 3.6232425563301898
+      },
+      "ranking_mean_mae": 4.639317644452919,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150312_935156",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150312_935156",
+      "status": "retained",
+      "rows": 32,
+      "common_frames": 32,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.051006449337149,
+        "MLP": 3.0040886176779886,
+        "LSTM": 2.6069491097424704
+      },
+      "ranking_mean_mae": 3.2206813922525357,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150317_930813",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150317_930813",
+      "status": "retained",
+      "rows": 33,
+      "common_frames": 22,
+      "detection_coverage": 0.9696969696969697,
+      "prediction_coverage": 0.6666666666666666,
+      "eligible": false,
+      "mae_by_model": {
+        "Function": 8.481000048138485,
+        "MLP": 6.109576182632353,
+        "LSTM": 6.927131838922464
+      },
+      "ranking_mean_mae": 7.172569356564434,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150334_375519",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150334_375519",
+      "status": "retained",
+      "rows": 34,
+      "common_frames": 33,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9705882352941176,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 6.481400609514055,
+        "MLP": 5.1531310195989475,
+        "LSTM": 5.99218788941495
+      },
+      "ranking_mean_mae": 5.875573172842651,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150338_775512",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150338_775512",
+      "status": "retained",
+      "rows": 34,
+      "common_frames": 34,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.915122580781152,
+        "MLP": 3.43637725339613,
+        "LSTM": 3.1985660887956406
+      },
+      "ranking_mean_mae": 3.850021974324308,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150355_922575",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150355_922575",
+      "status": "retained",
+      "rows": 36,
+      "common_frames": 36,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 8.034452704879216,
+        "MLP": 5.825448607913344,
+        "LSTM": 7.030015007264584
+      },
+      "ranking_mean_mae": 6.963305440019049,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150400_484445",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150400_484445",
+      "status": "retained",
+      "rows": 34,
+      "common_frames": 34,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 7.7449666704779565,
+        "MLP": 4.934678262667708,
+        "LSTM": 4.526545423871135
+      },
+      "ranking_mean_mae": 5.735396785672266,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150405_029598",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150405_029598",
+      "status": "retained",
+      "rows": 33,
+      "common_frames": 33,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.66454186558408,
+        "MLP": 3.8724121448333197,
+        "LSTM": 3.2750134597633456
+      },
+      "ranking_mean_mae": 4.270655823393581,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150409_863253",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150409_863253",
+      "status": "retained",
+      "rows": 34,
+      "common_frames": 34,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.3620410978507866,
+        "MLP": 1.8073997334651297,
+        "LSTM": 1.592010453393928
+      },
+      "ranking_mean_mae": 2.2538170949032814,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150414_721774",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150414_721774",
+      "status": "retained",
+      "rows": 34,
+      "common_frames": 34,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.283695566737726,
+        "MLP": 2.4462379053571466,
+        "LSTM": 3.150289365941808
+      },
+      "ranking_mean_mae": 3.293407612678893,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150435_172795",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150435_172795",
+      "status": "retained",
+      "rows": 37,
+      "common_frames": 37,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.2404513710289855,
+        "MLP": 4.035637204646408,
+        "LSTM": 4.529735268753644
+      },
+      "ranking_mean_mae": 4.268607948143012,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150439_920724",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150439_920724",
+      "status": "retained",
+      "rows": 47,
+      "common_frames": 47,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.4058743562544063,
+        "MLP": 2.2511844192201664,
+        "LSTM": 2.4709230609194166
+      },
+      "ranking_mean_mae": 2.375993945464663,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150444_242623",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150444_242623",
+      "status": "retained",
+      "rows": 40,
+      "common_frames": 40,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.0702688532771685,
+        "MLP": 3.962535823932838,
+        "LSTM": 3.381029106090016
+      },
+      "ranking_mean_mae": 4.137944594433341,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150448_375587",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150448_375587",
+      "status": "retained",
+      "rows": 41,
+      "common_frames": 37,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9024390243902439,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.011651814561871,
+        "MLP": 2.670694988682608,
+        "LSTM": 1.9011999875306236
+      },
+      "ranking_mean_mae": 2.861182263591701,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150453_486715",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150453_486715",
+      "status": "retained",
+      "rows": 46,
+      "common_frames": 46,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.4855195489452475,
+        "MLP": 4.25115777892298,
+        "LSTM": 4.6238674788685215
+      },
+      "ranking_mean_mae": 4.786848268912251,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150459_115283",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150459_115283",
+      "status": "retained",
+      "rows": 42,
+      "common_frames": 42,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.9578907038949565,
+        "MLP": 4.525809807289197,
+        "LSTM": 3.851590243761627
+      },
+      "ranking_mean_mae": 4.778430251648594,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150512_100931",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150512_100931",
+      "status": "retained",
+      "rows": 45,
+      "common_frames": 45,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.14124868255636,
+        "MLP": 4.612718720826654,
+        "LSTM": 5.270156264214803
+      },
+      "ranking_mean_mae": 5.008041222532605,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150517_498182",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150517_498182",
+      "status": "retained",
+      "rows": 38,
+      "common_frames": 38,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.9499749050790425,
+        "MLP": 3.346723977290153,
+        "LSTM": 3.435054523073576
+      },
+      "ranking_mean_mae": 3.577251135147591,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150556_266256",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150556_266256",
+      "status": "retained",
+      "rows": 45,
+      "common_frames": 45,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.793373857148806,
+        "MLP": 5.415042430647376,
+        "LSTM": 5.6637635363727945
+      },
+      "ranking_mean_mae": 5.6240599413896595,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150601_164308",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150601_164308",
+      "status": "retained",
+      "rows": 43,
+      "common_frames": 43,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.189863699154696,
+        "MLP": 3.8554256524884094,
+        "LSTM": 4.778945556176899
+      },
+      "ranking_mean_mae": 4.2747449692733355,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150605_933440",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150605_933440",
+      "status": "retained",
+      "rows": 43,
+      "common_frames": 42,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9767441860465116,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.143301475656722,
+        "MLP": 4.893201571912477,
+        "LSTM": 4.131221995545429
+      },
+      "ranking_mean_mae": 4.722575014371542,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150610_336827",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150610_336827",
+      "status": "retained",
+      "rows": 43,
+      "common_frames": 41,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9534883720930233,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.786436921405414,
+        "MLP": 4.975693115994054,
+        "LSTM": 4.660480364566312
+      },
+      "ranking_mean_mae": 4.80753680065526,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150614_273096",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150614_273096",
+      "status": "retained",
+      "rows": 40,
+      "common_frames": 40,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 6.124975771003868,
+        "MLP": 5.098181010031759,
+        "LSTM": 4.310862362818517
+      },
+      "ranking_mean_mae": 5.178006381284715,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150623_488894",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150623_488894",
+      "status": "retained",
+      "rows": 40,
+      "common_frames": 40,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.014995439750554,
+        "MLP": 4.486465394815992,
+        "LSTM": 5.9351371321817465
+      },
+      "ranking_mean_mae": 5.145532655582765,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150628_518640",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150628_518640",
+      "status": "retained",
+      "rows": 42,
+      "common_frames": 42,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.1095577146894255,
+        "MLP": 3.609287002325578,
+        "LSTM": 5.169057912625458
+      },
+      "ranking_mean_mae": 4.295967543213487,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150632_716244",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150632_716244",
+      "status": "retained",
+      "rows": 40,
+      "common_frames": 40,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 7.190140464916411,
+        "MLP": 5.759310042482755,
+        "LSTM": 6.460849100496344
+      },
+      "ranking_mean_mae": 6.470099869298504,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150636_857062",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150636_857062",
+      "status": "retained",
+      "rows": 41,
+      "common_frames": 41,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.927986687003281,
+        "MLP": 5.7052144068483805,
+        "LSTM": 6.199482601510021
+      },
+      "ranking_mean_mae": 5.944227898453893,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150641_296815",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150641_296815",
+      "status": "retained",
+      "rows": 38,
+      "common_frames": 35,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9210526315789473,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.989204864072845,
+        "MLP": 3.862200730243591,
+        "LSTM": 4.541202676162505
+      },
+      "ranking_mean_mae": 4.464202756826314,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150653_673221",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150653_673221",
+      "status": "retained",
+      "rows": 59,
+      "common_frames": 59,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.2930376571029023,
+        "MLP": 2.3932445862519613,
+        "LSTM": 2.9470638012910326
+      },
+      "ranking_mean_mae": 2.8777820148819657,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150659_066948",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150659_066948",
+      "status": "retained",
+      "rows": 59,
+      "common_frames": 59,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.414080860593845,
+        "MLP": 4.688098756422808,
+        "LSTM": 6.284281034608676
+      },
+      "ranking_mean_mae": 5.4621535505417755,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150703_987479",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150703_987479",
+      "status": "retained",
+      "rows": 59,
+      "common_frames": 59,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.9044491347786074,
+        "MLP": 3.650099022055444,
+        "LSTM": 5.631160856705045
+      },
+      "ranking_mean_mae": 4.728569671179699,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150709_837526",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150709_837526",
+      "status": "retained",
+      "rows": 60,
+      "common_frames": 60,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.780841755063531,
+        "MLP": 3.3454584888450807,
+        "LSTM": 3.553302712220654
+      },
+      "ranking_mean_mae": 3.5598676520430885,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150714_987470",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150714_987470",
+      "status": "retained",
+      "rows": 54,
+      "common_frames": 54,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.159703418705773,
+        "MLP": 3.2783872680667163,
+        "LSTM": 4.713373231163682
+      },
+      "ranking_mean_mae": 4.0504879726453895,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150725_494937",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150725_494937",
+      "status": "retained",
+      "rows": 59,
+      "common_frames": 59,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.931163044652058,
+        "MLP": 3.3332484101696047,
+        "LSTM": 3.7665753026017814
+      },
+      "ranking_mean_mae": 3.6769955858078145,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150730_846462",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150730_846462",
+      "status": "retained",
+      "rows": 63,
+      "common_frames": 59,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9365079365079365,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 6.709201713368672,
+        "MLP": 5.74644915577961,
+        "LSTM": 5.887790325709105
+      },
+      "ranking_mean_mae": 6.114480398285796,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150736_283037",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150736_283037",
+      "status": "retained",
+      "rows": 65,
+      "common_frames": 65,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 10.885961977842957,
+        "MLP": 9.861611067037956,
+        "LSTM": 10.131013100835817
+      },
+      "ranking_mean_mae": 10.292862048572244,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150742_128406",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150742_128406",
+      "status": "retained",
+      "rows": 78,
+      "common_frames": 78,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 10.650363449223413,
+        "MLP": 8.473135470445314,
+        "LSTM": 9.559913620910983
+      },
+      "ranking_mean_mae": 9.56113751352657,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150748_931610",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150748_931610",
+      "status": "retained",
+      "rows": 66,
+      "common_frames": 66,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.774417889773835,
+        "MLP": 4.629135458173623,
+        "LSTM": 5.6098432983569335
+      },
+      "ranking_mean_mae": 5.337798882101464,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150756_536840",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150756_536840",
+      "status": "retained",
+      "rows": 65,
+      "common_frames": 65,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.8203422531232514,
+        "MLP": 3.044784023641858,
+        "LSTM": 3.8737365712260816
+      },
+      "ranking_mean_mae": 3.579620949330397,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150802_370854",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150802_370854",
+      "status": "retained",
+      "rows": 72,
+      "common_frames": 72,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.809911181233391,
+        "MLP": 3.8963390077079683,
+        "LSTM": 4.922671169497718
+      },
+      "ranking_mean_mae": 4.8763071194796925,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150816_696682",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150816_696682",
+      "status": "review_required",
+      "rows": 105,
+      "common_frames": 101,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9619047619047619,
+      "eligible": false,
+      "mae_by_model": {
+        "Function": 9.222279486341247,
+        "MLP": 8.704766693091269,
+        "LSTM": 9.890323492610928
+      },
+      "ranking_mean_mae": 9.272456557347814,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150825_641893",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150825_641893",
+      "status": "retained",
+      "rows": 84,
+      "common_frames": 84,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 7.590390171866651,
+        "MLP": 5.741283987159797,
+        "LSTM": 6.855374401217124
+      },
+      "ranking_mean_mae": 6.729016186747857,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150832_191096",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150832_191096",
+      "status": "retained",
+      "rows": 73,
+      "common_frames": 73,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 7.56819556630496,
+        "MLP": 6.989730933980304,
+        "LSTM": 6.988513329297041
+      },
+      "ranking_mean_mae": 7.1821466098607685,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150838_478881",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150838_478881",
+      "status": "retained",
+      "rows": 85,
+      "common_frames": 85,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 10.063122030166378,
+        "MLP": 8.87157161539445,
+        "LSTM": 8.61655456065323
+      },
+      "ranking_mean_mae": 9.183749402071351,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150846_835763",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150846_835763",
+      "status": "retained",
+      "rows": 75,
+      "common_frames": 75,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 9.2314175322457,
+        "MLP": 7.806356672739228,
+        "LSTM": 8.524472377859311
+      },
+      "ranking_mean_mae": 8.52074886094808,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150854_017098",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150854_017098",
+      "status": "retained",
+      "rows": 83,
+      "common_frames": 83,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 10.7541605203662,
+        "MLP": 8.991825826828155,
+        "LSTM": 9.425461163950294
+      },
+      "ranking_mean_mae": 9.723815837048216,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150902_351003",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150902_351003",
+      "status": "retained",
+      "rows": 69,
+      "common_frames": 69,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 7.106011067055413,
+        "MLP": 5.850168917782135,
+        "LSTM": 6.49452024019021
+      },
+      "ranking_mean_mae": 6.483566741675919,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150916_333683",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150916_333683",
+      "status": "retained",
+      "rows": 67,
+      "common_frames": 64,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9552238805970149,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 8.450182071444178,
+        "MLP": 6.290732739891961,
+        "LSTM": 5.720160840789294
+      },
+      "ranking_mean_mae": 6.820358550708478,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_150924_223362",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150924_223362",
+      "status": "retained",
+      "rows": 64,
+      "common_frames": 60,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9375,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 8.103304174589486,
+        "MLP": 7.553923834067413,
+        "LSTM": 6.832851357218732
+      },
+      "ranking_mean_mae": 7.496693121958543,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_143820_542109",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_143820_542109",
+      "status": "retained",
+      "rows": 47,
+      "common_frames": 47,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 20.220077148529118,
+        "MLP": 20.363041655177096,
+        "LSTM": 19.64819577841726
+      },
+      "ranking_mean_mae": 20.077104860707824,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_143831_682384",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_143831_682384",
+      "status": "retained",
+      "rows": 47,
+      "common_frames": 47,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 17.562181048134814,
+        "MLP": 17.632770082919176,
+        "LSTM": 17.013300097930866
+      },
+      "ranking_mean_mae": 17.402750409661618,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151255_444815",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151255_444815",
+      "status": "retained",
+      "rows": 31,
+      "common_frames": 31,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.532513136854458,
+        "MLP": 4.583141006036749,
+        "LSTM": 5.376131103649685
+      },
+      "ranking_mean_mae": 5.163928415513631,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151304_251647",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151304_251647",
+      "status": "retained",
+      "rows": 32,
+      "common_frames": 32,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.3732379427426586,
+        "MLP": 2.5680364375843823,
+        "LSTM": 3.5510267364425534
+      },
+      "ranking_mean_mae": 3.1641003722565313,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151308_928982",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151308_928982",
+      "status": "retained",
+      "rows": 30,
+      "common_frames": 28,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9333333333333333,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.310294557168217,
+        "MLP": 3.1404390930450683,
+        "LSTM": 3.5664351924736977
+      },
+      "ranking_mean_mae": 3.6723896142289942,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151316_329737",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151316_329737",
+      "status": "retained",
+      "rows": 32,
+      "common_frames": 32,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.031636375129128,
+        "MLP": 3.4796998315964047,
+        "LSTM": 3.8832152836575853
+      },
+      "ranking_mean_mae": 3.7981838301277064,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151322_873813",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151322_873813",
+      "status": "retained",
+      "rows": 31,
+      "common_frames": 31,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.8148235855703945,
+        "MLP": 4.710774956492995,
+        "LSTM": 4.304435963660232
+      },
+      "ranking_mean_mae": 4.610011501907874,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151456_936687",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151456_936687",
+      "status": "retained",
+      "rows": 34,
+      "common_frames": 34,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.979944698638451,
+        "MLP": 3.1588049528090383,
+        "LSTM": 3.479340903158579
+      },
+      "ranking_mean_mae": 3.539363518202023,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151501_909001",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151501_909001",
+      "status": "retained",
+      "rows": 34,
+      "common_frames": 34,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.90994073445105,
+        "MLP": 5.888486995421896,
+        "LSTM": 6.589685147544088
+      },
+      "ranking_mean_mae": 6.129370959139012,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151506_471694",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151506_471694",
+      "status": "retained",
+      "rows": 33,
+      "common_frames": 33,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 6.274999255941363,
+        "MLP": 6.390969126412469,
+        "LSTM": 5.784019026313844
+      },
+      "ranking_mean_mae": 6.149995802889225,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151511_187613",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151511_187613",
+      "status": "retained",
+      "rows": 35,
+      "common_frames": 35,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.139578868946826,
+        "MLP": 5.365933013575574,
+        "LSTM": 4.45696775068501
+      },
+      "ranking_mean_mae": 4.987493211069136,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151515_484792",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151515_484792",
+      "status": "retained",
+      "rows": 33,
+      "common_frames": 33,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.190703282384187,
+        "MLP": 4.3467768149171055,
+        "LSTM": 4.825205667190887
+      },
+      "ranking_mean_mae": 4.45422858816406,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151551_595855",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151551_595855",
+      "status": "retained",
+      "rows": 33,
+      "common_frames": 29,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.8787878787878788,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 9.351196832205211,
+        "MLP": 8.078494949347364,
+        "LSTM": 7.7504316244564215
+      },
+      "ranking_mean_mae": 8.393374468669666,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151556_079297",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151556_079297",
+      "status": "retained",
+      "rows": 35,
+      "common_frames": 32,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9142857142857143,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.716260883958479,
+        "MLP": 5.024197827305185,
+        "LSTM": 5.196756579389863
+      },
+      "ranking_mean_mae": 5.3124050968845085,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151601_174383",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151601_174383",
+      "status": "retained",
+      "rows": 36,
+      "common_frames": 32,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.8888888888888888,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.7148078782648435,
+        "MLP": 4.271965040307805,
+        "LSTM": 4.145870076797803
+      },
+      "ranking_mean_mae": 4.377547665123483,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151604_891575",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151604_891575",
+      "status": "retained",
+      "rows": 34,
+      "common_frames": 34,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.5820114906957863,
+        "MLP": 2.5682319643241907,
+        "LSTM": 2.4587847030111134
+      },
+      "ranking_mean_mae": 2.8696760526770304,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151609_117529",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151609_117529",
+      "status": "retained",
+      "rows": 35,
+      "common_frames": 33,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9428571428571428,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.735222598285379,
+        "MLP": 2.7503116223616026,
+        "LSTM": 3.2808261978177518
+      },
+      "ranking_mean_mae": 3.5887868061549106,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151612_682548",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151612_682548",
+      "status": "retained",
+      "rows": 34,
+      "common_frames": 34,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.0707839585907175,
+        "MLP": 3.9216872739853406,
+        "LSTM": 3.968199512780613
+      },
+      "ranking_mean_mae": 3.9868902484522235,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151616_559391",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151616_559391",
+      "status": "retained",
+      "rows": 34,
+      "common_frames": 34,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.8570537076366342,
+        "MLP": 2.8982061271333133,
+        "LSTM": 3.4973802312085924
+      },
+      "ranking_mean_mae": 3.417546688659513,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151627_814423",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151627_814423",
+      "status": "retained",
+      "rows": 56,
+      "common_frames": 56,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 8.545844571997952,
+        "MLP": 7.941676572321084,
+        "LSTM": 8.413438699471765
+      },
+      "ranking_mean_mae": 8.300319947930268,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151634_040049",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151634_040049",
+      "status": "retained",
+      "rows": 35,
+      "common_frames": 35,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.3426693368918743,
+        "MLP": 3.012117998992645,
+        "LSTM": 4.18833833964439
+      },
+      "ranking_mean_mae": 3.514375225176303,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151638_159050",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151638_159050",
+      "status": "retained",
+      "rows": 45,
+      "common_frames": 44,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9777777777777777,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.017094562314643,
+        "MLP": 2.367907162749333,
+        "LSTM": 1.877425131592531
+      },
+      "ranking_mean_mae": 2.0874756188855024,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151642_005550",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151642_005550",
+      "status": "retained",
+      "rows": 46,
+      "common_frames": 46,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 9.467082510312563,
+        "MLP": 8.906117828274052,
+        "LSTM": 8.779308321370165
+      },
+      "ranking_mean_mae": 9.050836219985593,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151647_046277",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151647_046277",
+      "status": "retained",
+      "rows": 41,
+      "common_frames": 37,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9024390243902439,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 8.582339864621117,
+        "MLP": 8.797283026334028,
+        "LSTM": 6.913521692527808
+      },
+      "ranking_mean_mae": 8.097714861160986,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151651_063287",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151651_063287",
+      "status": "retained",
+      "rows": 45,
+      "common_frames": 44,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9777777777777777,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 8.888923655431109,
+        "MLP": 8.86141653417207,
+        "LSTM": 7.804360612934871
+      },
+      "ranking_mean_mae": 8.518233600846017,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151702_725964",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151702_725964",
+      "status": "retained",
+      "rows": 50,
+      "common_frames": 50,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 11.582717871005334,
+        "MLP": 10.877054945238962,
+        "LSTM": 11.545693451580501
+      },
+      "ranking_mean_mae": 11.335155422608267,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151708_034986",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151708_034986",
+      "status": "retained",
+      "rows": 45,
+      "common_frames": 42,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9333333333333333,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 7.739022660794448,
+        "MLP": 7.738711640738514,
+        "LSTM": 6.890602979691193
+      },
+      "ranking_mean_mae": 7.456112427074719,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151712_212788",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151712_212788",
+      "status": "retained",
+      "rows": 47,
+      "common_frames": 43,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9148936170212766,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 11.989897060067104,
+        "MLP": 11.415944959421818,
+        "LSTM": 10.79868586820497
+      },
+      "ranking_mean_mae": 11.401509295897965,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151718_303918",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151718_303918",
+      "status": "retained",
+      "rows": 43,
+      "common_frames": 43,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 10.007804290988673,
+        "MLP": 9.779825575595128,
+        "LSTM": 9.362943669894102
+      },
+      "ranking_mean_mae": 9.716857845492633,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151723_549284",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151723_549284",
+      "status": "retained",
+      "rows": 42,
+      "common_frames": 38,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9047619047619048,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 10.327840864272149,
+        "MLP": 10.665185694789054,
+        "LSTM": 9.218424504593415
+      },
+      "ranking_mean_mae": 10.070483687884872,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151727_466339",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151727_466339",
+      "status": "retained",
+      "rows": 43,
+      "common_frames": 43,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 10.588553882755814,
+        "MLP": 11.495091554691138,
+        "LSTM": 10.624357290309066
+      },
+      "ranking_mean_mae": 10.902667575918672,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151733_998585",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151733_998585",
+      "status": "retained",
+      "rows": 46,
+      "common_frames": 46,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 8.432772259469994,
+        "MLP": 8.211638921483353,
+        "LSTM": 8.223863585651875
+      },
+      "ranking_mean_mae": 8.289424922201741,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151749_181733",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151749_181733",
+      "status": "retained",
+      "rows": 36,
+      "common_frames": 36,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.6407647009536483,
+        "MLP": 3.8994878140186677,
+        "LSTM": 4.827106116062787
+      },
+      "ranking_mean_mae": 4.122452877011701,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151753_545770",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151753_545770",
+      "status": "retained",
+      "rows": 40,
+      "common_frames": 32,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.8,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 10.530787809770352,
+        "MLP": 11.222423254932082,
+        "LSTM": 3.741211339095444
+      },
+      "ranking_mean_mae": 8.49814080126596,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151758_210330",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151758_210330",
+      "status": "retained",
+      "rows": 37,
+      "common_frames": 37,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.628821052930752,
+        "MLP": 6.19356377268125,
+        "LSTM": 5.6327266817770205
+      },
+      "ranking_mean_mae": 5.818370502463007,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151802_319444",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151802_319444",
+      "status": "retained",
+      "rows": 38,
+      "common_frames": 38,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.267220628654039,
+        "MLP": 6.498854782835859,
+        "LSTM": 6.076770036926787
+      },
+      "ranking_mean_mae": 5.947615149472227,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151806_630848",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151806_630848",
+      "status": "retained",
+      "rows": 37,
+      "common_frames": 36,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.972972972972973,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.996160614430666,
+        "MLP": 3.9085217488443607,
+        "LSTM": 3.8701894986516105
+      },
+      "ranking_mean_mae": 3.591623953975546,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151810_587003",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151810_587003",
+      "status": "retained",
+      "rows": 38,
+      "common_frames": 38,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.427243231249588,
+        "MLP": 4.829120330006012,
+        "LSTM": 4.873512088092474
+      },
+      "ranking_mean_mae": 4.709958549782692,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151821_617987",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151821_617987",
+      "status": "retained",
+      "rows": 53,
+      "common_frames": 53,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.9719121007239475,
+        "MLP": 5.013291432372362,
+        "LSTM": 5.257434119778025
+      },
+      "ranking_mean_mae": 4.747545884291444,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151827_350498",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151827_350498",
+      "status": "retained",
+      "rows": 56,
+      "common_frames": 56,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 9.642352524276731,
+        "MLP": 9.913204226518024,
+        "LSTM": 11.107606549341044
+      },
+      "ranking_mean_mae": 10.2210544333786,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151833_936470",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151833_936470",
+      "status": "retained",
+      "rows": 52,
+      "common_frames": 52,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 6.298493318118689,
+        "MLP": 6.3315889334225846,
+        "LSTM": 6.901248563188693
+      },
+      "ranking_mean_mae": 6.51044360490999,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151839_756947",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151839_756947",
+      "status": "retained",
+      "rows": 51,
+      "common_frames": 51,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 6.827335043738826,
+        "MLP": 8.041769402983878,
+        "LSTM": 7.8200184324804995
+      },
+      "ranking_mean_mae": 7.563040959734401,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151844_692297",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151844_692297",
+      "status": "retained",
+      "rows": 50,
+      "common_frames": 50,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 6.695553937409373,
+        "MLP": 7.412333813696046,
+        "LSTM": 7.819256319984536
+      },
+      "ranking_mean_mae": 7.3090480236966515,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151853_397335",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151853_397335",
+      "status": "retained",
+      "rows": 49,
+      "common_frames": 49,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 6.362760054265337,
+        "MLP": 7.355693054725675,
+        "LSTM": 6.886610905066079
+      },
+      "ranking_mean_mae": 6.868354671352364,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151858_636971",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151858_636971",
+      "status": "retained",
+      "rows": 62,
+      "common_frames": 62,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.7577992626348635,
+        "MLP": 4.9534275329399575,
+        "LSTM": 5.299263481484446
+      },
+      "ranking_mean_mae": 5.003496759019755,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151903_569619",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151903_569619",
+      "status": "retained",
+      "rows": 58,
+      "common_frames": 58,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.8671324430574225,
+        "MLP": 5.604926822497492,
+        "LSTM": 5.248547020704188
+      },
+      "ranking_mean_mae": 5.240202095419701,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151908_951003",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151908_951003",
+      "status": "retained",
+      "rows": 57,
+      "common_frames": 55,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9649122807017544,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.983071634345385,
+        "MLP": 5.6543010269177,
+        "LSTM": 5.906938136057608
+      },
+      "ranking_mean_mae": 5.514770265773564,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151914_606555",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151914_606555",
+      "status": "retained",
+      "rows": 59,
+      "common_frames": 58,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9830508474576272,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 6.509462576901788,
+        "MLP": 5.5602323933387305,
+        "LSTM": 6.2057783496354775
+      },
+      "ranking_mean_mae": 6.091824439958665,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151929_212682",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151929_212682",
+      "status": "retained",
+      "rows": 59,
+      "common_frames": 55,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9322033898305084,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 9.320161537501628,
+        "MLP": 9.262446855361446,
+        "LSTM": 8.96714899183702
+      },
+      "ranking_mean_mae": 9.183252461566697,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151933_829193",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151933_829193",
+      "status": "retained",
+      "rows": 72,
+      "common_frames": 72,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 10.766365683342277,
+        "MLP": 10.255519531536159,
+        "LSTM": 10.398946364515202
+      },
+      "ranking_mean_mae": 10.473610526464547,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151939_523606",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151939_523606",
+      "status": "retained",
+      "rows": 65,
+      "common_frames": 65,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 12.651243449747657,
+        "MLP": 12.7075535589692,
+        "LSTM": 12.555652959069292
+      },
+      "ranking_mean_mae": 12.638149989262049,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151945_162265",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151945_162265",
+      "status": "retained",
+      "rows": 66,
+      "common_frames": 65,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9848484848484849,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 14.667072564063162,
+        "MLP": 14.51853392565647,
+        "LSTM": 14.943640408133545
+      },
+      "ranking_mean_mae": 14.709748965951059,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151951_184091",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151951_184091",
+      "status": "retained",
+      "rows": 74,
+      "common_frames": 72,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.972972972972973,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 11.992390161835843,
+        "MLP": 11.081392579519418,
+        "LSTM": 11.00022252736058
+      },
+      "ranking_mean_mae": 11.358001756238613,
+      "selected": false
+    },
+    {
+      "trial": "trial_20261203_151958_594444",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151958_594444",
+      "status": "retained",
+      "rows": 75,
+      "common_frames": 75,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 17.674292831193004,
+        "MLP": 16.254430462075057,
+        "LSTM": 16.878672129725963
+      },
+      "ranking_mean_mae": 16.935798474331342,
+      "selected": false
+    }
+  ],
+  "selected": [
+    {
+      "trial": "trial_20261203_145103_528017",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145103_528017",
+      "status": "retained",
+      "rows": 39,
+      "common_frames": 39,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 1.697357131959706,
+        "MLP": 2.0112268581940875,
+        "LSTM": 1.6701246327793224
+      },
+      "ranking_mean_mae": 1.7929028743110387,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_144518_239255",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144518_239255",
+      "status": "retained",
+      "rows": 37,
+      "common_frames": 37,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 1.7737567729403263,
+        "MLP": 2.2008490260739317,
+        "LSTM": 2.189993963992163
+      },
+      "ranking_mean_mae": 2.054866587668807,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_144942_702210",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144942_702210",
+      "status": "retained",
+      "rows": 35,
+      "common_frames": 35,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.7436014443367585,
+        "MLP": 2.6769412903932452,
+        "LSTM": 1.2845169941534127
+      },
+      "ranking_mean_mae": 2.235019909627806,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145042_258930",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145042_258930",
+      "status": "retained",
+      "rows": 40,
+      "common_frames": 40,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.8981755972622443,
+        "MLP": 1.6825044111525522,
+        "LSTM": 2.3924322398479583
+      },
+      "ranking_mean_mae": 2.3243707494209183,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145048_555496",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145048_555496",
+      "status": "retained",
+      "rows": 36,
+      "common_frames": 36,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.933705367073637,
+        "MLP": 1.905363542261176,
+        "LSTM": 2.3507209259360913
+      },
+      "ranking_mean_mae": 2.396596611756968,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145128_406969",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145128_406969",
+      "status": "retained",
+      "rows": 36,
+      "common_frames": 36,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.303641205137801,
+        "MLP": 2.447343984892183,
+        "LSTM": 2.482762197716847
+      },
+      "ranking_mean_mae": 2.4112491292489437,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_144624_986945",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144624_986945",
+      "status": "retained",
+      "rows": 35,
+      "common_frames": 35,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.0289752782583923,
+        "MLP": 2.0544303962613455,
+        "LSTM": 2.447792166081789
+      },
+      "ranking_mean_mae": 2.510399280200509,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_144429_335735",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144429_335735",
+      "status": "retained",
+      "rows": 35,
+      "common_frames": 35,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.6622547140465427,
+        "MLP": 2.5941809160681615,
+        "LSTM": 2.3713926292982626
+      },
+      "ranking_mean_mae": 2.542609419804322,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_144930_047201",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144930_047201",
+      "status": "retained",
+      "rows": 36,
+      "common_frames": 36,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.040831007012979,
+        "MLP": 2.8837038599893017,
+        "LSTM": 1.756775368562824
+      },
+      "ranking_mean_mae": 2.5604367451883685,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145012_616317",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145012_616317",
+      "status": "retained",
+      "rows": 39,
+      "common_frames": 39,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.394315085892057,
+        "MLP": 2.205593439486373,
+        "LSTM": 2.1163081239737087
+      },
+      "ranking_mean_mae": 2.572072216450713,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145006_403362",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145006_403362",
+      "status": "retained",
+      "rows": 45,
+      "common_frames": 45,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.7594677991154026,
+        "MLP": 2.9316449594816167,
+        "LSTM": 2.0268980720456993
+      },
+      "ranking_mean_mae": 2.572670276880906,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145150_148906",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145150_148906",
+      "status": "retained",
+      "rows": 48,
+      "common_frames": 48,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.5305208176885023,
+        "MLP": 2.5731795045814585,
+        "LSTM": 2.629250061376147
+      },
+      "ranking_mean_mae": 2.577650127882036,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_144959_442335",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144959_442335",
+      "status": "retained",
+      "rows": 36,
+      "common_frames": 36,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.590671459774292,
+        "MLP": 2.221055435637314,
+        "LSTM": 2.089479877640832
+      },
+      "ranking_mean_mae": 2.6337355910174796,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145123_556182",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145123_556182",
+      "status": "retained",
+      "rows": 36,
+      "common_frames": 36,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.0805218311341984,
+        "MLP": 2.89051053682285,
+        "LSTM": 2.400244074067096
+      },
+      "ranking_mean_mae": 2.790425480674715,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145428_690348",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145428_690348",
+      "status": "retained",
+      "rows": 67,
+      "common_frames": 67,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.91087504211071,
+        "MLP": 3.5097435504652044,
+        "LSTM": 2.1130301736826933
+      },
+      "ranking_mean_mae": 2.8445495887528693,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145025_095751",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145025_095751",
+      "status": "retained",
+      "rows": 42,
+      "common_frames": 42,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.4318960489346813,
+        "MLP": 3.643065578104677,
+        "LSTM": 2.534596880640078
+      },
+      "ranking_mean_mae": 2.869852835893145,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145053_391953",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145053_391953",
+      "status": "retained",
+      "rows": 39,
+      "common_frames": 39,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.3836485476488862,
+        "MLP": 3.081712767455217,
+        "LSTM": 3.3604109903614265
+      },
+      "ranking_mean_mae": 2.9419241018218436,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_144444_029172",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144444_029172",
+      "status": "retained",
+      "rows": 39,
+      "common_frames": 39,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.8252863089865343,
+        "MLP": 3.3029357143517246,
+        "LSTM": 2.744085044560808
+      },
+      "ranking_mean_mae": 2.957435689299689,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145133_312720",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145133_312720",
+      "status": "retained",
+      "rows": 34,
+      "common_frames": 34,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.0741645827127893,
+        "MLP": 3.1783215446846382,
+        "LSTM": 2.8321727043547504
+      },
+      "ranking_mean_mae": 3.0282196105840593,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_144835_332075",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144835_332075",
+      "status": "retained",
+      "rows": 38,
+      "common_frames": 33,
+      "detection_coverage": 0.9736842105263158,
+      "prediction_coverage": 0.868421052631579,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.3961438271401496,
+        "MLP": 2.810089003971242,
+        "LSTM": 4.589613379391417
+      },
+      "ranking_mean_mae": 3.265282070167603,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_144709_562019",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144709_562019",
+      "status": "retained",
+      "rows": 33,
+      "common_frames": 33,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.682931625777046,
+        "MLP": 3.501766774365528,
+        "LSTM": 2.6967410264716567
+      },
+      "ranking_mean_mae": 3.2938131422047436,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_144451_951765",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144451_951765",
+      "status": "retained",
+      "rows": 57,
+      "common_frames": 57,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.739282472974518,
+        "MLP": 3.4143949184177305,
+        "LSTM": 3.8359842630283394
+      },
+      "ranking_mean_mae": 3.3298872181401955,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145117_973764",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145117_973764",
+      "status": "retained",
+      "rows": 38,
+      "common_frames": 38,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.397736330388567,
+        "MLP": 3.5106945327031425,
+        "LSTM": 3.3419275039072747
+      },
+      "ranking_mean_mae": 3.416786122332995,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145138_894183",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145138_894183",
+      "status": "retained",
+      "rows": 35,
+      "common_frames": 35,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.902879482833508,
+        "MLP": 3.7419884855598884,
+        "LSTM": 2.8214319346221473
+      },
+      "ranking_mean_mae": 3.488766634338514,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_144634_672224",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_144634_672224",
+      "status": "retained",
+      "rows": 32,
+      "common_frames": 32,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.810535995138423,
+        "MLP": 2.8055558042583293,
+        "LSTM": 2.8854613355721703
+      },
+      "ranking_mean_mae": 3.5005177116563075,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145058_358239",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145058_358239",
+      "status": "retained",
+      "rows": 40,
+      "common_frames": 40,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.8205163537969526,
+        "MLP": 3.971325726872491,
+        "LSTM": 3.8693857831260545
+      },
+      "ranking_mean_mae": 3.5537426212651657,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_145421_365689",
+      "size_mm": 20,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\2\\trial_20261203_145421_365689",
+      "status": "retained",
+      "rows": 64,
+      "common_frames": 64,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.5376929366851844,
+        "MLP": 4.127421358819894,
+        "LSTM": 3.0630735940128027
+      },
+      "ranking_mean_mae": 3.5760626298392935,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150409_863253",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150409_863253",
+      "status": "retained",
+      "rows": 34,
+      "common_frames": 34,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.3620410978507866,
+        "MLP": 1.8073997334651297,
+        "LSTM": 1.592010453393928
+      },
+      "ranking_mean_mae": 2.2538170949032814,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150439_920724",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150439_920724",
+      "status": "retained",
+      "rows": 47,
+      "common_frames": 47,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.4058743562544063,
+        "MLP": 2.2511844192201664,
+        "LSTM": 2.4709230609194166
+      },
+      "ranking_mean_mae": 2.375993945464663,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150448_375587",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150448_375587",
+      "status": "retained",
+      "rows": 41,
+      "common_frames": 37,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9024390243902439,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.011651814561871,
+        "MLP": 2.670694988682608,
+        "LSTM": 1.9011999875306236
+      },
+      "ranking_mean_mae": 2.861182263591701,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150653_673221",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150653_673221",
+      "status": "retained",
+      "rows": 59,
+      "common_frames": 59,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.2930376571029023,
+        "MLP": 2.3932445862519613,
+        "LSTM": 2.9470638012910326
+      },
+      "ranking_mean_mae": 2.8777820148819657,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150312_935156",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150312_935156",
+      "status": "retained",
+      "rows": 32,
+      "common_frames": 32,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.051006449337149,
+        "MLP": 3.0040886176779886,
+        "LSTM": 2.6069491097424704
+      },
+      "ranking_mean_mae": 3.2206813922525357,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150414_721774",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150414_721774",
+      "status": "retained",
+      "rows": 34,
+      "common_frames": 34,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.283695566737726,
+        "MLP": 2.4462379053571466,
+        "LSTM": 3.150289365941808
+      },
+      "ranking_mean_mae": 3.293407612678893,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150709_837526",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150709_837526",
+      "status": "retained",
+      "rows": 60,
+      "common_frames": 60,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.780841755063531,
+        "MLP": 3.3454584888450807,
+        "LSTM": 3.553302712220654
+      },
+      "ranking_mean_mae": 3.5598676520430885,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150517_498182",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150517_498182",
+      "status": "retained",
+      "rows": 38,
+      "common_frames": 38,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.9499749050790425,
+        "MLP": 3.346723977290153,
+        "LSTM": 3.435054523073576
+      },
+      "ranking_mean_mae": 3.577251135147591,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150756_536840",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150756_536840",
+      "status": "retained",
+      "rows": 65,
+      "common_frames": 65,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.8203422531232514,
+        "MLP": 3.044784023641858,
+        "LSTM": 3.8737365712260816
+      },
+      "ranking_mean_mae": 3.579620949330397,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150725_494937",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150725_494937",
+      "status": "retained",
+      "rows": 59,
+      "common_frames": 59,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.931163044652058,
+        "MLP": 3.3332484101696047,
+        "LSTM": 3.7665753026017814
+      },
+      "ranking_mean_mae": 3.6769955858078145,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150338_775512",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150338_775512",
+      "status": "retained",
+      "rows": 34,
+      "common_frames": 34,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.915122580781152,
+        "MLP": 3.43637725339613,
+        "LSTM": 3.1985660887956406
+      },
+      "ranking_mean_mae": 3.850021974324308,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150230_711876",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150230_711876",
+      "status": "retained",
+      "rows": 33,
+      "common_frames": 33,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.050734434165562,
+        "MLP": 4.298539988736659,
+        "LSTM": 2.2883056301382974
+      },
+      "ranking_mean_mae": 3.8791933510135053,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150302_185094",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150302_185094",
+      "status": "retained",
+      "rows": 31,
+      "common_frames": 28,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9032258064516129,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.457601997942454,
+        "MLP": 3.55703820502466,
+        "LSTM": 2.7029790766331336
+      },
+      "ranking_mean_mae": 3.9058730932000834,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150714_987470",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150714_987470",
+      "status": "retained",
+      "rows": 54,
+      "common_frames": 54,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.159703418705773,
+        "MLP": 3.2783872680667163,
+        "LSTM": 4.713373231163682
+      },
+      "ranking_mean_mae": 4.0504879726453895,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150444_242623",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150444_242623",
+      "status": "retained",
+      "rows": 40,
+      "common_frames": 40,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.0702688532771685,
+        "MLP": 3.962535823932838,
+        "LSTM": 3.381029106090016
+      },
+      "ranking_mean_mae": 4.137944594433341,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150435_172795",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150435_172795",
+      "status": "retained",
+      "rows": 37,
+      "common_frames": 37,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.2404513710289855,
+        "MLP": 4.035637204646408,
+        "LSTM": 4.529735268753644
+      },
+      "ranking_mean_mae": 4.268607948143012,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150405_029598",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150405_029598",
+      "status": "retained",
+      "rows": 33,
+      "common_frames": 33,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.66454186558408,
+        "MLP": 3.8724121448333197,
+        "LSTM": 3.2750134597633456
+      },
+      "ranking_mean_mae": 4.270655823393581,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150601_164308",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150601_164308",
+      "status": "retained",
+      "rows": 43,
+      "common_frames": 43,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.189863699154696,
+        "MLP": 3.8554256524884094,
+        "LSTM": 4.778945556176899
+      },
+      "ranking_mean_mae": 4.2747449692733355,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150628_518640",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150628_518640",
+      "status": "retained",
+      "rows": 42,
+      "common_frames": 42,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.1095577146894255,
+        "MLP": 3.609287002325578,
+        "LSTM": 5.169057912625458
+      },
+      "ranking_mean_mae": 4.295967543213487,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150641_296815",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150641_296815",
+      "status": "retained",
+      "rows": 38,
+      "common_frames": 35,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9210526315789473,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.989204864072845,
+        "MLP": 3.862200730243591,
+        "LSTM": 4.541202676162505
+      },
+      "ranking_mean_mae": 4.464202756826314,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150306_817355",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150306_817355",
+      "status": "retained",
+      "rows": 33,
+      "common_frames": 33,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 6.262611262067796,
+        "MLP": 4.032099114960771,
+        "LSTM": 3.6232425563301898
+      },
+      "ranking_mean_mae": 4.639317644452919,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150605_933440",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150605_933440",
+      "status": "retained",
+      "rows": 43,
+      "common_frames": 42,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9767441860465116,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.143301475656722,
+        "MLP": 4.893201571912477,
+        "LSTM": 4.131221995545429
+      },
+      "ranking_mean_mae": 4.722575014371542,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150703_987479",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150703_987479",
+      "status": "retained",
+      "rows": 59,
+      "common_frames": 59,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.9044491347786074,
+        "MLP": 3.650099022055444,
+        "LSTM": 5.631160856705045
+      },
+      "ranking_mean_mae": 4.728569671179699,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150250_764796",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150250_764796",
+      "status": "retained",
+      "rows": 31,
+      "common_frames": 31,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 6.304034818043015,
+        "MLP": 4.498483691314306,
+        "LSTM": 3.447710328093845
+      },
+      "ranking_mean_mae": 4.750076279150388,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150459_115283",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150459_115283",
+      "status": "retained",
+      "rows": 42,
+      "common_frames": 42,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.9578907038949565,
+        "MLP": 4.525809807289197,
+        "LSTM": 3.851590243761627
+      },
+      "ranking_mean_mae": 4.778430251648594,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150453_486715",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150453_486715",
+      "status": "retained",
+      "rows": 46,
+      "common_frames": 46,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.4855195489452475,
+        "MLP": 4.25115777892298,
+        "LSTM": 4.6238674788685215
+      },
+      "ranking_mean_mae": 4.786848268912251,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_150610_336827",
+      "size_mm": 30,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\3\\trial_20261203_150610_336827",
+      "status": "retained",
+      "rows": 43,
+      "common_frames": 41,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9534883720930233,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.786436921405414,
+        "MLP": 4.975693115994054,
+        "LSTM": 4.660480364566312
+      },
+      "ranking_mean_mae": 4.80753680065526,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151638_159050",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151638_159050",
+      "status": "retained",
+      "rows": 45,
+      "common_frames": 44,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9777777777777777,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.017094562314643,
+        "MLP": 2.367907162749333,
+        "LSTM": 1.877425131592531
+      },
+      "ranking_mean_mae": 2.0874756188855024,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151604_891575",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151604_891575",
+      "status": "retained",
+      "rows": 34,
+      "common_frames": 34,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.5820114906957863,
+        "MLP": 2.5682319643241907,
+        "LSTM": 2.4587847030111134
+      },
+      "ranking_mean_mae": 2.8696760526770304,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151304_251647",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151304_251647",
+      "status": "retained",
+      "rows": 32,
+      "common_frames": 32,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.3732379427426586,
+        "MLP": 2.5680364375843823,
+        "LSTM": 3.5510267364425534
+      },
+      "ranking_mean_mae": 3.1641003722565313,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151616_559391",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151616_559391",
+      "status": "retained",
+      "rows": 34,
+      "common_frames": 34,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.8570537076366342,
+        "MLP": 2.8982061271333133,
+        "LSTM": 3.4973802312085924
+      },
+      "ranking_mean_mae": 3.417546688659513,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151634_040049",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151634_040049",
+      "status": "retained",
+      "rows": 35,
+      "common_frames": 35,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.3426693368918743,
+        "MLP": 3.012117998992645,
+        "LSTM": 4.18833833964439
+      },
+      "ranking_mean_mae": 3.514375225176303,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151456_936687",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151456_936687",
+      "status": "retained",
+      "rows": 34,
+      "common_frames": 34,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.979944698638451,
+        "MLP": 3.1588049528090383,
+        "LSTM": 3.479340903158579
+      },
+      "ranking_mean_mae": 3.539363518202023,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151609_117529",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151609_117529",
+      "status": "retained",
+      "rows": 35,
+      "common_frames": 33,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9428571428571428,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.735222598285379,
+        "MLP": 2.7503116223616026,
+        "LSTM": 3.2808261978177518
+      },
+      "ranking_mean_mae": 3.5887868061549106,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151806_630848",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151806_630848",
+      "status": "retained",
+      "rows": 37,
+      "common_frames": 36,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.972972972972973,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 2.996160614430666,
+        "MLP": 3.9085217488443607,
+        "LSTM": 3.8701894986516105
+      },
+      "ranking_mean_mae": 3.591623953975546,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151308_928982",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151308_928982",
+      "status": "retained",
+      "rows": 30,
+      "common_frames": 28,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9333333333333333,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.310294557168217,
+        "MLP": 3.1404390930450683,
+        "LSTM": 3.5664351924736977
+      },
+      "ranking_mean_mae": 3.6723896142289942,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151316_329737",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151316_329737",
+      "status": "retained",
+      "rows": 32,
+      "common_frames": 32,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.031636375129128,
+        "MLP": 3.4796998315964047,
+        "LSTM": 3.8832152836575853
+      },
+      "ranking_mean_mae": 3.7981838301277064,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151612_682548",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151612_682548",
+      "status": "retained",
+      "rows": 34,
+      "common_frames": 34,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.0707839585907175,
+        "MLP": 3.9216872739853406,
+        "LSTM": 3.968199512780613
+      },
+      "ranking_mean_mae": 3.9868902484522235,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151749_181733",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151749_181733",
+      "status": "retained",
+      "rows": 36,
+      "common_frames": 36,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.6407647009536483,
+        "MLP": 3.8994878140186677,
+        "LSTM": 4.827106116062787
+      },
+      "ranking_mean_mae": 4.122452877011701,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151601_174383",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151601_174383",
+      "status": "retained",
+      "rows": 36,
+      "common_frames": 32,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.8888888888888888,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.7148078782648435,
+        "MLP": 4.271965040307805,
+        "LSTM": 4.145870076797803
+      },
+      "ranking_mean_mae": 4.377547665123483,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151515_484792",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151515_484792",
+      "status": "retained",
+      "rows": 33,
+      "common_frames": 33,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.190703282384187,
+        "MLP": 4.3467768149171055,
+        "LSTM": 4.825205667190887
+      },
+      "ranking_mean_mae": 4.45422858816406,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151322_873813",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151322_873813",
+      "status": "retained",
+      "rows": 31,
+      "common_frames": 31,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.8148235855703945,
+        "MLP": 4.710774956492995,
+        "LSTM": 4.304435963660232
+      },
+      "ranking_mean_mae": 4.610011501907874,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151810_587003",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151810_587003",
+      "status": "retained",
+      "rows": 38,
+      "common_frames": 38,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.427243231249588,
+        "MLP": 4.829120330006012,
+        "LSTM": 4.873512088092474
+      },
+      "ranking_mean_mae": 4.709958549782692,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151821_617987",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151821_617987",
+      "status": "retained",
+      "rows": 53,
+      "common_frames": 53,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 3.9719121007239475,
+        "MLP": 5.013291432372362,
+        "LSTM": 5.257434119778025
+      },
+      "ranking_mean_mae": 4.747545884291444,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151511_187613",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151511_187613",
+      "status": "retained",
+      "rows": 35,
+      "common_frames": 35,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.139578868946826,
+        "MLP": 5.365933013575574,
+        "LSTM": 4.45696775068501
+      },
+      "ranking_mean_mae": 4.987493211069136,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151858_636971",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151858_636971",
+      "status": "retained",
+      "rows": 62,
+      "common_frames": 62,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.7577992626348635,
+        "MLP": 4.9534275329399575,
+        "LSTM": 5.299263481484446
+      },
+      "ranking_mean_mae": 5.003496759019755,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151255_444815",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151255_444815",
+      "status": "retained",
+      "rows": 31,
+      "common_frames": 31,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.532513136854458,
+        "MLP": 4.583141006036749,
+        "LSTM": 5.376131103649685
+      },
+      "ranking_mean_mae": 5.163928415513631,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151903_569619",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151903_569619",
+      "status": "retained",
+      "rows": 58,
+      "common_frames": 58,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.8671324430574225,
+        "MLP": 5.604926822497492,
+        "LSTM": 5.248547020704188
+      },
+      "ranking_mean_mae": 5.240202095419701,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151556_079297",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151556_079297",
+      "status": "retained",
+      "rows": 35,
+      "common_frames": 32,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9142857142857143,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.716260883958479,
+        "MLP": 5.024197827305185,
+        "LSTM": 5.196756579389863
+      },
+      "ranking_mean_mae": 5.3124050968845085,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151908_951003",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151908_951003",
+      "status": "retained",
+      "rows": 57,
+      "common_frames": 55,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9649122807017544,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 4.983071634345385,
+        "MLP": 5.6543010269177,
+        "LSTM": 5.906938136057608
+      },
+      "ranking_mean_mae": 5.514770265773564,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151758_210330",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151758_210330",
+      "status": "retained",
+      "rows": 37,
+      "common_frames": 37,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.628821052930752,
+        "MLP": 6.19356377268125,
+        "LSTM": 5.6327266817770205
+      },
+      "ranking_mean_mae": 5.818370502463007,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151802_319444",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151802_319444",
+      "status": "retained",
+      "rows": 38,
+      "common_frames": 38,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.267220628654039,
+        "MLP": 6.498854782835859,
+        "LSTM": 6.076770036926787
+      },
+      "ranking_mean_mae": 5.947615149472227,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151914_606555",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151914_606555",
+      "status": "retained",
+      "rows": 59,
+      "common_frames": 58,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 0.9830508474576272,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 6.509462576901788,
+        "MLP": 5.5602323933387305,
+        "LSTM": 6.2057783496354775
+      },
+      "ranking_mean_mae": 6.091824439958665,
+      "selected": true
+    },
+    {
+      "trial": "trial_20261203_151501_909001",
+      "size_mm": 40,
+      "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\RealTime\\4\\trial_20261203_151501_909001",
+      "status": "retained",
+      "rows": 34,
+      "common_frames": 34,
+      "detection_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "eligible": true,
+      "mae_by_model": {
+        "Function": 5.90994073445105,
+        "MLP": 5.888486995421896,
+        "LSTM": 6.589685147544088
+      },
+      "ranking_mean_mae": 6.129370959139012,
+      "selected": true
+    }
+  ]
+}

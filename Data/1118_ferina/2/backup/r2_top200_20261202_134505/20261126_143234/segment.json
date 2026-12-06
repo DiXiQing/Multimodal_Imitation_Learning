@@ -1,0 +1,43 @@
+{
+  "segment": 29,
+  "start_row": 2282,
+  "end_row": 2332,
+  "onset_row": 2292,
+  "peak_row": 2310,
+  "closure_confirmed_row": null,
+  "near_rows": [
+    2313,
+    2338
+  ],
+  "source_start_frame": 2282,
+  "source_end_frame": 2332,
+  "frames": 51,
+  "pre_action_frames": 10,
+  "post_closure_frames": null,
+  "duration_s": 1.7086479663848877,
+  "distance_column": "index_mcp_object_distance_mm",
+  "aperture_column": "finger_width_mm",
+  "unit": "mm",
+  "mm_per_px": 1.2,
+  "review_flags": [
+    "Pre-action 10-frame rest not confirmed; retained for review",
+    "No confirmed closure plus 10-frame hold; retained for review"
+  ],
+  "trial_name": "20261126_143234",
+  "relative_folder": "20261126_143234",
+  "validation": {
+    "csv_rows": 51,
+    "image_frames": 51,
+    "decoded_video_frames": 51,
+    "original_fields_preserved": true,
+    "image_bytes_preserved": true
+  },
+  "manual_crop": {
+    "original_time_range": [
+      0.0,
+      1.7086479663848877
+    ],
+    "backup": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\2\\backup\\manual_crop_20261202_133050\\20261126_143234",
+    "note": "Distance-based tail crop: near plateau <70mm and range <=3mm over5 median samples after approach >40mm; sustained rise >3mm for3 samples, backtrack departure >1mm. Stored measurements unchanged."
+  }
+}

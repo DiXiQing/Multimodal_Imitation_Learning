@@ -1,7 +1,7 @@
 {
   "segment": 14,
-  "start_row": 1394,
-  "end_row": 1447,
+  "start_row": 1398,
+  "end_row": 1440,
   "onset_row": 1404,
   "peak_row": 1428,
   "closure_confirmed_row": null,
@@ -9,12 +9,12 @@
     1429,
     1447
   ],
-  "source_start_frame": 1394,
-  "source_end_frame": 1447,
-  "frames": 54,
-  "pre_action_frames": 10,
+  "source_start_frame": 1398,
+  "source_end_frame": 1440,
+  "frames": 43,
+  "pre_action_frames": 6,
   "post_closure_frames": null,
-  "duration_s": 1.7690012454986572,
+  "duration_s": 1.3919916152954102,
   "distance_column": "index_mcp_object_distance_mm",
   "aperture_column": "finger_width_mm",
   "unit": "mm",
@@ -24,12 +24,20 @@
     "No confirmed closure plus 10-frame hold; retained for review"
   ],
   "trial_name": "20261125_125205",
-  "relative_folder": "review_segments/20261125_125205",
+  "relative_folder": "20261125_125205",
   "validation": {
-    "csv_rows": 54,
-    "image_frames": 54,
-    "decoded_video_frames": 54,
+    "csv_rows": 43,
+    "image_frames": 43,
+    "decoded_video_frames": 43,
     "original_fields_preserved": true,
     "image_bytes_preserved": true
+  },
+  "manual_crop": {
+    "original_time_range": [
+      0.1370401382446289,
+      1.529031753540039
+    ],
+    "backup": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1118_ferina\\3\\backup\\manual_crop_20261202_135931\\20261125_125205",
+    "note": "User screenshot selection; original acquisition measurements unchanged; onset/closure annotations inherited and may require review."
   }
 }
