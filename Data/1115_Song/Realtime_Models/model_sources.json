@@ -1,0 +1,15 @@
+{
+  "participant": "1115_Song",
+  "source_model_directory": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1115_Song\\R2_gt_0p7_all_sizes\\Result\\Joint_Three_Models_LinearFit7_Spline1e-2_Static_SongR2_AllSizes_70_30_20261118_145207_176861",
+  "evidence": "model_directory in existing realtime recording metadata/settings; not inferred from most recent training date",
+  "velocity_method": "LinearFit7",
+  "files_sha256": {
+    "function.json": "9c0ee1f9268004055fdce4fb5193a1b76f745e08a84c1c9e4e5ee6997063f6d3",
+    "mlp5.pth": "003249dbec7376f42eeebc17a8b09b45e4a10a57bfe0301ee2e55b3a4e22cdcb",
+    "lstm_full.pth": "14b5650a34973cc1e92fa2897d5a8fac0d5ec9aae3e9f394f902ed7cf4e93b05",
+    "velocity_scaling.json": "f254f44cb0b33000b0cc97dde03abaa7e29c0b0f78dcc1c1cd9b47ab7579382a",
+    "split_manifest.json": "92181d809cdb1d11b030e25952697929f8f327cb5df91ffd59f1b973e987d68a",
+    "lstm_static_prefixes.csv": "8ba122ad5f0a6033d14204ccb5e1868a12bd79dc076cb3b77de34c3ac3228aad"
+  },
+  "original_models_preserved": true
+}

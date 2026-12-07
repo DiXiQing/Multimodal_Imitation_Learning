@@ -1,4 +1,4 @@
-当前常用入口
+﻿当前常用入口
 
 绿色 Marker 实时检测、预测和录像：
   Realtime_Green_Marker_LinearFit5_UI.py
@@ -7,7 +7,7 @@
 当前实时脚本必须保留的依赖：
   marker_hd_support.py
   Train_D1_Joint_Three_Models_LinearFit5_CV5.py
-  Realtime_Joint_Three_Models_LinearFit7.py
+  camera_detection_support.py
 
 离线五折训练：
   Train_D1_Joint_Three_Models_LinearFit5_CV5.py
@@ -36,3 +36,17 @@ D1 静止增强 LSTM 训练：
   Train_D1_LSTM_LinearFit5_Static.py
   默认沿用当前 D1 fold_01 的480/120划分，只重训LSTM；静止前缀和静止专用序列只用于训练。
   完成后查看 static_stability_summary.csv，再决定是否替换实时模型。
+
+
+2026-12-07 实时入口整理：
+  真人手：Realtime_Ferina_Three_Models_LinearFit5.py
+  绿色Marker：Realtime_Green_Marker_LinearFit5_UI.py
+  高清录制：Record_HD_LSTM.py（高清相机输出帧率仍待实机确认）
+  Marker检测公共依赖：marker_hd_support.py、camera_detection_support.py
+  HD录制模型依赖：Realtime_Ferina_Three_Models_LinearFit5.py
+  旧实时方案、回放及修改前备份已移至：C:\MineApp\Code\Multimodal_Imitation_Learning\Old\Realtime_Archive_20261207_140224
+  历史文件不保证直接从归档路径运行；复现时参照archive_manifest.json恢复原路径。
+
+2026-12-07：一次性裁剪、边界检测及对应执行计划共50个已归档至 C:\MineApp\Code\Multimodal_Imitation_Learning\Old\Crop_Archive_20261207_140355；未改动数据文件。历史脚本需参照归档清单恢复原路径后再评估使用。
+
+2026-12-07：绘图、报告脚本22个归档至 C:\MineApp\Code\Multimodal_Imitation_Learning\Old\Plot_Report_Archive_20261207_141837。既有图片和报告未改动，归档清单记录原路径及SHA256。

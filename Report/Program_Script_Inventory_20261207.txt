@@ -1,0 +1,171 @@
+﻿Program 脚本用途分类清单
+仅盘点直属 Python 文件；未删除或移动任何文件。
+分类主要依据文件内容、入口说明和命名；不等于所有文件都已逐个运行验证。
+历史裁剪、替换、筛选脚本可能直接修改数据，不应重复运行。
+
+01 修改前备份（通常可归档）：3 个
+  Realtime_Ferina_Three_Models_LinearFit5.before_perf_fix_20261203.py
+  Record_HD_LSTM.before_independent_capture.py
+  Record_HD_LSTM.before_preview_fix.py
+
+02 数据录制入口（HD版仍需实机排查）：2 个
+  Record.py
+  Record_HD_LSTM.py
+
+03 数据检查和人工编辑入口：3 个
+  Edit_Realtime_Predictions.py
+  Review.py
+  Review_RT.py
+
+04 公共依赖（不要单独删除）：1 个
+  marker_hd_support.py
+
+05 实时推理、历史方案及回放：9 个
+  Realtime_40mm_Static_LSTM.py
+  Realtime_Ferina_Three_Models_LinearFit5.py
+  Realtime_Green_Marker_LinearFit5_UI.py
+  Realtime_Joint_Three_Models.py
+  Realtime_Joint_Three_Models_BackwardDiff_Mean4.py
+  Realtime_Joint_Three_Models_LinearFit7.py
+  Realtime_Joint_Three_Models_Velocity.py
+  Realtime_Velocity_Comparison.py
+  Replay_Three_Models_LinearFit7.py
+
+06 模型训练（不同数据集和速度方案）：12 个
+  Train_D1_Joint_Three_Models_LinearFit5_CV5.py
+  Train_D1_LSTM_LinearFit5_Static.py
+  Train_Ferina_Three_Models_LinearFit5_CV5.py
+  Train_Joint_Three_Models_BackwardDiff_Mean4_CV5.py
+  Train_Joint_Three_Models_LinearFit7_70_30.py
+  Train_Joint_Three_Models_No_Velocity_70_30.py
+  Train_LSTM_BackwardDiff_Mean4_Static.py
+  Train_Song20_TimeRedistributed_Three_Models_LinearFit7_127_55.py
+  Train_Song40mm_Three_Models_LinearFit7_70_30.py
+  Train_Song_Joint_Three_Models_LinearFit5_CV5.py
+  Train_Song_Joint_Three_Models_LinearFit7_70_30.py
+  Train_Song_Joint_Three_Models_LinearFit7_CV5.py
+
+07 一次性裁剪及边界检测（历史处理记录）：50 个
+  Apply_Ferina_Realtime_Crops74_20261203.py
+  Apply_Ferina_Realtime_Remaining109_20261203.py
+  Crop_1205_20mm_115128_20261206.py
+  Crop_1205_20mm_13Manual_20261206.py
+  Crop_1205_20mm_2Manual_20261206.py
+  Crop_1205_20mm_5Manual_20261206.py
+  Crop_1205_20mm_9Manual_20261206.py
+  Crop_1205_20mm_Distance_Tails_20261206.py
+  Crop_1205_20mm_Distance_Tails_Extra3_20261206.py
+  Crop_1205_30mm_11Manual_20261206.py
+  Crop_1205_30mm_4Manual_20261206.py
+  Crop_1205_30mm_7Manual_20261206.py
+  Crop_1205_30mm_Distance_Tails_20261206.py
+  Crop_1205_40mm_2Manual_20261206.py
+  Crop_1205_40mm_6Manual_20261206.py
+  Crop_1205_40mm_7Manual_20261206.py
+  Crop_1205_40mm_Distance_Tails_20261206.py
+  Crop_1205_Three_Manual_20261206.py
+  Crop_143922_Tail_20261202.py
+  Crop_40mm_Batch1_20261202.py
+  Crop_Ferina20_Outlier_Starts_20261202.py
+  Crop_Ferina_124159_20261125.py
+  Crop_Ferina_124439_20261125.py
+  Crop_Ferina_124704_124702_20261125.py
+  Crop_Ferina_124828_20261125.py
+  Crop_Ferina_125156_20261125.py
+  Crop_Ferina_2_Batch1_20261202.py
+  Crop_Ferina_2_Batch2_20261202.py
+  Crop_Ferina_2_Batch3_20261202.py
+  Crop_Ferina_3_Batch2_20261125.py
+  Crop_Ferina_3_Batch3_20261202.py
+  Crop_Ferina_3_Batch4_20261202.py
+  Crop_Ferina_3_Batch5_20261202.py
+  Crop_Ferina_3_Batch6_20261202.py
+  Crop_Ferina_3_Batch7_20261202.py
+  Crop_Ferina_4_Batch6_20261125.py
+  Crop_Ferina_4_Batch7_20261125.py
+  Crop_Ferina_Selected_20261125.py
+  Crop_Ferina_Selected_Batch3_20261125.py
+  Crop_Ferina_Selected_Batch4_20261125.py
+  Crop_Ferina_Selected_Batch5_20261125.py
+  Crop_Ferina_Selected_Tails_20261125.py
+  Crop_Realtime_Three_Manual_20261203.py
+  Crop_Two_Resampled_Tails_20261202.py
+  Detect_1205_20mm_Distance_Ends_20261206.py
+  Detect_1205_30mm_Distance_Ends_20261206.py
+  Detect_1205_40mm_Distance_Ends_20261206.py
+  Detect_Ferina2_Distance_Ends.py
+  Plan_Ferina_Realtime_Crops_20261203.py
+  Trim_Ferina2_Distance_Tails.py
+
+08 分段、整理、标定、替换和筛选：10 个
+  Calibrate_Ferina2_Missing.py
+  Organize_Recordings_20261205.py
+  Relabel_Archived_Grip_Aperture.py
+  Replace_Ferina40_New20_20261202.py
+  Replace_Ferina4_From_Backup_20261202.py
+  Segment_All_Recordings_20261126.py
+  Segment_All_Recordings_20261205.py
+  Select_Ferina4_Top200_20261202.py
+  Select_Ferina_Realtime_Best27_Each_20261203.py
+  Select_Ferina_Realtime_LSTM_Priority27_20261203.py
+
+09 绘图及报告：22 个
+  Overlay_Three_Sizes.py
+  Plot_Dataset_Selected_ABC_20261129.py
+  Plot_Dataset_Three_Box_Selected.py
+  Plot_Dataset_Three_Examples_Highlighted.py
+  Plot_Dataset_Three_Examples_Highlighted_FullDuration.py
+  Plot_Dataset_Unmarked_20261129.py
+  Plot_LinearFit5_7_Velocity.py
+  Plot_Live_Timing_Distribution.py
+  Plot_Model_Comparison_Three_Sizes.py
+  Plot_Participant_Level_Example.py
+  Plot_Processing_Time_Broken_Axis.py
+  Plot_Processing_Time_Stacked_Illustration.py
+  Plot_Realtime_Four_Metrics_One_Row.py
+  Plot_Realtime_Three_Participants_20261204.py
+  Plot_Restored_Animation_Overlay.py
+  Plot_Scatter_ABC_Candidate_121403.py
+  Plot_Selected_ABC_Candidate_121403.py
+  Plot_Selected_ABC_Grip_Aperture.py
+  Plot_Three_Metrics_Participant_Level.py
+  Report_Offline_Three_Participants_20261204.py
+  Scatter_Plot.py
+  Scatter_Plot_Three_Sizes.py
+
+10 动画、视频及示例导出：10 个
+  Convert_Trial_Procedure_Video_To_MM.py
+  Export_Ferina_Realtime_9Examples_20261204.py
+  Export_Ferina_Realtime_9Examples_Updated_20261204.py
+  Export_Marker_Presentation_Strips.py
+  Generate_Grasp_Animation.py
+  Generate_Grasp_Demo_Video.py
+  Generate_Three_Trial_Grasp_Animation.py
+  Generate_Three_Trial_Grasp_Animation_D1.py
+  Generate_Three_Trial_Grasp_Animation_Updated40.py
+  Generate_Three_Trial_Song_Animation.py
+
+11 寻找展示样例（历史候选检索）：4 个
+  Find_40mm_ThreeSecond_330mm.py
+  Find_40mm_ThreeSecond_Animation_Example.py
+  Find_Animation_Smooth_Start_Replacements.py
+  Find_Three_Black_Candidates.py
+
+12 统计、审计和性能测试：11 个
+  Analyze_Ferina_Diversity_20261202.py
+  Audit_D1_Duration_Definitions.py
+  Audit_Ferina_Realtime_Session_20261203.py
+  Audit_Realtime_D1_NRMSE_Sources.py
+  Audit_Song_Duration_Definitions.py
+  Benchmark_MLP_Single_vs_MC128.py
+  Calculate_Realtime_NRMSE_20261129.py
+  Check_Ferina4_Backup_R2_20261202.py
+  Compare_LinearFit5_7_Two_Datasets.py
+  Review_Marker_Trials_20261124.py
+  Summarize_Live_Detection_Model_Timing.py
+
+依赖提醒：
+  Record_HD_LSTM.py 在后台导入 Realtime_Ferina_Three_Models_LinearFit5.py。
+  marker_hd_support.py 导入 Realtime_Joint_Three_Models_LinearFit7.py 的 detect_cube。
+  入口说明.txt 标注绿色 Marker 入口还依赖 Train_D1_Joint_Three_Models_LinearFit5_CV5.py 等，归档前应检查导入关系。
+非Python说明文件：入口说明.txt
