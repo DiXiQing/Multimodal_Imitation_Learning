@@ -1,0 +1,557 @@
+\documentclass[titlepage,14pt,a4paper]{article}
+
+\usepackage[UTF8,scheme=plain]{ctex}
+
+\usepackage{graphicx}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage{latexsym}
+\usepackage{multirow}
+\usepackage{booktabs}
+\usepackage{here}
+\usepackage{amsmath}
+\usepackage{bm}
+\usepackage{colortbl}
+
+\topmargin=-10mm
+\oddsidemargin=5mm
+\textwidth=150mm
+\textheight=247mm
+
+\makeatletter
+	\renewcommand{\theequation}{% 式番号の付け方
+	\thesection.\arabic{equation}}
+	\@addtoreset{equation}{section}
+
+	\renewcommand{\thefigure}{% 図番号の付け方
+	\thesection.\arabic{figure}}
+	\@addtoreset{figure}{section}
+
+	\renewcommand{\thetable}{% 表番号の付け方
+	\thesection.\arabic{table}}
+	\@addtoreset{table}{section}
+\makeatother
+
+\begin{document}
+    \title{
+        	\vspace*{10mm} \Large
+        	Computer Science and Information Technology Course,\\
+            Department of Science and Engineering,\\
+            Graduate School of Science and Engineering, Saga University\\
+            Master Thesis\\
+        	\vspace*{20mm}
+            \huge{
+                Modeling Unconscious Grip Aperture Control from an Overhead Camera: Toward Semi-Autonomous Prosthetic Hands\\
+            }
+            \vspace*{30mm}
+        }
+    \author{
+        \Large Author : 24742101 Nanami Ishizu\\
+        \Large Supervisor : Professor Osamu Fukuda,\\
+        \Large Associate Professor Wen Liang Yeoh\\
+    }
+    \date{
+        \vspace*{0mm} \Large
+        Submission : December 24$^{th}$, 2025\\
+    }
+
+    \maketitle
+
+    \newpage
+    \thispagestyle{empty}
+    \huge{\bf{Abstract}}
+
+    \large With the recent development of technologies related to artificial intelligence (AI), it is becoming increasingly common for humans to collaborate with an AI when making decisions.
+    These collaborations often come in the form of humans looking to improve their own judgments by taking into account the suggestions provided by an AI and, at times, the AI's confidence scores of those suggestions.
+    However, how these AI suggestions, confidence scores, and the AI model's accuracy affect a person's judgment and their subjective confidence in those judgments is still not well understood.
+    In this study, focusing on the case of a binary decision task, we investigated how a person's subjective confidence is impacted by suggestions from AIs of different accuracies and the confidence expressed by that AI.
+    Twenty participants were recruited to distinguish between images of real faces and AI-generated images.
+    We trained four AI models to perform the same task with different average levels of accuracy and confidence by controlling the model's learning process.
+    In a task where the accuracy of pure human judgment is around 60\%, AI models with average accuracies and average confidence scores of 75\% and 55\%, and 80\% and 50\%, respectively, were trained to provide suggestions.
+    We found that the presence of AI suggestions alone significantly improved the participants' judgment, regardless of the accuracy of the AI used, although this coincided with a decrease in their subjective confidence.
+    When presenting the AI confidence scores together with the suggestions, the participants' subjective confidence only increased when the AI's accuracy was high.
+    Additionally, the average confidence scores of the AI did not significantly affect the participants' judgment accuracy.
+    Our results indicate that humans and AI make better decisions together, even when its accuracy is relatively low, and that presenting high AI confidence scores to humans can increase their confidence.
+
+    % 目次----------------------------------------------------------------------------------
+    \newpage
+    \setcounter{page}{1}
+    \pagenumbering{roman}
+    \tableofcontents
+
+    % 図の目次----------------------------------------------------------------------------------
+    \newpage
+    \listoffigures
+
+    % 表の目次----------------------------------------------------------------------------------
+    \newpage
+    \listoftables
+
+    % 本文----------------------------------------------------------------------------------
+    % 1章----------------------------------------------------------------------------------
+    \large
+    \newpage
+    \pagenumbering{arabic}
+    \cleardoublepage
+
+    \section{Introduction}
+    % 肢体缺失现状与义手的重要性 为什么值得研究？
+    \par\hspace*{1em}
+    手是人体与外部环境进行交互的重要器官，在物体抓取、操作以及日常生活活动中发挥着重要作用。McDonald 等人基于全球疾病负担研究数据估计，2017年全球约有5770万人因创伤而导致肢体缺失。东亚和南亚最多，分别约为 1120 万和 970 万~\cite{mcdonald2021}。
+    其中，上肢缺失不仅会限制患者的日常活动能力，还可能对其工作、社会参与及生活质量产生负面影响。义手作为一种辅助装置，旨在恢复患者部分缺失的手部功能，提高其日常生活的独立性。因此，如何开发具有良好功能性、易用性和自然控制能力的义手，是康复工程与机器人技术领域的重要研究课题。
+
+    % 当前义手存在的问题：认知负荷、控制复杂性 需要解决什么问题？
+    尽管近年来义手的机械结构、传感技术及控制方法取得了显著进展，但控制复杂性和认知负荷仍然是影响义手实际使用的重要问题。Resnik 等人对美国上肢截肢退伍军人开展的全国调查显示，在 776 名单侧上肢截肢受访者中，约 40\% 在调查时未使用上肢假肢，其中约 7\% 从未使用过。在曾停用过假肢的受访者中，使用繁琐（too much fuss）是常见的停用原因之一。此外，与停用身体驱动式假肢的受访者相比，停用肌电式或混合式假肢的受访者更常提到这一原因~\cite{resnik2019}。在部分现有的义手控制系统中，使用者需要通过主动产生控制指令来选择抓取手势并调整手指的开合状态。这种控制方式要求使用者有意识地完成原本在人手自然抓取过程中能够自动完成的动作调整。相关研究指出，控制指令的选择与生成可能增加使用者的认知负荷 [3]。此外，义手的操作还需要使用者投入额外的注意力，以监控和调整抓取动作 [4]。因此，如何在保证抓取功能的同时降低控制复杂性和使用者的认知负荷，仍是当前义手控制领域的重要研究问题。
+
+    %现有义手控制的相关研究，例如视觉辅助控制、半自主控制 其他研究者如何解决这些问题？
+    为了降低义手使用者的控制负担，近年来，研究人员提出了多种辅助控制与半自主控制方法。其中，基于视觉信息的义手控制方法受到了广泛关注。通过在眼镜、头部或义手上安装相机，系统能够获取目标物体的形状、尺寸及空间位置等信息，并利用这些信息辅助抓取手势的选择与控制 [9–14]。这种控制方式将部分原本由使用者完成的控制任务交由系统自动处理，从而有望降低义手操作的复杂性和认知负荷。
+
+    %现有研究的不足 为什么还需要进一步研究？
+    然而，现有的部分视觉辅助义手控制研究主要关注目标物体识别、抓取手势选择以及抓取姿态的确定，对手部接近目标物体过程中手指开度的连续调整关注相对有限。实际上，抓取并非仅由手指张开和闭合两个独立动作组成，而是一个手部运动与手指开度相互协调的连续过程。因此，如何根据手部与目标物体之间不断变化的空间关系和运动状态，实现手指开度的连续调整，仍是一个值得进一步研究的问题。
+
+    %人手自然抓取与自动开度调整机制 能否从人类自然抓取中获得启发？
+    在人类自然抓取过程中，手部向目标物体移动的同时，手指开度也在不断调整。通常，手指从初始状态逐渐张开，在接近目标物体的过程中达到最大开度，随后逐渐闭合，直至完成抓取。已有研究表明，手指开度的变化与目标物体的尺寸、手与物体之间的距离以及手部运动速度等因素有关 [6–8]。例如，较大的目标物体通常对应较大的最大抓取开度，而初始距离和运动速度的变化也会影响抓取过程中的开度调整。这些调整通常不需要人类进行逐步的有意识控制。因此，人类自然抓取过程中所表现出的运动规律，可以为义手的自动开度调整提供启发。
+
+    %提出自己的研究方法	如何利用视觉信息模拟这种调整？
+    基于上述人类自然抓取运动的特点，本研究提出一种基于视觉信息的连续手指开度预测方法。该方法利用俯视相机获取手部与目标物体之间的距离、接近速度以及物体尺寸，并通过回归模型建立这些变量与手指开度之间的映射关系。通过学习人类自然抓取过程中的开度变化规律，该方法旨在根据手部当前的运动状态及历史运动信息，连续估计相应的手指开度，为未来半自主义手的自动抓取调整提供参考。
+
+    %研究目的与研究问题	本研究具体要验证什么？
+    
+    In recent years, we have seen tremendous advancements in the capabilities of artificial
+    intelligence (AI).
+    In certain specific tasks, they are beginning to rival and even surpass human capabilities due to increasingly powerful computational hardware and the massive amounts of data used to train these models~\cite{lecun2015,hosny2018}.
+
+    % Increased capabilities → various applications
+    These improved capabilities have led to AI being used in an ever expanding range of applications, increasing the probability that a person would come into contact with them at work or in daily life.
+    For example, AI-based systems are becoming the norm in e-commerce, whether this be in the form of recommender systems~\cite{necula2023} or chatbots that provide various consulting services~\cite{marjerison2022,Granulo2021-tp,McLeay2021-eh,Longoni2022-yk}.
+    In manufacturing, AI-based image recognition systems that discriminate between good and defective products are becoming widely used and are beginning to reduce some of the inspectors' workload~\cite{mishra2024,eguchi2023}.
+    In the medical field, AI is increasingly used to help clinicians interpret medical images, such as those in radiology, ophthalmology, and endoscopy, to improve diagnoses~\cite{rajpurkar2022,Mori2016-zf}.
+
+    % Humans and AIs collaborate in most of these applications
+    In most of these applications, humans and AIs are, in a sense, collaborating to make better decisions.
+    The most commonly observed setup in these collaborations is where the human receives assistance from an AI in the form of suggestions, and makes a final judgment by combining these AI suggestions with that of their own~\cite{steyvers2024,li2025}.
+    Already today, we have seen multiple instances of human-AI teams outperform both human alone and AI alone~\cite{patel2019,Reverberi2022-nd,Bondi2022-kn}, although this is not guaranteed~\cite{rajpurkar2020,kim2020a}.
+    In these AI-assisted decision-making scenarios, many open questions, such as how these suggestions affect the final decision made by the human and how their confidence in that decision changes, still remain.
+    Understanding these can help improve the collaboration between humans and AI when making decisions.
+
+    % Humans and ai don't make the same mistakes
+    One reason for the improved performance seen in human-AI teams is the complementary strengths of a human and an AI~\cite{steyvers2022}.
+    Similar to how two humans can make better decisions together by capitalizing on their individual heterogeneity and pooling their individual information~\cite{kameda2022}, human-AI teams can overperform through collaboration by leveraging their substantially different perception and decision-making processes.
+    If the human decision maker is able to discern when the AI's suggestion would be better than their own, we would expect, at a minimum, that their judgment would improve, even when the accuracy of the AI is low.
+    However, this discerning of the accuracy of an AI's suggestion can be challenging when there are no explanations or transparency about those judgments.
+
+    % Convey AI uncertainty to make better decisions
+    Despite the advances made in explainable artificial intelligence (XAI), the most performant and commonly used AI models remain black-boxes, due to the decreased performance when attempting to incorporate explainability in a model~\cite{saeed2023}.
+    Nonetheless, in these black-box AI models, we are still able to estimate AI's uncertainty in their results, which can act as a form of transparency~\cite{bhatt2021}.
+    This uncertainty can be expressed as the model's confidence in its judgments;
+    the probability it expects its judgment to be correct, similar to how the confidence a person expresses is related to the probability their opinion is correct.
+    Related to how when working together with another person, where we gain information from the confidence they express and can weigh their opinion based on that confidence~\cite{zarnoth1997}, we can obtain information about the AI's judgment from the confidence it expresses.
+    This confidence matching-based approach could lead to increased complementarity in human-AI teams and hence, better decision-making~\cite{bang2017}.
+
+    % Concerns about AI suggestions
+    Nonetheless, there remain many concerns about using AI suggestions and their corresponding confidence in that suggestion in decision-making.
+    Among them is that the human user might become over reliant on the suggestions and the confidence an AI expresses.
+    Previous studies have shown that humans have an automation bias, the inclination to favour a system's output without critically considering other factors~\cite{skitka1999}.
+    This can be particularly critical in edge cases due to poor generalizations of AI models to cases outside their training data~\cite{liu2023b}.
+    Another concern is that these AI suggestions could lead to the propagation of system biases~\cite{cross2024}.
+    Especially in cases where humans share similar biases with the AI, this could lead to false confidence or false security in the decision.
+
+     % The aim of this study
+    In this study, focusing on the case of a binary decision task, we investigate how an AI's suggestion and confidence influence human decision-making.
+    Additionally, we also considered how the AI's characteristics, specifically its accuracy and average confidence level, influence human decision-making in this AI-assisted decision-making setup.
+    We decided to focus on binary decision-making due to its simplicity and that it is a task that occurs frequently in our daily lives and in business and is often directly related to success/failure and profit/loss.
+
+    The objectives of this study are as follows.
+
+    \begin{itemize}
+            \item How does providing AI suggestions affect decision-making?
+            \item How does providing the AI's confidence in its suggestions affect decision-making?
+            \item How does the AI's characteristics, its performance and average confidence, affect decision-making?
+    \end{itemize}
+
+    We aim to reveal how AI contributes to the accuracy of human decision-making and how much confidence humans can have in those decisions.
+    In this paper, we extend our previous work to investigate how various AI proposals affect human decision accuracy and confidence levels in situations where humans and AI make decisions together~\cite{ishizu2024}.
+
+    % 2章----------------------------------------------------------------------------------
+    \newpage
+    \section{Related works}
+    % Scenarios
+    \par\hspace*{1em} In this study, we are interested in improving decision-making when humans collaborate with an
+    AI\@.
+    Particularly, we are interested in cases where this collaboration not only outperforms human performance, but also that of AI in isolation;
+    a situation often referred to as complementarity~\cite{steyvers2022}, where both the strength of the human and AI are leveraged for better decision-making.
+
+    % Confidence matching
+    It is known that humans are influenced by the confidence level of the human partner with whom they collaborate, and this confidence acts as a proxy for accuracy~\cite{Schuldt2017-pl}.
+    Previous studies have demonstrated that this is rational because the accuracy of a judgment is strongly related to confidence~\cite{Peters2022-qn}.
+    Therefore, this confidence matching strategy can be an effective way to combine the expertise of both the humans involved~\cite{bang2017}.
+    A similar approach can be taken in human-AI teams.
+
+    % Biases and limitations in AI
+    However, biases are inherent in AI and the confidence they express is often limited by their training data~\cite{liu2023b}.
+    Nonetheless, we have reason to believe that this can be overcome by the human decision maker, by being aware of the characteristics and capabilities of the AI\@.
+    Firstly, the confidence expressed by humans is also often influenced by various biases and individual differences~\cite{bang2017}.
+    Studies have shown that humans will adapt to each other and account for their individual biases when weighing their confidence~\cite{bang2017}.
+    Secondly, humans have demonstrated the ability to make intuitive decisions in uncertain and ambiguous environments~\cite{Jarrahi2018-rm}.
+
+    % level of expertise
+    The accuracy of the AI used and the expertise of the human decision maker also influences the accuracy of the final decision and the confidence of the human in that decision.
+    If the human is able to discern the capability of the AI, they would be better able to judge how to weigh the suggestion and the confidence of the AI model~\cite{steyvers2024}.
+
+    % Confidence level
+    The AI-assisted decision-making process can also change a person's confidence in their decision.
+    For example, it has been found that when low-confidence individuals make decisions with other low-confidence individuals, or when low-confidence individuals make decisions with high-confidence individuals, their confidence level increases more than when low-confidence individuals make decisions alone~\cite{Schuldt2017-pl}.
+    Depending on the situation, this can be beneficial, although it may bring with it various risks.
+    Nonetheless, while making decisions with others improves confidence, it has also been found to have no effect on the accuracy of decision-making judgments~\cite{Heath1995-rh}.
+
+    % 3章----------------------------------------------------------------------------------
+    \newpage
+    \section{Methods}
+    \par\hspace*{1em} In this experiment, we look to investigate the influence of AIs with different characteristics
+    on task accuracy and the confidence of the user.
+    Therefore, we prepared four AIs with different combinations of accuracy and confidence characteristics.
+    Two levels of AI accuracy were prepared, high and low, where the higher accuracy AI was more accurate than the average human user and the lower accuracy AI was less accurate than the average human user.
+    Two levels of confidence, high and low, were also prepared.
+    How these were achieved is described in Section~\ref{subsec:ai_model}.
+
+    There are two parts to this experiment.
+    In the first part, the effects of providing AI suggestions were investigated.
+    This was performed by comparing the participants' performance and confidence when AI suggestions were provided with that when AI suggestions were not provided.
+    All four AIs were used; however, the participants were not informed which AI was providing the suggestions when they were performing the task.
+    In the second part, the effects of proving the AI's confidence in its suggestions were investigated.
+    This was done by comparing the participants' performance and confidence when AI confidences were provided with that when only AI suggestions were provided.
+    The experiment design is described in more detail in Section~\ref{sec:experimental_design}.
+
+    \subsection{Participants}
+    \par\hspace*{1em} Twenty participants were recruited to participate in this study from 8th March 2024 to 3rd
+    June 2024 (14 males and 6 females, mean age 23 years old).
+    All the participants provided written informed consent, and the experiment was approved by the Ethics Committee of the Faculty of Medicine of Saga University (Application No.R4-38).
+
+    \subsection{Experiment setup}
+    \subsubsection{Task}
+    \label{subsec:task}
+    \par\hspace*{1em} The participants were asked to distinguish whether the face image presented on the monitor was
+    a real photograph (Real) or an AI-generated image (Fake).
+    Some of the face images used are shown in Fig~\ref{fig1}.
+    This task was arranged because it is one that anyone could perform without special training, but was sufficiently challenging such that high performance would be difficult to achieve.
+
+    \begin{figure}[h]
+        \begin{center}
+            \includegraphics{figs/Fig1}
+        \end{center}
+        \caption{
+            Examples of the face images used in the experiment.
+            The Fake image is an AI-generated image, while the Real is an actual human face image.
+        }
+        \label{fig1}
+    \end{figure}
+
+    The participants performed that task on a computer, and an overview of the monitor screen presented to participants is shown in Fig~\ref{fig2}.
+    Using the choice buttons that showed confidence levels from 50 to 100 in both the Real and Fake directions, the participant indicated simultaneously both their judgment (Real or Fake) and their confidence in that judgment.
+
+    \begin{figure}[h]
+        \begin{center}
+            \includegraphics{figs/Fig2}
+        \end{center}
+        \caption{
+            User interface for presenting the tasks used in the experiment to the participants.
+            A: Overview of the user interface; B: Detail of the selection buttons.
+        }
+        \label{fig2}
+    \end{figure}
+
+    Fig~\ref{fig2}B shows the details of these choice buttons.
+    If the participant thinks that the presented image is Real, he/she selects their confidence level from the Real part range of 55 to 100 and clicks the button with the mouse.
+    Conversely, if the participant thinks that the presented image is Fake, he/she selects their confidence level from the Fake part range of 55 to 100 and clicks on it with the mouse.
+    In this task, either Real or Fake must be selected, and the button with a confidence level of 50 cannot be selected.
+    The above response method was adapted from Schuldt et al.~\cite{Schuldt2017-pl}.
+
+    Depending on the task, the AI's result and confidence level for the question may be shown in Fig~\ref{fig2}A\@.
+    The AI confidence level is calculated based on the values in the final layer of the neural network (NN) used to perform the classification task.
+    A softmax function is used to convert these values into the confidence level of the AI Equation~\ref{eq:conf}.
+    The confidence values shown to participants were rounded down to two decimal places.
+
+    \begin{equation}
+    \label{eq:conf}
+        c = \max\Bigg(\frac{\exp(x_{1})}{\sum_{i=1}^k \exp(x_i)}, \cdots, \frac{\exp(x_{k})}{\sum_{i=1}^k \exp(x_i)}\Bigg) \times 100
+    \end{equation}
+
+    where $c$ is AI confidence level, $x_{k}$ is the value of the final layer of the NN, and $k$ is a number of classes.
+
+    \subsubsection{Facial image dataset}
+    \label{subsubsec:dataset}
+    \par\hspace*{1em} The face images used in this experiment were obtained from an open dataset uploaded to Kaggle~\cite{dataset}.
+    The Real images in the dataset are human face images extracted from the Flickr-Faces-HQ Dataset (FFHQ dataset)~\cite{Karras2018-pg} collected by Nvidia and resized from the original image size of 1024$\times$1024 pixels to 256$\times$256 pixels.
+    The Fake images in the dataset are human face images created by StyleGAN~\cite{Karras2018-pg}, a generative AI, and the image size is 256 x 256 pixels.
+    In this experiment, we used a dataset in which it is difficult to judge between Real and Fake images, and in which participants make decisions intuitively.
+    In fact, the Fake images generated by StyleGAN were quite difficult to distinguish from the Real images, and in most cases, the participants' judgments were not clear.
+
+    \subsection{AI models}
+    \label{subsec:ai_model}
+    \par\hspace*{1em} In this section, we discuss how we prepared the AI models to provide the AI suggestions.
+    A total of four models with different combinations of high and low average AI accuracy, and high and low average confidence were prepared.
+    From the pilot study, we found that the participants' average accuracy was around 60\%.
+    Therefore, we aimed to train models with accuracy above that of humans alone for the high accuracy AI and vice versa.
+
+    The AI used in this experiment to determine whether a face image is Real or Fake discriminates between the two classes.
+    This AI is a convolutional neural network (CNN) created using Pytorch~\cite{NEURIPS2019_bdbca288}, a machine learning library in Python.
+    The architecture of the CNN is shown in Fig~\ref{fig3}.
+    AI consists of three convolution layers, three pooling layers, and three fully connected layers.
+    The input image size is 256$\times$256 pixels and the number of channels is 3, corresponding to an RGB image.
+    The kernel size of the convolution layer was set to 5$\times$5 for all three layers, with the number of channels set to 6 after the first layer convolution, 16 after the second layer convolution, and 32 after the third layer convolution.
+    The kernel size of the pooling layer is 2$\times$2 for all three layers and the stride width is 2.
+    The ReLU function was used as the activation function, and Dropout was set with a probability of 0.5 between each fully connected layer.
+    The cross-entropy error was used as the error function for learning, and the momentum method was used as the optimization algorithm.
+    For the training data for the AI, we used 1,000 randomly selected pieces from the dataset.
+    The high and low AI accuracy and the AI confidence level were achieved by adjusting the hyperparameters during training.
+    The detailed values of the hyperparameters are shown in Table~\ref{tab:tab1}.
+
+    \begin{figure}[h]
+        \begin{center}
+            \includegraphics{figs/Fig3}
+        \end{center}
+        \caption{
+            AI architecture used in the experiment
+        }
+        \label{fig3}
+    \end{figure}
+
+    \begin{table}[!ht]
+        \centering
+        \caption{Value of hyperparameter for each AI}
+        \begin{tabular}{lllllll}
+                \hline
+                    AI accuracy           & AI confidence & Batch size & Epoch & Learning rate & Momentum decay & Label smoothing \\ \hline
+        \multirow{2}{*}{High} & High          & 32         & 100   & 0.003         & 0.9            & 0.03            \\ \cline{2-7}
+                              & Low           & 200        & 50    & 0.005         & 0.9            & 0.15            \\ \hline
+        \multirow{2}{*}{Low}  & High          & 10         & 100   & 0.001         & 0.9            & 0.03            \\ \cline{2-7}
+                              & Low           & 500        & 60    & 0.003         & 0.9            & None            \\ \hline
+        \end{tabular}
+        \label{tab:tab1}
+    \end{table}
+
+    We managed to train AIs with an average accuracy of 75\% in the high case and 55\% in the low case.
+    The average AI confidence level was 80.24\% (SD $=$ 0.13) in the high case and 50.48\% (SD $=$ 0.0) in the low case.
+
+    \subsection{Experimental design}
+    \label{sec:experimental_design}
+    \par\hspace*{1em} A baseline condition was where neither an AI's suggestion nor its confidence level was shown.
+    This baseline condition allowed us to gauge the participants' performance and their confidence when no assistance was provided.
+
+    For the first part of this experiment, we wanted to know how providing AI suggestions changes the participants' performance (task accuracy) and confidence relative to the baseline, and whether the accuracy of the AI used affected the results.
+    A 2 $\times$ 2 factorial design was used to investigate this, with the first factor being whether the AI's suggestions were shown and the second factor being whether the AI's accuracy was high or low.
+    The AI confidence level of AI in the judgment was not presented to participants in this part.
+
+    In the second part, we investigated the effects of AI characteristics, the model's average confidence and accuracy, and whether the AI's confidence is shown to participants on the participants' confidence and accuracy.
+    A 2 $\times$ 2 $\times$ 2 factorial design was used, with the three factors being the AI's average accuracy (high and low), the AI's average confidence (high and low), and whether the confidence level is shown (with AI confidence and without AI confidence).
+
+    In each condition, the participants were presented with a screen as shown in Fig~\ref{fig4}.
+
+    \begin{figure}[h]
+        \begin{center}
+            \includegraphics{figs/Fig4}
+        \end{center}
+        \caption{
+            Overview of the monitor screen presented to participants.
+        }
+        \label{fig4}
+    \end{figure}
+
+    \subsection{Protocol}
+    \par\hspace*{1em} All experiments were conducted online via an interface built on the Web.
+    Four problem sets consisting of randomly selected real and fake face images were prepared to prevent presenting the same image to participants in the same experiment session.
+    Each problem set consisted of 50 images, 25 real images and 25 fake images, for a total of 200 images.
+    These consisted of face images that were different from the AI training data.
+
+    The experiment was conducted in three sessions over three days, with an interval of at least 24 hours between each session.
+    The participants evaluated the same 200 images for all three sessions, but the order of the problem sets and the order of the images in the problem sets were randomized.
+    The 24-hour time interval between sessions ensured that the participants could not remember the problems and AI information shown.
+
+    In the first sessions, we obtained the participants' baseline performance, where no assistance (AI suggestion/confidence) was provided.
+    For the assisted conditions, there are two forms of feedback: only showing AI suggestions and showing AI suggestions with confidence level, and four AI models.
+    These eight conditions were randomly ordered, and the first four conditions were performed in the second session with the remaining four conditions performed in the third session.
+
+    In all the conditions, no feedback was given to participants on whether their answers were correct or incorrect for each face image response.
+    Additionally, the participants were not informed of the AI accuracy or average confidence of the AI for all conditions.
+
+    \subsection{Statistical Analysis}
+    \par\hspace*{1em} A one-way repeated measures analysis of variance (one-way ANOVA) was used to determine if task
+    accuracy differed for the four problem sets prepared when no assistance was provided.
+    Pearson correlation was used to determine if there was a relationship between the participant's task accuracy and their confidence.
+    Two-way repeated measures analysis of variance (two-way ANOVA) tests were used to determine whether the effects of showing AI suggestions and the effects of the accuracy of the AI used were significant.
+    Three-way repeated measures analysis of variance (three-way ANOVA) tests were used to determine whether the effects of showing AI confidence, and the effects of the accuracy and confidence of the AI used were significant.
+    If the results for the ANOVAs were significant, post hoc analyses were conducted using the Bonferroni correction for multiple comparison adjustments.
+    The significance level used to assess the statistical tests was set at $p < 0.05$.
+
+    % 4章----------------------------------------------------------------------------------
+    \newpage
+    \section{Results}
+    \subsection{baseline performance of participants}
+    \par\hspace*{1em} Fig~\ref{fig5} shows the percentage of correct responses (task accuracy) when a participant
+    alone judges whether a face image is Real or Fake without any AI suggestions.
+    The mean task accuracy of the participants was 61.4\%.
+    We found no significant difference in task accuracy among the four problem sets ($p = 0.097$), confirming that the differences in the sets did not affect future analyses.
+
+    \begin{figure}[h]
+        \begin{center}
+            \includegraphics{figs/Fig5}
+        \end{center}
+        \caption{
+            Participants' task accuracy without any AI suggestions. The red line shows the mean of task accuracy in four sets of problems
+        }
+        \label{fig5}
+    \end{figure}
+
+    Fig~\ref{fig6} shows the percentage of correct responses (task accuracy) when a participant alone judges whether a face image is Real or Fake without any AI suggestions.
+    The mean task accuracy of the participants was 61.4\%.
+    We found no significant difference in task accuracy among the four problem sets ($p = 0.097$), confirming that the differences in the sets did not affect future analyses.
+
+    \begin{figure}[h]
+        \begin{center}
+            \includegraphics{figs/Fig6}
+        \end{center}
+        \caption{
+            Correlation between the confidence with which participants' judgment and task accuracy
+        }
+        \label{fig6}
+    \end{figure}
+
+    Next, we examined whether there was a correlation between the confidence with which participants judged facial images and the percentage of correct responses to those judgments.
+    As shown in Fig~\ref{fig6}, there is a weak correlation between the participants' confidence level and the percentage of correct answers (Pearson correlation coefficient $r =$ 0.30, $p =$ 0.007).
+
+    \subsection{Impact of AI accuracy on human decision-making}
+    \par\hspace*{1em} Fig~\ref{fig7}a shows the participant's baseline confidence level and the participant's
+    confidence level when the AI judgment results are presented to the participant, and the graph is plotted for high and low AI accuracy.
+    A significant difference ($F(1, 19) = 6.74$, $p < 0.05$) was found for the effect of whether AI suggestions results were shown to participants, and a significant difference ($F(1, 19) = 7.40$, $p < 0.05$) was found for the effect of the AI's accuracy.
+    No significant difference in the interaction was obtained.
+    Post hoc tests found no significant difference in the participants' confidence level when the AI accuracy was high or low.
+
+    \begin{figure}[h]
+        \begin{center}
+            \includegraphics{figs/Fig7}
+        \end{center}
+        \caption{
+            Impact of AI accuracy on participants' confidence and task accuracy
+            a: participant's baseline confidence level and the participant's confidence level when the AI's judgment results are presented. b: the participants' baseline task accuracy and the participants task accuracy when the AI judgment results are shown.
+        }
+        \label{fig7}
+    \end{figure}
+
+    Fig~\ref{fig7}b shows the baseline correct response rate of the participants and the correct response rate of the participants when the AI judgment results are shown to the participants, and the graph is drawn for the cases where the AI accuracy is high and low.
+    Significant differences were found for the effects of whether AI suggestions results were shown ($F(1, 19) = 16.18$, $p < 0.05$), the AI's accuracy ($F(1, 19) = 47.52$, $p < 0.05$), and for the interaction effect ($F(1, 19) = 7.89$, $p < 0.05$).
+    The participants' task accuracy was higher when the high accuracy AI judgments were presented than when they were not presented.
+    The participants' task accuracy was similar when the low accuracy AI judgments were presented and when they were not presented.
+
+    \subsection{Impact of AI confidence level on human decision-making}
+    \par\hspace*{1em} Fig~\ref{fig8} shows the participants' confidence level when AI confidence level was shown and
+    not shown to the participants.
+    The left graph shows the case where the AI accuracy was high, and the right graph shows the case where the AI accuracy was low.
+    Each graph depicts the participants' confidence level when high and low AI confidence level.
+
+    \begin{figure}[h]
+        \begin{center}
+            \includegraphics{figs/Fig8}
+        \end{center}
+        \caption{
+            Participants' confidence level when AI confidence level was shown and not shown.
+        }
+        \label{fig8}
+    \end{figure}
+
+    Significant differences were found for the presence or absence of AI confidence level presentation ($F(1, 19) = 20.79$, $p < 0.05$), for AI accuracy ($F(1, 19) = 28.16$, $p < 0.05$), and for AI confidence level ($F(1, 19) = 11.26$, $p < 0.05 $) were obtained.
+    Furthermore, significant differences ($F(1, 19) = 5.37$, $p = 0.03$) were obtained for the second-order interaction.
+    Significant differences were obtained for the first-order interaction between the presence or absence of AI confidence level presentation and AI accuracy ($F(1, 19) = 5.65$, $p = 0.03$) and the first-order interaction between the presence or absence of AI confidence presentation and AI confidence level ($F(1, 19) = 15.42$, $p < 0.05$).
+
+    Fig~\ref{fig9} shows the participants' task accuracy when the AI confidence level was shown and not shown to the participants.
+    The left graph shows the case where the AI accuracy was high, and the right graph shows the case where the AI accuracy was low.
+    Each graph depicts the participants' confidence level when high and low AI confidence level.
+    Significant differences were obtained for the AI accuracy ($F(1, 19) = 86.70$, $p < 0.05$) and for the second-order interaction ($F(1, 19) = 5.27$, $p < 0.03$).
+
+    \begin{figure}[h]
+        \begin{center}
+            \includegraphics{figs/Fig9}
+        \end{center}
+        \caption{
+            Participants' task accuracy when the AI confidence level was shown and not shown to the participants.
+        }
+        \label{fig9}
+    \end{figure}
+
+    % 5章----------------------------------------------------------------------------------
+    \newpage
+    \section{Discussion}
+    \subsection{Impact of AI suggestions on human decision-making}
+    \par\hspace*{1em} As shown in Fig~\ref{fig7}a, when participants were presented only with the AI judgment and
+    not its confidence level, their confidence level tended to decrease regardless of the AI accuracy.
+    The classification of facial images was a very difficult task, and it was expected that participants did not have a high degree of confidence in their judgment from the outset.
+    In such a situation, it can be inferred that if only the AI judgment were presented to the participants, they would not have strongly believed in the AI judgments and their confidence would not have increased.
+    In addition, if the AI judgments were inconsistent with participants' judgments, it may have conversely increased the sense of anxiety.
+
+    On the other hand, as shown in Fig~\ref{fig7}b, the participants' task accuracy improved when the AI judgment results were presented.
+    The participants' task accuracy improved when the AI accuracy was higher, suggesting that the presentation of judgment by high accuracy AI enhances the accuracy of human decision-making.
+    The result that the presentation of AI judgments improves the accuracy of human decision-making is similar to the results in previous studies, indicating that AI is effective in a variety of decision-making situations.
+
+    \subsection{Impact of AI confidence level on human decision-making}
+    \par\hspace*{1em} As shown in Figure~\ref{fig8}, when the AI confidence level is high, presenting that
+    confidence level in addition to the AI judgments tends to improve the participants' confidence level.
+    When presented with a high confidence level in the AI, participants may have felt that the AI judgment was more likely to be correct and trusted the AI.
+    On the other hand, when the AI confidence level was low, presenting the confidence level in addition to the AI judgment did not improve the participants' confidence level.
+    This may be because the participants' anxiety could not be dispelled, as was the case when only the AI judgments were presented.
+    In other words, if the AI confidence level was low, it could be inferred that participants did not strongly trust the AI.
+
+    As shown in Fig~\ref{fig9}, the participants' task accuracy did not change in any case where the AI confidence level was presented to the participants.
+    This indicates that presenting the AI confidence level to participants may affect their confidence in the AI, but does not contribute to improving the accuracy of their judgments.
+
+    % 6章----------------------------------------------------------------------------------
+    \newpage
+    \section{Conclusion}
+    \par\hspace*{1em} In this paper, we experimentally investigated how the AI accuracy and its confidence level
+    affect human decision-making in a situation where AI and human make a binary decision together.
+    In the experiment, four different AIs were used, combining high and low judgment accuracy and high and low confidence, and eight conditions were set up with and without the AI confidence level.
+    The accuracy and confidence of participants' judgments under each condition were analyzed.
+    The results revealed the following.
+
+    \begin{itemize}
+        \item When only the AI judgments were provided to the participants, the participants' task accuracy tends to improve, but the confidence level of them tends to decrease.
+        \item Participants' confidence level increased when the high AI confidence level was shown in addition to the AI judgments.
+        \item The accuracy of human judgment was hardly affected by the AI confidence level.
+    \end{itemize}
+
+    The above results show that when a person makes a decision between two alternatives, using the AI judgment as a reference is effective in improving the accuracy of the decision.
+    However, it also became clear that presenting only the results of AI judgments to people tended to reduce the level of confidence that people had in their judgments.
+    The results also revealed that presenting the AI confidence level in addition to the AI judgment to the participant did not significantly affect the accuracy of the participant's judgment, but it tended to make the participant more confident in his or her judgment than if he or she were to make the judgment alone.
+    This tendency was more pronounced when AI confidence was high.
+    In addition to AI judgments, it is expected that detailing the rationale and process for such judgments to people will be effective for decision-making between humans and AI.
+
+    In the future, we plan to conduct research on algorithms for explainable AI that clarify the basis and process of such AI decisions, and on methods to visualize them to humans.
+
+    % 謝辞----------------------------------------------------------------------------------
+    \newpage
+    \section*{Acknowledgement}
+
+    \par\hspace*{1em} I would like to express my sincere gratitude to my supervisor, Professor Osamu Fukuda, for his
+    continuous
+    guidance, valuable advice, and unwavering support throughout my master's study.
+    His insightful comments and encouragement greatly contributed to the completion of this thesis.
+
+    I am also deeply grateful to Associate Professor Wen Liang Yeoh for his constructive feedback
+    and thoughtful suggestions, which helped improve both the quality and clarity of this research.
+
+    I would like to thank all members of the Fukuda–Yeoh Laboratory for their helpful discussions
+    and support during my research activities.
+    Their cooperation created a productive and motivating research environment.
+
+     am especially thankful to all the participants who took part in the experiments conducted in this study.
+    Without their time and cooperation, this research would not have been possible.
+
+    Finally, I would like to express my heartfelt appreciation to my family for their continuous encouragement
+    and understanding throughout my academic journey.
+
+    % 参考文献----------------------------------------------------------------------------------
+    \newpage
+    \bibliography{main_cn}
+    \bibliographystyle{ieeetr}
+
+
+
+\end{document}
