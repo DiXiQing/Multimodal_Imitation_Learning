@@ -101,76 +101,25 @@
     其中，上肢缺失不仅会限制患者的日常活动能力，还可能对其工作、社会参与及生活质量产生负面影响。义手作为一种辅助装置，旨在恢复患者部分缺失的手部功能，提高其日常生活的独立性。因此，如何开发具有良好功能性、易用性和自然控制能力的义手，是康复工程与机器人技术领域的重要研究课题。
 
     % 当前义手存在的问题：认知负荷、控制复杂性 需要解决什么问题？
-    尽管近年来义手的机械结构、传感技术及控制方法取得了显著进展，但控制复杂性和认知负荷仍然是影响义手实际使用的重要问题。Resnik 等人对美国上肢截肢退伍军人开展的全国调查显示，在 776 名单侧上肢截肢受访者中，约 40\% 在调查时未使用上肢假肢，其中约 7\% 从未使用过。在曾停用过假肢的受访者中，使用繁琐（too much fuss）是常见的停用原因之一。此外，与停用身体驱动式假肢的受访者相比，停用肌电式或混合式假肢的受访者更常提到这一原因~\cite{resnik2019}。在部分现有的义手控制系统中，使用者需要通过主动产生控制指令来选择抓取手势并调整手指的开合状态。这种控制方式要求使用者有意识地完成原本在人手自然抓取过程中能够自动完成的动作调整。相关研究指出，控制指令的选择与生成可能增加使用者的认知负荷 [3]。此外，义手的操作还需要使用者投入额外的注意力，以监控和调整抓取动作 [4]。因此，如何在保证抓取功能的同时降低控制复杂性和使用者的认知负荷，仍是当前义手控制领域的重要研究问题。
-
-    %现有义手控制的相关研究，例如视觉辅助控制、半自主控制 其他研究者如何解决这些问题？
-    为了降低义手使用者的控制负担，近年来，研究人员提出了多种辅助控制与半自主控制方法。其中，基于视觉信息的义手控制方法受到了广泛关注。通过在眼镜、头部或义手上安装相机，系统能够获取目标物体的形状、尺寸及空间位置等信息，并利用这些信息辅助抓取手势的选择与控制 [9–14]。这种控制方式将部分原本由使用者完成的控制任务交由系统自动处理，从而有望降低义手操作的复杂性和认知负荷。
-
-    %现有研究的不足 为什么还需要进一步研究？
-    然而，现有的部分视觉辅助义手控制研究主要关注目标物体识别、抓取手势选择以及抓取姿态的确定，对手部接近目标物体过程中手指开度的连续调整关注相对有限。实际上，抓取并非仅由手指张开和闭合两个独立动作组成，而是一个手部运动与手指开度相互协调的连续过程。因此，如何根据手部与目标物体之间不断变化的空间关系和运动状态，实现手指开度的连续调整，仍是一个值得进一步研究的问题。
+    尽管近年来义手的机械结构、传感技术及控制方法取得了显著进展，但控制复杂性和认知负荷仍然是影响义手实际使用的重要问题。Resnik 等人对美国上肢截肢退伍军人开展的全国调查显示，在 776 名单侧上肢截肢受访者中，约 40\% 在调查时未使用上肢假肢，其中约 7\% 从未使用过。在曾停用过假肢的受访者中，使用繁琐（too much fuss）是常见的停用原因之一。此外，与停用身体驱动式假肢的受访者相比，停用肌电式或混合式假肢的受访者更常提到这一原因~\cite{resnik2019}。在部分现有的义手控制系统中，使用者需要通过主动产生控制指令来选择抓取手势并调整手指的开合状态。这种控制方式要求使用者有意识地完成原本在人手自然抓取过程中能够自动完成的动作调整。相关研究指出，控制指令的选择与生成可能增加使用者的认知负荷~\cite{lalle2026}。此外，义手的操作还需要使用者投入额外的注意力，以监控和调整抓取动作~\cite{parr2018}。因此，如何在保证抓取功能的同时降低控制复杂性和使用者的认知负荷，仍是当前义手控制领域的重要研究问题。
+    
+    %现有义手控制的相关研究，例如视觉辅助控制、半自主控制 其他研究者如何解决这些问题？研究人员都做了什么，提出现在GAP,无法像人手一样
+    在单纯依靠肌电信号的义手控制中，使用者需要主动产生可区分的肌电信号，以选择抓取手势或控制手指开合。为减轻这一操作负担，研究人员将视觉信息引入肌电义手控制，使系统能够根据目标物体的信息辅助执行部分抓取操作。Ghazaei 等人（2017）利用目标物体图像进行抓取类型分类，Markovic 等人（2015）将计算机视觉与其他传感信息相结合，辅助义手在接触物体前形成适当的抓取构形。视觉辅助也可用于接近阶段的连续运动控制。Vasile 等人（2025）在共享控制框架下，利用视觉信息连续调节义手的腕部姿态。上述方法将手势选择、抓取构形或腕部调节等具体操作交由系统辅助完成。本文进一步关注的是自然抓取中的另一项调节：人在有意识地伸手抓取目标物体时，通常无需逐时决定手指应张开多少，抓取开度便会随接近动作连续变化。如何利用视觉信息对这种无需逐步有意识操控的开度调整进行建模，是本文所要研究的问题。
 
     %人手自然抓取与自动开度调整机制 能否从人类自然抓取中获得启发？
-    在人类自然抓取过程中，手部向目标物体移动的同时，手指开度也在不断调整。通常，手指从初始状态逐渐张开，在接近目标物体的过程中达到最大开度，随后逐渐闭合，直至完成抓取。已有研究表明，手指开度的变化与目标物体的尺寸、手与物体之间的距离以及手部运动速度等因素有关 [6–8]。例如，较大的目标物体通常对应较大的最大抓取开度，而初始距离和运动速度的变化也会影响抓取过程中的开度调整。这些调整通常不需要人类进行逐步的有意识控制。因此，人类自然抓取过程中所表现出的运动规律，可以为义手的自动开度调整提供启发。
+    在自然抓取过程中，人首先确定要抓取的目标，随后在伸手接近目标的同时调整手指开度。以拇指和食指抓取物体为例，两指之间的距离通常先增大，在接触物体前达到最大值，随后逐渐减小，直至手指接触物体。Jeannerod（1984）对自然抓取时序的研究表明，手部向目标移动与手指开合在时间上相互协调。Rand 等人（2006）进一步通过改变伸手速度，考察了运动速度对开度闭合过程的影响。本文所称的“无意识开度调节”，是指人在有意发起抓取后，通常无需逐时决定手指应张开多少，开度便会随接近动作连续调整。这种协调关系为利用手与物体的相对运动估计抓取开度提供了依据。
 
     %提出自己的研究方法	如何利用视觉信息模拟这种调整？
-    基于上述人类自然抓取运动的特点，本研究提出一种基于视觉信息的连续手指开度预测方法。该方法利用俯视相机获取手部与目标物体之间的距离、接近速度以及物体尺寸，并通过回归模型建立这些变量与手指开度之间的映射关系。通过学习人类自然抓取过程中的开度变化规律，该方法旨在根据手部当前的运动状态及历史运动信息，连续估计相应的手指开度，为未来半自主义手的自动抓取调整提供参考。
-
-    %研究目的与研究问题	本研究具体要验证什么？
+    基于上述自然抓取规律，本研究提出一种基于固定俯视视觉的抓取开度估计方法。由于自然抓取中的开度调整与手部接近目标的过程相协调，本研究利用视觉同时观测手部与目标物体，以获取两者的相对位置及其随时间的变化。已有视觉辅助义手研究采用过眼镜式、头戴式和义手安装式相机。这些相机的视角会随头部或义手运动而改变，因而在根据连续图像分析手部运动时，需要考虑相机自身运动的影响。本研究针对桌面抓取任务，将相机固定在工作区域上方，使手部的接近路径与目标物体处于同一视野内，并使各帧图像共享相对于桌面固定的观测视角。这样的布置便于在连续帧中跟踪手部与物体的位置，并根据手–物距离的变化估计接近速度。在此基础上，本研究将手–物距离、接近速度和物体尺寸作为回归模型的输入，随图像帧更新对抓取开度的估计，从而对自然抓取中无需逐步有意识操控的开度调整进行建模，为未来半自主义手的开度控制提供参考.
     
-    In recent years, we have seen tremendous advancements in the capabilities of artificial
-    intelligence (AI).
-    In certain specific tasks, they are beginning to rival and even surpass human capabilities due to increasingly powerful computational hardware and the massive amounts of data used to train these models~\cite{lecun2015,hosny2018}.
-
-    % Increased capabilities → various applications
-    These improved capabilities have led to AI being used in an ever expanding range of applications, increasing the probability that a person would come into contact with them at work or in daily life.
-    For example, AI-based systems are becoming the norm in e-commerce, whether this be in the form of recommender systems~\cite{necula2023} or chatbots that provide various consulting services~\cite{marjerison2022,Granulo2021-tp,McLeay2021-eh,Longoni2022-yk}.
-    In manufacturing, AI-based image recognition systems that discriminate between good and defective products are becoming widely used and are beginning to reduce some of the inspectors' workload~\cite{mishra2024,eguchi2023}.
-    In the medical field, AI is increasingly used to help clinicians interpret medical images, such as those in radiology, ophthalmology, and endoscopy, to improve diagnoses~\cite{rajpurkar2022,Mori2016-zf}.
-
-    % Humans and AIs collaborate in most of these applications
-    In most of these applications, humans and AIs are, in a sense, collaborating to make better decisions.
-    The most commonly observed setup in these collaborations is where the human receives assistance from an AI in the form of suggestions, and makes a final judgment by combining these AI suggestions with that of their own~\cite{steyvers2024,li2025}.
-    Already today, we have seen multiple instances of human-AI teams outperform both human alone and AI alone~\cite{patel2019,Reverberi2022-nd,Bondi2022-kn}, although this is not guaranteed~\cite{rajpurkar2020,kim2020a}.
-    In these AI-assisted decision-making scenarios, many open questions, such as how these suggestions affect the final decision made by the human and how their confidence in that decision changes, still remain.
-    Understanding these can help improve the collaboration between humans and AI when making decisions.
-
-    % Humans and ai don't make the same mistakes
-    One reason for the improved performance seen in human-AI teams is the complementary strengths of a human and an AI~\cite{steyvers2022}.
-    Similar to how two humans can make better decisions together by capitalizing on their individual heterogeneity and pooling their individual information~\cite{kameda2022}, human-AI teams can overperform through collaboration by leveraging their substantially different perception and decision-making processes.
-    If the human decision maker is able to discern when the AI's suggestion would be better than their own, we would expect, at a minimum, that their judgment would improve, even when the accuracy of the AI is low.
-    However, this discerning of the accuracy of an AI's suggestion can be challenging when there are no explanations or transparency about those judgments.
-
-    % Convey AI uncertainty to make better decisions
-    Despite the advances made in explainable artificial intelligence (XAI), the most performant and commonly used AI models remain black-boxes, due to the decreased performance when attempting to incorporate explainability in a model~\cite{saeed2023}.
-    Nonetheless, in these black-box AI models, we are still able to estimate AI's uncertainty in their results, which can act as a form of transparency~\cite{bhatt2021}.
-    This uncertainty can be expressed as the model's confidence in its judgments;
-    the probability it expects its judgment to be correct, similar to how the confidence a person expresses is related to the probability their opinion is correct.
-    Related to how when working together with another person, where we gain information from the confidence they express and can weigh their opinion based on that confidence~\cite{zarnoth1997}, we can obtain information about the AI's judgment from the confidence it expresses.
-    This confidence matching-based approach could lead to increased complementarity in human-AI teams and hence, better decision-making~\cite{bang2017}.
-
-    % Concerns about AI suggestions
-    Nonetheless, there remain many concerns about using AI suggestions and their corresponding confidence in that suggestion in decision-making.
-    Among them is that the human user might become over reliant on the suggestions and the confidence an AI expresses.
-    Previous studies have shown that humans have an automation bias, the inclination to favour a system's output without critically considering other factors~\cite{skitka1999}.
-    This can be particularly critical in edge cases due to poor generalizations of AI models to cases outside their training data~\cite{liu2023b}.
-    Another concern is that these AI suggestions could lead to the propagation of system biases~\cite{cross2024}.
-    Especially in cases where humans share similar biases with the AI, this could lead to false confidence or false security in the decision.
-
-     % The aim of this study
-    In this study, focusing on the case of a binary decision task, we investigate how an AI's suggestion and confidence influence human decision-making.
-    Additionally, we also considered how the AI's characteristics, specifically its accuracy and average confidence level, influence human decision-making in this AI-assisted decision-making setup.
-    We decided to focus on binary decision-making due to its simplicity and that it is a task that occurs frequently in our daily lives and in business and is often directly related to success/failure and profit/loss.
-
-    The objectives of this study are as follows.
+    %研究目的与研究问题	本研究具体要验证什么？
+    本研究旨在检验，能否利用固定俯视相机获得的手–物相对运动与目标物体尺寸，对自然抓取中无需逐步有意识操控的开度变化进行建模。为此，本文首先分析在不同物体尺寸、初始手–物距离和抓取时长下，抓取开度如何随手–物距离变化。随后，本文比较函数拟合、多层感知机（MLP）和长短期记忆网络（LSTM）在参与者内离线验证中的预测性能，考察采用不同范围的历史观测时，开度估计精度有何差异。最后，本文在实时图像输入条件下评估三种模型的估计精度与单帧处理耗时，检验所提方法能否在抓取动作进行期间持续输出开度估计。上述分析旨在为未来半自主义手在接近目标物体时的自动开度调节提供建模依据。
 
     \begin{itemize}
             \item How does providing AI suggestions affect decision-making?
             \item How does providing the AI's confidence in its suggestions affect decision-making?
             \item How does the AI's characteristics, its performance and average confidence, affect decision-making?
     \end{itemize}
-
-    We aim to reveal how AI contributes to the accuracy of human decision-making and how much confidence humans can have in those decisions.
-    In this paper, we extend our previous work to investigate how various AI proposals affect human decision accuracy and confidence levels in situations where humans and AI make decisions together~\cite{ishizu2024}.
 
     % 2章----------------------------------------------------------------------------------
     \newpage

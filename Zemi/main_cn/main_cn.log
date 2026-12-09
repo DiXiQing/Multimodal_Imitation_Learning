@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.6.23)  8 DEC 2026 15:49
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.6.23)  9 DEC 2026 17:19
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -641,22 +641,23 @@ LaTeX Font Info:    Trying to load font information for C70+rm on input line 100
 File: c70rm.fd 2022/07/14 v2.5.10 Chinese font definition (CTEX)
 )
 Package CJKpunct Info: use punctuation spaces for family 'rm' with punctstyle (quanjiao) on input line 100.
- [1
+
+Overfull \hbox (8.01343pt too wide) in paragraph at lines 107--108
+\C70/rm/m/n/12/51 e \C70/rm/m/n/12/80 Œ \C70/rm/m/n/12/75 5 \C70/rm/m/n/12/4e I \C70/rm/m/n/12/62 K \C70/rm/m/n/12/63 § \C70/rm/m/n/12/52 6|\C70/rm/m/n/12/ff ^^L| \C70/rm/m/n/12/4f ^^? \C70/rm/m/n/12/7c û \C70/rm/m/n/12/7e ß \C70/rm/m/n/12/80 ý \C70/rm/m/n/12/59 ^^_ \C70/rm/m/n/12/68 9 \C70/rm/m/n/12/63 n \C70/rm/m/n/12/76 î \C70/rm/m/n/12/68 ^^G \C70/rm/m/n/12/72 i \C70/rm/m/n/12/4f S \C70/rm/m/n/12/76 „ \C70/rm/m/n/12/4f á \C70/rm/m/n/12/60 o \C70/rm/m/n/12/8f … \C70/rm/m/n/12/52 © \C70/rm/m/n/12/62 g \C70/rm/m/n/12/88 L \C70/rm/m/n/12/90 è \C70/rm/m/n/12/52 ^^F \C70/rm/m/n/12/62 “ \C70/rm/m/n/12/53 Ö \C70/rm/m/n/12/64 Í \C70/rm/m/n/12/4f \|\C70/rm/m/n/12/30 ^^B| \OT1/lmr/m/n/12 Ghazaei
+ []
+
+[1
 
 ]
-
-LaTeX Warning: Citation `eguchi2023' on page 2 undefined on input line 127.
-
-[2]
-LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 167.
+LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 119.
  (c:/texlive/2026/texmf-dist/tex/latex/lm/ts1lmr.fd
 File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-Overfull \hbox (3.37486pt too wide) in paragraph at lines 168--169
+Overfull \hbox (3.37486pt too wide) in paragraph at lines 120--121
 []\OT1/lmr/m/n/12 How does pro-vid-ing the AI's con-fi-dence in its sug-ges-tions af-fect decision-making? 
  []
 
-[3{c:/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ts1.enc}] [4]
+[2{c:/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ts1.enc}] [3]
 Package epstopdf Info: Source file: <figs/Fig1.eps>
 (epstopdf)                    date: 2026-12-08 11:15:34
 (epstopdf)                    size: 393447 bytes
@@ -664,12 +665,12 @@ Package epstopdf Info: Source file: <figs/Fig1.eps>
 (epstopdf)                    date: 2026-12-08 11:15:34
 (epstopdf)                    size: 287388 bytes
 (epstopdf)             Command: <repstopdf --outfile=figs/Fig1-eps-converted-to.pdf figs/Fig1.eps>
-(epstopdf)             \includegraphics on input line 240.
+(epstopdf)             \includegraphics on input line 189.
 Package epstopdf Info: Output file is already uptodate.
-<figs/Fig1-eps-converted-to.pdf, id=171, 219.82124pt x 172.645pt>
+<figs/Fig1-eps-converted-to.pdf, id=172, 219.82124pt x 172.645pt>
 File: figs/Fig1-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/Fig1-eps-converted-to.pdf>
-Package pdftex.def Info: figs/Fig1-eps-converted-to.pdf  used on input line 240.
+Package pdftex.def Info: figs/Fig1-eps-converted-to.pdf  used on input line 189.
 (pdftex.def)             Requested size: 219.8207pt x 172.64456pt.
 
 
@@ -682,22 +683,22 @@ Package epstopdf Info: Source file: <figs/Fig2.eps>
 (epstopdf)                    date: 2026-12-08 11:15:34
 (epstopdf)                    size: 113785 bytes
 (epstopdf)             Command: <repstopdf --outfile=figs/Fig2-eps-converted-to.pdf figs/Fig2.eps>
-(epstopdf)             \includegraphics on input line 254.
+(epstopdf)             \includegraphics on input line 203.
 Package epstopdf Info: Output file is already uptodate.
-<figs/Fig2-eps-converted-to.pdf, id=172, 484.81125pt x 388.45125pt>
+<figs/Fig2-eps-converted-to.pdf, id=173, 484.81125pt x 388.45125pt>
 File: figs/Fig2-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/Fig2-eps-converted-to.pdf>
-Package pdftex.def Info: figs/Fig2-eps-converted-to.pdf  used on input line 254.
+Package pdftex.def Info: figs/Fig2-eps-converted-to.pdf  used on input line 203.
 (pdftex.def)             Requested size: 484.81006pt x 388.45029pt.
 
-Overfull \hbox (58.01872pt too wide) in paragraph at lines 254--255
+Overfull \hbox (58.01872pt too wide) in paragraph at lines 203--204
  [] 
  []
 
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-[5] [6{c:/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathex.enc}{c:/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc} <./figs/Fig1-eps-converted-to.pdf>]
+[4] [5{c:/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathex.enc}{c:/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc} <./figs/Fig1-eps-converted-to.pdf>]
 Package epstopdf Info: Source file: <figs/Fig3.eps>
 (epstopdf)                    date: 2026-12-08 11:15:34
 (epstopdf)                    size: 104634 bytes
@@ -705,27 +706,27 @@ Package epstopdf Info: Source file: <figs/Fig3.eps>
 (epstopdf)                    date: 2026-12-08 11:15:34
 (epstopdf)                    size: 29476 bytes
 (epstopdf)             Command: <repstopdf --outfile=figs/Fig3-eps-converted-to.pdf figs/Fig3.eps>
-(epstopdf)             \includegraphics on input line 311.
+(epstopdf)             \includegraphics on input line 260.
 Package epstopdf Info: Output file is already uptodate.
-<figs/Fig3-eps-converted-to.pdf, id=203, 214.8025pt x 213.79875pt>
+<figs/Fig3-eps-converted-to.pdf, id=204, 214.8025pt x 213.79875pt>
 File: figs/Fig3-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/Fig3-eps-converted-to.pdf>
-Package pdftex.def Info: figs/Fig3-eps-converted-to.pdf  used on input line 311.
+Package pdftex.def Info: figs/Fig3-eps-converted-to.pdf  used on input line 260.
 (pdftex.def)             Requested size: 214.80197pt x 213.79822pt.
 
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5> on input line 322.
+(Font)              <5> on input line 271.
 LaTeX Font Info:    Font shape `U/lasy/b/n' in size <5> not available
-(Font)              Font shape `U/lasy/m/n' tried instead on input line 322.
+(Font)              Font shape `U/lasy/m/n' tried instead on input line 271.
 
-Overfull \hbox (51.2916pt too wide) in paragraph at lines 322--331
+Overfull \hbox (51.2916pt too wide) in paragraph at lines 271--280
  [][] 
  []
 
-[7 <./figs/Fig2-eps-converted-to.pdf>]
+[6 <./figs/Fig2-eps-converted-to.pdf>]
 Package epstopdf Info: Source file: <figs/Fig4.eps>
 (epstopdf)                    date: 2026-12-08 11:15:34
 (epstopdf)                    size: 230851 bytes
@@ -733,18 +734,18 @@ Package epstopdf Info: Source file: <figs/Fig4.eps>
 (epstopdf)                    date: 2026-12-08 11:15:34
 (epstopdf)                    size: 36299 bytes
 (epstopdf)             Command: <repstopdf --outfile=figs/Fig4-eps-converted-to.pdf figs/Fig4.eps>
-(epstopdf)             \includegraphics on input line 352.
+(epstopdf)             \includegraphics on input line 301.
 Package epstopdf Info: Output file is already uptodate.
-<figs/Fig4-eps-converted-to.pdf, id=233, 222.8325pt x 128.48pt>
+<figs/Fig4-eps-converted-to.pdf, id=234, 222.8325pt x 128.48pt>
 File: figs/Fig4-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/Fig4-eps-converted-to.pdf>
-Package pdftex.def Info: figs/Fig4-eps-converted-to.pdf  used on input line 352.
+Package pdftex.def Info: figs/Fig4-eps-converted-to.pdf  used on input line 301.
 (pdftex.def)             Requested size: 222.83195pt x 128.47968pt.
 
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-[8 <./figs/Fig3-eps-converted-to.pdf>] [9 <./figs/Fig4-eps-converted-to.pdf>] [10]
+[7 <./figs/Fig3-eps-converted-to.pdf>] [8 <./figs/Fig4-eps-converted-to.pdf>] [9]
 Package epstopdf Info: Source file: <figs/Fig5.eps>
 (epstopdf)                    date: 2026-12-08 11:15:34
 (epstopdf)                    size: 134267 bytes
@@ -752,12 +753,12 @@ Package epstopdf Info: Source file: <figs/Fig5.eps>
 (epstopdf)                    date: 2026-12-08 11:15:34
 (epstopdf)                    size: 43587 bytes
 (epstopdf)             Command: <repstopdf --outfile=figs/Fig5-eps-converted-to.pdf figs/Fig5.eps>
-(epstopdf)             \includegraphics on input line 397.
+(epstopdf)             \includegraphics on input line 346.
 Package epstopdf Info: Output file is already uptodate.
-<figs/Fig5-eps-converted-to.pdf, id=270, 223.83624pt x 156.585pt>
+<figs/Fig5-eps-converted-to.pdf, id=271, 223.83624pt x 156.585pt>
 File: figs/Fig5-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/Fig5-eps-converted-to.pdf>
-Package pdftex.def Info: figs/Fig5-eps-converted-to.pdf  used on input line 397.
+Package pdftex.def Info: figs/Fig5-eps-converted-to.pdf  used on input line 346.
 (pdftex.def)             Requested size: 223.8357pt x 156.58461pt.
 Package epstopdf Info: Source file: <figs/Fig6.eps>
 (epstopdf)                    date: 2026-12-08 11:15:34
@@ -766,14 +767,14 @@ Package epstopdf Info: Source file: <figs/Fig6.eps>
 (epstopdf)                    date: 2026-12-08 11:15:34
 (epstopdf)                    size: 36428 bytes
 (epstopdf)             Command: <repstopdf --outfile=figs/Fig6-eps-converted-to.pdf figs/Fig6.eps>
-(epstopdf)             \includegraphics on input line 411.
+(epstopdf)             \includegraphics on input line 360.
 Package epstopdf Info: Output file is already uptodate.
-<figs/Fig6-eps-converted-to.pdf, id=271, 200.75pt x 166.6225pt>
+<figs/Fig6-eps-converted-to.pdf, id=272, 200.75pt x 166.6225pt>
 File: figs/Fig6-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/Fig6-eps-converted-to.pdf>
-Package pdftex.def Info: figs/Fig6-eps-converted-to.pdf  used on input line 411.
+Package pdftex.def Info: figs/Fig6-eps-converted-to.pdf  used on input line 360.
 (pdftex.def)             Requested size: 200.7495pt x 166.62209pt.
- [11 <./figs/Fig5-eps-converted-to.pdf> <./figs/Fig6-eps-converted-to.pdf>]
+ [10 <./figs/Fig5-eps-converted-to.pdf> <./figs/Fig6-eps-converted-to.pdf>]
 Package epstopdf Info: Source file: <figs/Fig7.eps>
 (epstopdf)                    date: 2026-12-08 11:15:34
 (epstopdf)                    size: 300430 bytes
@@ -781,19 +782,19 @@ Package epstopdf Info: Source file: <figs/Fig7.eps>
 (epstopdf)                    date: 2026-12-08 11:15:34
 (epstopdf)                    size: 258146 bytes
 (epstopdf)             Command: <repstopdf --outfile=figs/Fig7-eps-converted-to.pdf figs/Fig7.eps>
-(epstopdf)             \includegraphics on input line 431.
+(epstopdf)             \includegraphics on input line 380.
 Package epstopdf Info: Output file is already uptodate.
-<figs/Fig7-eps-converted-to.pdf, id=283, 492.84125pt x 227.85126pt>
+<figs/Fig7-eps-converted-to.pdf, id=284, 492.84125pt x 227.85126pt>
 File: figs/Fig7-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/Fig7-eps-converted-to.pdf>
-Package pdftex.def Info: figs/Fig7-eps-converted-to.pdf  used on input line 431.
+Package pdftex.def Info: figs/Fig7-eps-converted-to.pdf  used on input line 380.
 (pdftex.def)             Requested size: 492.84003pt x 227.8507pt.
 
-Overfull \hbox (66.04869pt too wide) in paragraph at lines 431--432
+Overfull \hbox (66.04869pt too wide) in paragraph at lines 380--381
  [] 
  []
 
-[12 <./figs/Fig7-eps-converted-to.pdf>]
+[11 <./figs/Fig7-eps-converted-to.pdf>]
 Package epstopdf Info: Source file: <figs/Fig8.eps>
 (epstopdf)                    date: 2026-12-08 11:15:34
 (epstopdf)                    size: 266799 bytes
@@ -801,15 +802,15 @@ Package epstopdf Info: Source file: <figs/Fig8.eps>
 (epstopdf)                    date: 2026-12-08 11:15:34
 (epstopdf)                    size: 218035 bytes
 (epstopdf)             Command: <repstopdf --outfile=figs/Fig8-eps-converted-to.pdf figs/Fig8.eps>
-(epstopdf)             \includegraphics on input line 453.
+(epstopdf)             \includegraphics on input line 402.
 Package epstopdf Info: Output file is already uptodate.
-<figs/Fig8-eps-converted-to.pdf, id=290, 441.65pt x 224.84pt>
+<figs/Fig8-eps-converted-to.pdf, id=291, 441.65pt x 224.84pt>
 File: figs/Fig8-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/Fig8-eps-converted-to.pdf>
-Package pdftex.def Info: figs/Fig8-eps-converted-to.pdf  used on input line 453.
+Package pdftex.def Info: figs/Fig8-eps-converted-to.pdf  used on input line 402.
 (pdftex.def)             Requested size: 441.64891pt x 224.83945pt.
 
-Overfull \hbox (14.85757pt too wide) in paragraph at lines 453--454
+Overfull \hbox (14.85757pt too wide) in paragraph at lines 402--403
  [] 
  []
 
@@ -820,44 +821,40 @@ Package epstopdf Info: Source file: <figs/Fig9.eps>
 (epstopdf)                    date: 2026-12-08 11:15:34
 (epstopdf)                    size: 214913 bytes
 (epstopdf)             Command: <repstopdf --outfile=figs/Fig9-eps-converted-to.pdf figs/Fig9.eps>
-(epstopdf)             \includegraphics on input line 472.
+(epstopdf)             \includegraphics on input line 421.
 Package epstopdf Info: Output file is already uptodate.
-<figs/Fig9-eps-converted-to.pdf, id=291, 492.84125pt x 213.79875pt>
+<figs/Fig9-eps-converted-to.pdf, id=292, 492.84125pt x 213.79875pt>
 File: figs/Fig9-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/Fig9-eps-converted-to.pdf>
-Package pdftex.def Info: figs/Fig9-eps-converted-to.pdf  used on input line 472.
+Package pdftex.def Info: figs/Fig9-eps-converted-to.pdf  used on input line 421.
 (pdftex.def)             Requested size: 492.84003pt x 213.79822pt.
 
-Overfull \hbox (66.04869pt too wide) in paragraph at lines 472--473
+Overfull \hbox (66.04869pt too wide) in paragraph at lines 421--422
  [] 
  []
 
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-[13 <./figs/Fig8-eps-converted-to.pdf>] [14 <./figs/Fig9-eps-converted-to.pdf>] [15] [16] [17] (./main_cn.bbl [18] [19]) [20] (./main_cn.aux)
+[12 <./figs/Fig8-eps-converted-to.pdf>] [13 <./figs/Fig9-eps-converted-to.pdf>] [14] [15] [16] (./main_cn.bbl [17]) [18] (./main_cn.aux)
  ***********
 LaTeX2e <2026-06-01>
 L3 programming layer <2022/07/14>
  ***********
-
-
-LaTeX Warning: There were undefined references.
-
  ) 
 Here is how much of TeX's memory you used:
- 7369 strings out of 467168
- 131581 string characters out of 5413705
- 560296 words of memory out of 5000000
- 36311 multiletter control sequences out of 15000+600000
- 712872 words of font info for 169 fonts, out of 8000000 for 9000
+ 7424 strings out of 467168
+ 132731 string characters out of 5413705
+ 564228 words of memory out of 5000000
+ 36364 multiletter control sequences out of 15000+600000
+ 713142 words of font info for 170 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 78i,10n,92p,1345b,348s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmex10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr17.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmri12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy10.pfb>
-Output written on main_cn.pdf (25 pages, 1823111 bytes).
+ 78i,10n,92p,1370b,348s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmex10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr17.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmri12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy10.pfb>
+Output written on main_cn.pdf (23 pages, 1832110 bytes).
 PDF statistics:
- 592 PDF objects out of 1000 (max. 8388607)
- 355 compressed objects within 4 object streams
+ 590 PDF objects out of 1000 (max. 8388607)
+ 353 compressed objects within 4 object streams
  0 named destinations out of 1000 (max. 500000)
- 318 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 322 words of extra memory for PDF output out of 10000 (max. 10000000)
 
