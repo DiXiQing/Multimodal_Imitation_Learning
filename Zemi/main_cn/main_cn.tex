@@ -12,6 +12,7 @@
 \usepackage{amsmath}
 \usepackage{bm}
 \usepackage{colortbl}
+\usepackage{indentfirst}
 
 \topmargin=-10mm
 \oddsidemargin=5mm
@@ -61,17 +62,7 @@
     \thispagestyle{empty}
     \huge{\bf{Abstract}}
 
-    \large With the recent development of technologies related to artificial intelligence (AI), it is becoming increasingly common for humans to collaborate with an AI when making decisions.
-    These collaborations often come in the form of humans looking to improve their own judgments by taking into account the suggestions provided by an AI and, at times, the AI's confidence scores of those suggestions.
-    However, how these AI suggestions, confidence scores, and the AI model's accuracy affect a person's judgment and their subjective confidence in those judgments is still not well understood.
-    In this study, focusing on the case of a binary decision task, we investigated how a person's subjective confidence is impacted by suggestions from AIs of different accuracies and the confidence expressed by that AI.
-    Twenty participants were recruited to distinguish between images of real faces and AI-generated images.
-    We trained four AI models to perform the same task with different average levels of accuracy and confidence by controlling the model's learning process.
-    In a task where the accuracy of pure human judgment is around 60\%, AI models with average accuracies and average confidence scores of 75\% and 55\%, and 80\% and 50\%, respectively, were trained to provide suggestions.
-    We found that the presence of AI suggestions alone significantly improved the participants' judgment, regardless of the accuracy of the AI used, although this coincided with a decrease in their subjective confidence.
-    When presenting the AI confidence scores together with the suggestions, the participants' subjective confidence only increased when the AI's accuracy was high.
-    Additionally, the average confidence scores of the AI did not significantly affect the participants' judgment accuracy.
-    Our results indicate that humans and AI make better decisions together, even when its accuracy is relatively low, and that presenting high AI confidence scores to humans can increase their confidence.
+    \large 现有义手控制要求使用者有意识地生成控制指令，认知负荷较高。而人在自然抓取时，手指开度会随伸手接近目标而自动调整，无需逐步有意识地控制。本研究旨在利用固定俯视相机观测手与物体的相对运动，对这种无意识的抓取开度调节进行建模。3 名参与者以不同的物体尺寸（20、30、40~mm）、初始距离（约 250--350~mm）和抓取时长（约 1--3~s）各完成 600 次自然抓取。从俯视图像中逐帧提取手–物距离、接近速度和物体尺寸作为输入，比较了只使用当前帧的函数拟合、使用最近 5 帧的 MLP 和使用完整历史的 LSTM 三种模型对拇指–食指开度的估计性能。参与者内五折交叉验证中，LSTM 的误差最小（RMSE 4.42 $\pm$ 1.12~mm，$R^2$ 0.933），其次为 MLP 和函数拟合，表明利用更长的历史观测有助于提高估计精度。实时实验中，三种模型的排序与离线评价一致，LSTM 的 NRMSE 约为 6\%，单帧处理时间约 17~ms，满足 30~fps 的实时要求。结果表明，仅凭俯视相机观测到的手–物相对运动和物体尺寸，即可对自然抓取中的开度调节进行建模，可为半自主义手的开度控制提供依据。
 
     % 目次----------------------------------------------------------------------------------
     \newpage
@@ -95,8 +86,8 @@
     \cleardoublepage
 
     \section{Introduction}
+    \subsection{Research Background}
     % 肢体缺失现状与义手的重要性 为什么值得研究？
-    \par\hspace*{1em}
     手是人体与外部环境进行交互的重要器官，在物体抓取、操作以及日常生活活动中发挥着重要作用。McDonald 等人基于全球疾病负担研究数据估计，2017年全球约有5770万人因创伤而导致肢体缺失。东亚和南亚最多，分别约为 1120 万和 970 万~\cite{mcdonald2021}。
     其中，上肢缺失不仅会限制患者的日常活动能力，还可能对其工作、社会参与及生活质量产生负面影响。义手作为一种辅助装置，旨在恢复患者部分缺失的手部功能，提高其日常生活的独立性。因此，如何开发具有良好功能性、易用性和自然控制能力的义手，是康复工程与机器人技术领域的重要研究课题。
 
@@ -104,15 +95,19 @@
     尽管近年来义手的机械结构、传感技术及控制方法取得了显著进展，但控制复杂性和认知负荷仍然是影响义手实际使用的重要问题。Resnik 等人对美国上肢截肢退伍军人开展的全国调查显示，在 776 名单侧上肢截肢受访者中，约 40\% 在调查时未使用上肢假肢，其中约 7\% 从未使用过。在曾停用过假肢的受访者中，使用繁琐（too much fuss）是常见的停用原因之一。此外，与停用身体驱动式假肢的受访者相比，停用肌电式或混合式假肢的受访者更常提到这一原因~\cite{resnik2019}。在部分现有的义手控制系统中，使用者需要通过主动产生控制指令来选择抓取手势并调整手指的开合状态。这种控制方式要求使用者有意识地完成原本在人手自然抓取过程中能够自动完成的动作调整。相关研究指出，控制指令的选择与生成可能增加使用者的认知负荷~\cite{lalle2026}。此外，义手的操作还需要使用者投入额外的注意力，以监控和调整抓取动作~\cite{parr2018}。因此，如何在保证抓取功能的同时降低控制复杂性和使用者的认知负荷，仍是当前义手控制领域的重要研究问题。
     
     %现有义手控制的相关研究，例如视觉辅助控制、半自主控制 其他研究者如何解决这些问题？研究人员都做了什么，提出现在GAP,无法像人手一样
+    \subsection{Related Work}
     在单纯依靠肌电信号的义手控制中，使用者需要主动产生可区分的肌电信号，以选择抓取手势或控制手指开合。为减轻这一操作负担，研究人员将视觉信息引入肌电义手控制，使系统能够根据目标物体的信息辅助执行部分抓取操作。Ghazaei 等人（2017）利用目标物体图像进行抓取类型分类，Markovic 等人（2015）将计算机视觉与其他传感信息相结合，辅助义手在接触物体前形成适当的抓取构形。视觉辅助也可用于接近阶段的连续运动控制。Vasile 等人（2025）在共享控制框架下，利用视觉信息连续调节义手的腕部姿态。上述方法将手势选择、抓取构形或腕部调节等具体操作交由系统辅助完成。本文进一步关注的是自然抓取中的另一项调节：人在有意识地伸手抓取目标物体时，通常无需逐时决定手指应张开多少，抓取开度便会随接近动作连续变化。如何利用视觉信息对这种无需逐步有意识操控的开度调整进行建模，是本文所要研究的问题。
 
     %人手自然抓取与自动开度调整机制 能否从人类自然抓取中获得启发？
+    \subsection{Unconscious Grip Aperture Control in Human Grasping}
     在自然抓取过程中，人首先确定要抓取的目标，随后在伸手接近目标的同时调整手指开度。以拇指和食指抓取物体为例，两指之间的距离通常先增大，在接触物体前达到最大值，随后逐渐减小，直至手指接触物体。Jeannerod（1984）对自然抓取时序的研究表明，手部向目标移动与手指开合在时间上相互协调。Rand 等人（2006）进一步通过改变伸手速度，考察了运动速度对开度闭合过程的影响。本文所称的“无意识开度调节”，是指人在有意发起抓取后，通常无需逐时决定手指应张开多少，开度便会随接近动作连续调整。这种协调关系为利用手与物体的相对运动估计抓取开度提供了依据。
 
     %提出自己的研究方法	如何利用视觉信息模拟这种调整？
+    \subsection{Purpose of This Study}
     基于上述自然抓取规律，本研究提出一种基于固定俯视视觉的抓取开度估计方法。由于自然抓取中的开度调整与手部接近目标的过程相协调，本研究利用视觉同时观测手部与目标物体，以获取两者的相对位置及其随时间的变化。已有视觉辅助义手研究采用过眼镜式、头戴式和义手安装式相机。这些相机的视角会随头部或义手运动而改变，因而在根据连续图像分析手部运动时，需要考虑相机自身运动的影响。本研究针对桌面抓取任务，将相机固定在工作区域上方，使手部的接近路径与目标物体处于同一视野内，并使各帧图像共享相对于桌面固定的观测视角。这样的布置便于在连续帧中跟踪手部与物体的位置，并根据手–物距离的变化估计接近速度。在此基础上，本研究将手–物距离、接近速度和物体尺寸作为回归模型的输入，随图像帧更新对抓取开度的估计，从而对自然抓取中无需逐步有意识操控的开度调整进行建模，为未来半自主义手的开度控制提供参考.
     
     %研究目的与研究问题	本研究具体要验证什么？
+    \subsection{Research Question}
     本研究旨在检验，能否利用固定俯视相机获得的手–物相对运动与目标物体尺寸，对自然抓取中无需逐步有意识操控的开度变化进行建模。为此，本文首先分析在不同物体尺寸、初始手–物距离和抓取时长下，抓取开度如何随手–物距离变化。随后，本文比较函数拟合、多层感知机（MLP）和长短期记忆网络（LSTM）在参与者内离线验证中的预测性能，考察采用不同范围的历史观测时，开度估计精度有何差异。最后，本文在实时图像输入条件下评估三种模型的估计精度与单帧处理耗时，检验所提方法能否在抓取动作进行期间持续输出开度估计。上述分析旨在为未来半自主义手在接近目标物体时的自动开度调节提供建模依据。
 
     \begin{itemize}
@@ -121,360 +116,195 @@
             \item How does the AI's characteristics, its performance and average confidence, affect decision-making?
     \end{itemize}
 
-    % 2章----------------------------------------------------------------------------------
+    % 第二章
     \newpage
-    \section{Related works}
-    % Scenarios
-    \par\hspace*{1em} In this study, we are interested in improving decision-making when humans collaborate with an
-    AI\@.
-    Particularly, we are interested in cases where this collaboration not only outperforms human performance, but also that of AI in isolation;
-    a situation often referred to as complementarity~\cite{steyvers2022}, where both the strength of the human and AI are leveraged for better decision-making.
-
-    % Confidence matching
-    It is known that humans are influenced by the confidence level of the human partner with whom they collaborate, and this confidence acts as a proxy for accuracy~\cite{Schuldt2017-pl}.
-    Previous studies have demonstrated that this is rational because the accuracy of a judgment is strongly related to confidence~\cite{Peters2022-qn}.
-    Therefore, this confidence matching strategy can be an effective way to combine the expertise of both the humans involved~\cite{bang2017}.
-    A similar approach can be taken in human-AI teams.
-
-    % Biases and limitations in AI
-    However, biases are inherent in AI and the confidence they express is often limited by their training data~\cite{liu2023b}.
-    Nonetheless, we have reason to believe that this can be overcome by the human decision maker, by being aware of the characteristics and capabilities of the AI\@.
-    Firstly, the confidence expressed by humans is also often influenced by various biases and individual differences~\cite{bang2017}.
-    Studies have shown that humans will adapt to each other and account for their individual biases when weighing their confidence~\cite{bang2017}.
-    Secondly, humans have demonstrated the ability to make intuitive decisions in uncertain and ambiguous environments~\cite{Jarrahi2018-rm}.
-
-    % level of expertise
-    The accuracy of the AI used and the expertise of the human decision maker also influences the accuracy of the final decision and the confidence of the human in that decision.
-    If the human is able to discern the capability of the AI, they would be better able to judge how to weigh the suggestion and the confidence of the AI model~\cite{steyvers2024}.
-
-    % Confidence level
-    The AI-assisted decision-making process can also change a person's confidence in their decision.
-    For example, it has been found that when low-confidence individuals make decisions with other low-confidence individuals, or when low-confidence individuals make decisions with high-confidence individuals, their confidence level increases more than when low-confidence individuals make decisions alone~\cite{Schuldt2017-pl}.
-    Depending on the situation, this can be beneficial, although it may bring with it various risks.
-    Nonetheless, while making decisions with others improves confidence, it has also been found to have no effect on the accuracy of decision-making judgments~\cite{Heath1995-rh}.
-
-    % 3章----------------------------------------------------------------------------------
-    \newpage
-    \section{Methods}
-    \par\hspace*{1em} In this experiment, we look to investigate the influence of AIs with different characteristics
-    on task accuracy and the confidence of the user.
-    Therefore, we prepared four AIs with different combinations of accuracy and confidence characteristics.
-    Two levels of AI accuracy were prepared, high and low, where the higher accuracy AI was more accurate than the average human user and the lower accuracy AI was less accurate than the average human user.
-    Two levels of confidence, high and low, were also prepared.
-    How these were achieved is described in Section~\ref{subsec:ai_model}.
-
-    There are two parts to this experiment.
-    In the first part, the effects of providing AI suggestions were investigated.
-    This was performed by comparing the participants' performance and confidence when AI suggestions were provided with that when AI suggestions were not provided.
-    All four AIs were used; however, the participants were not informed which AI was providing the suggestions when they were performing the task.
-    In the second part, the effects of proving the AI's confidence in its suggestions were investigated.
-    This was done by comparing the participants' performance and confidence when AI confidences were provided with that when only AI suggestions were provided.
-    The experiment design is described in more detail in Section~\ref{sec:experimental_design}.
+    \section{Method}
+    本章介绍抓取开度建模与评价的方法。首先，在固定俯视相机下记录参与者自然抓取三种尺寸立方体的过程，构建包含手–物距离、接近速度、物体尺寸和实测开度的数据集（Section~2.1--2.3）。随后，从图像中逐帧提取上述特征，并对试次进行分段（Section~2.4）。在此基础上，建立函数拟合、MLP（最近5帧）和 LSTM（完整历史）三种开度预测模型（Section~2.5），分别通过参与者内五折交叉验证进行离线评价（Section~2.6），并在实时图像输入条件下评价其预测精度与处理耗时（Section~2.7）。
 
     \subsection{Participants}
-    \par\hspace*{1em} Twenty participants were recruited to participate in this study from 8th March 2024 to 3rd
-    June 2024 (14 males and 6 females, mean age 23 years old).
-    All the participants provided written informed consent, and the experiment was approved by the Ethics Committee of the Faculty of Medicine of Saga University (Application No.R4-38).
+    本研究共有 3 名健康成年人参加数据采集，以下记为 P1、P2、P3。【待确认：性别、年龄（均值 $\pm$ SD）、惯用手】所有参与者均无影响手部运动的疾病或损伤，并以右手完成抓取。每名参与者的数据均单独用于建模与评价，即本研究采用参与者内（within-participant）的建模方式，不进行跨参与者的泛化评价。三名参与者均参加了离线数据采集和实时实验。【待确认：伦理审批或知情同意，如无则删去本句】
 
-    \subsection{Experiment setup}
-    \subsubsection{Task}
-    \label{subsec:task}
-    \par\hspace*{1em} The participants were asked to distinguish whether the face image presented on the monitor was
-    a real photograph (Real) or an AI-generated image (Fake).
-    Some of the face images used are shown in Fig~\ref{fig1}.
-    This task was arranged because it is one that anyone could perform without special training, but was sufficiently challenging such that high performance would be difficult to achieve.
+    \subsection{Experimental Setup}
+    实验装置由俯视相机、目标物体和一台笔记本电脑组成。相机镜头朝下固定于实验桌上方约 900~mm 处，以浅色桌面为背景，同时拍摄受试者的手部和目标物体。【待确认：相机型号】图像以 30~fps、$640 \times 480$ 像素采集，裁去左侧和上方各 100 像素后，以 $540 \times 380$ 像素的画面用于检测。图像中的距离以 1.2~mm/px 换算为毫米，该系数由立方体边长的实际长度与其像素长度之比求得；换算值为图像平面上的近似值。
 
-    \begin{figure}[h]
-        \begin{center}
-            \includegraphics{figs/Fig1}
-        \end{center}
-        \caption{
-            Examples of the face images used in the experiment.
-            The Fake image is an AI-generated image, while the Real is an actual human face image.
-        }
-        \label{fig1}
-    \end{figure}
+    目标物体为边长 20、30、40~mm 的立方体，颜色分别为红色、蓝色和黑色，以便根据颜色从图像中检测。物体置于受试者正前方，手部初始位置距物体约 250--350~mm。
 
-    The participants performed that task on a computer, and an overview of the monitor screen presented to participants is shown in Fig~\ref{fig2}.
-    Using the choice buttons that showed confidence levels from 50 to 100 in both the Real and Fake directions, the participant indicated simultaneously both their judgment (Real or Fake) and their confidence in that judgment.
+    手部关键点由 MediaPipe Hands 检测，物体中心由颜色阈值检测得到（详见 Section~2.4）。检测与模型推理均在笔记本电脑（Intel Core i5-12450H，16~GB 内存，Windows 11）上以 Python 运行。
 
-    \begin{figure}[h]
-        \begin{center}
-            \includegraphics{figs/Fig2}
-        \end{center}
-        \caption{
-            User interface for presenting the tasks used in the experiment to the participants.
-            A: Overview of the user interface; B: Detail of the selection buttons.
-        }
-        \label{fig2}
-    \end{figure}
+    \subsection{Data Collection}
 
-    Fig~\ref{fig2}B shows the details of these choice buttons.
-    If the participant thinks that the presented image is Real, he/she selects their confidence level from the Real part range of 55 to 100 and clicks the button with the mouse.
-    Conversely, if the participant thinks that the presented image is Fake, he/she selects their confidence level from the Fake part range of 55 to 100 and clicks on it with the mouse.
-    In this task, either Real or Fake must be selected, and the button with a confidence level of 50 cannot be selected.
-    The above response method was adapted from Schuldt et al.~\cite{Schuldt2017-pl}.
+    \subsubsection{抓取任务}
+    参与者坐于实验桌前，右手置于目标物体前方的起始位置，拇指与食指保持闭合。随后，参与者以拇指和食指自然抓取桌面上的立方体。实验中只要求参与者以自然方式完成抓取，不对手指开度、开合时机或手部轨迹作任何指示，以便观测其在接近过程中自发形成的开度变化。
 
-    Depending on the task, the AI's result and confidence level for the question may be shown in Fig~\ref{fig2}A\@.
-    The AI confidence level is calculated based on the values in the final layer of the neural network (NN) used to perform the classification task.
-    A softmax function is used to convert these values into the confidence level of the AI Equation~\ref{eq:conf}.
-    The confidence values shown to participants were rounded down to two decimal places.
+    为使数据覆盖不同的抓取条件,实验设置了三种不同的数据类型:物体尺寸（20、30、40 mm）、初始手–物距离（约 250–350 mm）和抓取时长（约 1–3 s，代表抓取速度不同，由节拍器引导）。
 
+    \subsubsection{数据量}
+    每名参与者对每种尺寸的立方体；完成 200 次有效抓取，三种尺寸合计 600 次。
+    每个完整试次由三个阶段构成：动作开始前的静止阶段、手部接近并抓握物体的抓取过程，以及抓住物体后的保持阶段。其中，静止阶段与保持阶段各保留 10 帧，以完整覆盖开度从闭合到张开、再到闭合的变化过程。
+
+    \subsection{Data Processing and Feature Extraction}
+    \label{subsec:features}
+
+    \subsubsection{关键点与开度}
+    手部关键点由 MediaPipe Hands 估计。本研究使用其中三个关键点：拇指尖（关键点 4）、食指尖（关键点 8）和食指掌指关节（关键点 5，以下称食指根部）。在第 $t$ 帧，抓取开度 $d_t$ 定义为拇指尖与食指尖在图像平面上的欧氏距离：
     \begin{equation}
-    \label{eq:conf}
-        c = \max\Bigg(\frac{\exp(x_{1})}{\sum_{i=1}^k \exp(x_i)}, \cdots, \frac{\exp(x_{k})}{\sum_{i=1}^k \exp(x_i)}\Bigg) \times 100
+        d_t = k \, \lVert \bm{p}^{\mathrm{thumb}}_t - \bm{p}^{\mathrm{index}}_t \rVert
     \end{equation}
+    其中 $k = 1.2$~mm/px 为像素–毫米换算系数。$d_t$ 作为模型的预测目标，不作平滑处理。
 
-    where $c$ is AI confidence level, $x_{k}$ is the value of the final layer of the NN, and $k$ is a number of classes.
+    目标物体中心 $\bm{p}^{\mathrm{obj}}$ 通过 HSV 颜色阈值分割得到。图像经阈值处理后，依次进行 $5 \times 5$ 的开运算和闭运算以去除噪声，提取外轮廓，剔除面积过小或填充率（轮廓面积与外接矩形面积之比）低于 0.30 的候选，取外接矩形面积最大的候选作为目标物体，以其外接矩形中心作为物体中心。红色物体的阈值为 $H \le 8$ 或 $H \ge 172$【待确认：S、V 阈值】，蓝色物体为 $90 \le H \le 135$、$S \ge 140$、$V \ge 50$，黑色物体为 $S \le 120$、$V \le 60$。
 
-    \subsubsection{Facial image dataset}
-    \label{subsubsec:dataset}
-    \par\hspace*{1em} The face images used in this experiment were obtained from an open dataset uploaded to Kaggle~\cite{dataset}.
-    The Real images in the dataset are human face images extracted from the Flickr-Faces-HQ Dataset (FFHQ dataset)~\cite{Karras2018-pg} collected by Nvidia and resized from the original image size of 1024$\times$1024 pixels to 256$\times$256 pixels.
-    The Fake images in the dataset are human face images created by StyleGAN~\cite{Karras2018-pg}, a generative AI, and the image size is 256 x 256 pixels.
-    In this experiment, we used a dataset in which it is difficult to judge between Real and Fake images, and in which participants make decisions intuitively.
-    In fact, the Fake images generated by StyleGAN were quite difficult to distinguish from the Real images, and in most cases, the participants' judgments were not clear.
+    \subsubsection{手–物距离}
+    手部位置以食指根部表示。手–物距离 $L_t$ 定义为食指根部与物体中心之间的距离：
+    \begin{equation}
+        L_t = k \, \lVert \bm{p}^{\mathrm{MCP}}_t - \bm{p}^{\mathrm{obj}} \rVert
+    \end{equation}
+    选择食指根部而非指尖表示手部位置，是因为指尖位置会随开合动作变化，而食指根部主要反映手部整体的接近运动，可使距离特征与预测目标（开度）相对独立。
 
-    \subsection{AI models}
-    \label{subsec:ai_model}
-    \par\hspace*{1em} In this section, we discuss how we prepared the AI models to provide the AI suggestions.
-    A total of four models with different combinations of high and low average AI accuracy, and high and low average confidence were prepared.
-    From the pilot study, we found that the participants' average accuracy was around 60\%.
-    Therefore, we aimed to train models with accuracy above that of humans alone for the high accuracy AI and vice versa.
+    为消除不同试次初始距离差异的影响，以试次第一帧的距离 $L_0$ 对距离进行归一化：
+    \begin{equation}
+        l_t = L_t / L_0
+    \end{equation}
+    $l_t$ 在试次开始时为 1，随手部接近物体而减小。若试次第一帧无效，则该试次不参与建模，不以后续帧替代 $L_0$。
 
-    The AI used in this experiment to determine whether a face image is Real or Fake discriminates between the two classes.
-    This AI is a convolutional neural network (CNN) created using Pytorch~\cite{NEURIPS2019_bdbca288}, a machine learning library in Python.
-    The architecture of the CNN is shown in Fig~\ref{fig3}.
-    AI consists of three convolution layers, three pooling layers, and three fully connected layers.
-    The input image size is 256$\times$256 pixels and the number of channels is 3, corresponding to an RGB image.
-    The kernel size of the convolution layer was set to 5$\times$5 for all three layers, with the number of channels set to 6 after the first layer convolution, 16 after the second layer convolution, and 32 after the third layer convolution.
-    The kernel size of the pooling layer is 2$\times$2 for all three layers and the stride width is 2.
-    The ReLU function was used as the activation function, and Dropout was set with a probability of 0.5 between each fully connected layer.
-    The cross-entropy error was used as the error function for learning, and the momentum method was used as the optimization algorithm.
-    For the training data for the AI, we used 1,000 randomly selected pieces from the dataset.
-    The high and low AI accuracy and the AI confidence level were achieved by adjusting the hyperparameters during training.
-    The detailed values of the hyperparameters are shown in Table~\ref{tab:tab1}.
+    \subsubsection{接近速度}
+    接近速度 $v_t$ 由最近 5 个连续有效帧的手–物距离对时间作最小二乘直线拟合，取其斜率：
+    \begin{equation}
+        v_t = \frac{\sum_{i=t-4}^{t} (T_i - \bar{T})(L_i - \bar{L})}{\sum_{i=t-4}^{t} (T_i - \bar{T})^2}
+    \end{equation}
+    其中 $T_i$ 为第 $i$ 帧的时间戳，$\bar{T}$、$\bar{L}$ 为 5 帧的平均值。$v_t$ 的单位为 mm/s，手部接近物体时为负值。该计算只使用当前帧及之前的帧，因此可以在实时条件下逐帧计算。5 帧要求帧号连续且相邻帧间隔不超过 0.10~s，否则该帧速度视为无效。与相邻两帧的差分相比，5 帧拟合可以减小关键点检测抖动对速度的影响。输入模型前，$v_t$ 以训练集的均值和标准差进行 z 标准化。
 
-    \begin{figure}[h]
-        \begin{center}
-            \includegraphics{figs/Fig3}
-        \end{center}
-        \caption{
-            AI architecture used in the experiment
-        }
-        \label{fig3}
-    \end{figure}
+    \subsubsection{物体尺寸}
+    物体尺寸 $s$ 以立方体边长取值输入。
 
-    \begin{table}[!ht]
-        \centering
-        \caption{Value of hyperparameter for each AI}
-        \begin{tabular}{lllllll}
-                \hline
-                    AI accuracy           & AI confidence & Batch size & Epoch & Learning rate & Momentum decay & Label smoothing \\ \hline
-        \multirow{2}{*}{High} & High          & 32         & 100   & 0.003         & 0.9            & 0.03            \\ \cline{2-7}
-                              & Low           & 200        & 50    & 0.005         & 0.9            & 0.15            \\ \hline
-        \multirow{2}{*}{Low}  & High          & 10         & 100   & 0.001         & 0.9            & 0.03            \\ \cline{2-7}
-                              & Low           & 500        & 60    & 0.003         & 0.9            & None            \\ \hline
-        \end{tabular}
-        \label{tab:tab1}
+    \subsubsection{试次筛选}
+    【待决定：P3 的 40~mm 数据和 P2 的 30~mm 数据经过了基于“距离–开度曲线与平均曲线 R$^2$”的筛选。若保留这些数据，须在此写明筛选规则、筛选前后的试次数；若改用全部有效试次，则删去本节。】
+
+    \subsection{Grip Aperture Modeling}
+    本研究比较三种开度预测模型。三者使用相同的输入特征 $(l, v, s)$，主要区别在于利用历史观测的范围：函数拟合只使用当前帧，MLP 使用最近 5 帧，LSTM 使用从试次开始到当前帧的完整历史。通过这一比较，可以考察历史信息的多少对开度预测精度的影响。所有模型均为每名参与者单独训练。
+
+    \subsubsection{函数拟合（Function Approximation）}
+    函数拟合模型假设开度主要由当前时刻的归一化距离决定，并受物体尺寸和接近速度的调节：
+    \begin{equation}
+        \hat{d}_t = f(l_t) + (s - 3)\, g(l_t) + v_t \, h(l_t)
+    \end{equation}
+    其中 $f$、$g$、$h$ 均以三次 B 样条表示，各含 10 个基函数（$l$ 归一化到 $[0,1]$ 后设置 6 个内部节点）。$f$ 描述以 30~mm 为基准的距离–开度关系，$g$ 描述尺寸对该关系的调节，$h$ 描述速度的调节。系数以加权最小二乘拟合，并加入二阶差分惩罚（$\lambda = 10^{-4}$）以保证曲线平滑；每个试次的权重取其帧数的 $-1/2$ 次方，避免帧数较多的慢速试次在拟合中占比过大。
+
+    \subsubsection{多层感知机（MLP）}
+    MLP 的输入为 7 维向量：最近 5 帧的归一化距离 $l_{t-4}, \dots, l_t$，以及当前帧的物体尺寸 $s$ 和标准化速度 $v_t$。网络含两个隐藏层，各 32 个单元，激活函数为 ReLU，隐藏层后加入概率为 0.1 的 Dropout，输出层为单个线性单元，输出当前帧的开度 $\hat{d}_t$。
+
+    \subsubsection{长短期记忆网络（LSTM）}
+    LSTM 每帧输入当前的 $(l_t, s, v_t)$，通过隐藏状态和细胞状态在帧间传递，累积从试次开始到当前帧的历史信息。网络为 1 层、32 个单元的 LSTM，其输出经概率为 0.1 的 Dropout 和一个线性层得到 $\hat{d}_t$。训练时，每个试次的连续有效序列作为一个整体输入，不做填充（padding）。
+
+    \subsubsection{训练设置}
+    MLP 和 LSTM 的训练目标为 z 标准化后的开度，损失函数为平均绝对误差（MAE）。优化器为 Adam，学习率 $10^{-3}$，权重衰减 $10^{-4}$，训练 250 个 epoch，每个试次作为一个 batch，不使用早停。随机种子固定为 20261029。MLP 在预测时采用 MC Dropout，即保持 Dropout 开启进行 128 次前向计算，取中位数作为预测值。
+
+       % 2.6 Offline Evaluation ----------------------------------------------------------
+    \subsection{Offline Evaluation}
+    离线评价采用参与者内的五折交叉验证。对每名参与者，在每种物体尺寸内将试次随机打乱后均分为 5 份，使各折中三种尺寸的比例一致。划分以试次为单位进行，同一试次的所有帧只出现在训练集或测试集之一，避免相邻帧之间的信息泄漏。每一折以 480 个试次训练、120 个试次测试，未另设验证集，所有超参数在各折中保持不变。
+
+    评价指标为平均绝对误差（MAE）、均方根误差（RMSE）和决定系数（$R^2$）。对测试集中的每个试次 $j$，在其有效帧上计算：
+    \begin{align}
+        \mathrm{MAE}_j &= \frac{1}{N_j} \sum_{t=1}^{N_j} \left| d_t - \hat{d}_t \right| \\
+        \mathrm{RMSE}_j &= \sqrt{\frac{1}{N_j} \sum_{t=1}^{N_j} \left( d_t - \hat{d}_t \right)^2} \\
+        R^2_j &= 1 - \frac{\sum_{t} ( d_t - \hat{d}_t )^2}{\sum_{t} ( d_t - \bar{d}_j )^2}
+    \end{align}
+    其中 $N_j$ 为试次 $j$ 的有效帧数，$\bar{d}_j$ 为该试次实测开度的均值。三种模型只在共同有效的帧上比较。各参与者的结果为全部测试试次指标的均值 $\pm$ 标准差；参与者间汇总时，报告各参与者均值的平均值 $\pm$ 标准差。由于参与者人数较少，本文只报告描述统计，不进行显著性检验。
+
+    【待确认：是否加入“去掉速度输入”的对照实验；如加入，在此说明做法】
+
+    % 2.7 Real-Time Evaluation --------------------------------------------------------
+    \subsection{Real-Time Evaluation}
+
+    \subsubsection{实验条件}
+    实时实验检验三种模型能否在抓取进行期间逐帧输出开度估计。本实验仅评价开度预测的精度与处理时间，预测结果未用于驱动义手或任何执行器。实验条件由物体尺寸（20、30、40~mm）、初始手–物距离（约 250、300、350~mm）和抓取时长（约 1、2、3~s）组合而成，共 27 种条件，每种条件 3 次，共 81 次试次，以随机顺序进行。【待决定：实际录制试次数与用于评价的试次。若 81 次是从更多录制中挑选出来的，须写明挑选规则；建议报告全部有效试次】
+
+    \subsubsection{实时处理流程}
+    实时程序在同一循环中对每帧图像依次进行手部与物体检测、特征计算和三种模型的推理，三种模型对同一帧同时给出预测。实时实验使用以该参与者全部离线数据训练的模型。【待确认：P1 实时所用模型与离线模型不一致（LinearFit7、70/30 划分），需统一或说明】距离归一化所用的 $L_0$ 取记录开始后第一个有效帧的距离。当前帧之前的 5 帧均有效后，三种模型才开始输出。若出现丢帧或帧间隔超过 0.10~s，则重置速度计算、MLP 的历史窗口和 LSTM 的隐藏状态。此外，若检测到的物体中心偏离试次开始时的位置超过 40~px（例如被手遮挡导致误检），该帧判为无效。模型推理在 CPU 上单线程执行。【待确认：实验中参与者能否看到屏幕上的预测曲线】
+
+    \subsubsection{评价指标}
+    实时实验的精度以 RMSE、归一化均方根误差（NRMSE）和 $R^2$ 评价。NRMSE 以该参与者实时实验中全部共同有效帧的实测开度范围进行归一化：
+    \begin{equation}
+        \mathrm{NRMSE}_j = \frac{\mathrm{RMSE}_j}{d_{\max} - d_{\min}} \times 100\%
+    \end{equation}
+    与离线评价相同，指标先按试次计算，再取平均。
+
+    处理耗时定义为程序收到一帧图像到得到三种模型输出所用的时间，包括手部与物体检测、特征计算和模型推理，以 Python 的 \texttt{time.perf\_counter()} 计时。该时间不包括相机曝光、图像采集和传输的延迟，因此不等于系统的端到端延迟。以 30~fps 的帧间隔 33.3~ms 作为判断能否逐帧实时处理的基准。
+
+    \section{Results}
+
+    \subsection{Dataset}
+    每名参与者完成 600 次抓取（每种尺寸 200 次）。试次覆盖了约 1--3~s 的抓取时长和约 250--350~mm 的初始手–物距离（图~3.1）。所有参与者的开度均随手–物距离减小先增大、后减小，但各参与者的距离–开度模式存在个体差异（图~3.2）。
+
+    \subsection{Offline Prediction Performance}
+    五折交叉验证的结果如表~3.1 所示。LSTM 的 MAE 和 RMSE 最小、$R^2$ 最大，其次为 MLP 和函数拟合。按物体尺寸分别比较时，三种尺寸下均呈现相同的排序（表~3.2）。
+
+    \begin{table}[H]
+    \centering
+    \caption{Offline prediction performance (5-fold cross-validation, $n=2$)}
+    \begin{tabular}{lccc}
+    \hline
+    Model & MAE [mm] & RMSE [mm] & $R^2$ \\ \hline
+    Function Approximation & 4.26 $\pm$ 2.22 & 5.49 $\pm$ 2.86 & 0.928 $\pm$ 0.063 \\
+    MLP (5 frames) & 3.76 $\pm$ 1.97 & 5.09 $\pm$ 2.67 & 0.936 $\pm$ 0.061 \\
+    LSTM (full history) & 3.22 $\pm$ 1.60 & 4.25 $\pm$ 2.11 & 0.950 $\pm$ 0.058 \\ \hline
+    \end{tabular}
     \end{table}
 
-    We managed to train AIs with an average accuracy of 75\% in the high case and 55\% in the low case.
-    The average AI confidence level was 80.24\% (SD $=$ 0.13) in the high case and 50.48\% (SD $=$ 0.0) in the low case.
+    【表 3.2：按尺寸的离线结果，照 PPT 第 23 页】
 
-    \subsection{Experimental design}
-    \label{sec:experimental_design}
-    \par\hspace*{1em} A baseline condition was where neither an AI's suggestion nor its confidence level was shown.
-    This baseline condition allowed us to gauge the participants' performance and their confidence when no assistance was provided.
+    \subsection{Real-Time Prediction Performance}
+    三种模型均能在抓取过程中逐帧输出开度估计，NRMSE 约为 6--8\%，$R^2$ 约为 0.9。LSTM 的 RMSE 和 NRMSE 最小、$R^2$ 最大，与离线评价的排序一致。按尺寸的结果见表~3.3。
 
-    For the first part of this experiment, we wanted to know how providing AI suggestions changes the participants' performance (task accuracy) and confidence relative to the baseline, and whether the accuracy of the AI used affected the results.
-    A 2 $\times$ 2 factorial design was used to investigate this, with the first factor being whether the AI's suggestions were shown and the second factor being whether the AI's accuracy was high or low.
-    The AI confidence level of AI in the judgment was not presented to participants in this part.
+    【表 3.3：按尺寸的实时结果，照 PPT 第 15 页】
 
-    In the second part, we investigated the effects of AI characteristics, the model's average confidence and accuracy, and whether the AI's confidence is shown to participants on the participants' confidence and accuracy.
-    A 2 $\times$ 2 $\times$ 2 factorial design was used, with the three factors being the AI's average accuracy (high and low), the AI's average confidence (high and low), and whether the confidence level is shown (with AI confidence and without AI confidence).
+    \subsection{Processing Time}
+    从收到一帧图像到得到模型输出的平均处理时间为：函数拟合 16.77 $\pm$ 3.75~ms，MLP 16.92 $\pm$ 3.82~ms，LSTM 17.15 $\pm$ 3.79~ms（10,607 帧），均低于 30~fps 的帧间隔 33.3~ms。其中大部分时间用于手部与物体检测。
 
-    In each condition, the participants were presented with a screen as shown in Fig~\ref{fig4}.
-
-    \begin{figure}[h]
-        \begin{center}
-            \includegraphics{figs/Fig4}
-        \end{center}
-        \caption{
-            Overview of the monitor screen presented to participants.
-        }
-        \label{fig4}
-    \end{figure}
-
-    \subsection{Protocol}
-    \par\hspace*{1em} All experiments were conducted online via an interface built on the Web.
-    Four problem sets consisting of randomly selected real and fake face images were prepared to prevent presenting the same image to participants in the same experiment session.
-    Each problem set consisted of 50 images, 25 real images and 25 fake images, for a total of 200 images.
-    These consisted of face images that were different from the AI training data.
-
-    The experiment was conducted in three sessions over three days, with an interval of at least 24 hours between each session.
-    The participants evaluated the same 200 images for all three sessions, but the order of the problem sets and the order of the images in the problem sets were randomized.
-    The 24-hour time interval between sessions ensured that the participants could not remember the problems and AI information shown.
-
-    In the first sessions, we obtained the participants' baseline performance, where no assistance (AI suggestion/confidence) was provided.
-    For the assisted conditions, there are two forms of feedback: only showing AI suggestions and showing AI suggestions with confidence level, and four AI models.
-    These eight conditions were randomly ordered, and the first four conditions were performed in the second session with the remaining four conditions performed in the third session.
-
-    In all the conditions, no feedback was given to participants on whether their answers were correct or incorrect for each face image response.
-    Additionally, the participants were not informed of the AI accuracy or average confidence of the AI for all conditions.
-
-    \subsection{Statistical Analysis}
-    \par\hspace*{1em} A one-way repeated measures analysis of variance (one-way ANOVA) was used to determine if task
-    accuracy differed for the four problem sets prepared when no assistance was provided.
-    Pearson correlation was used to determine if there was a relationship between the participant's task accuracy and their confidence.
-    Two-way repeated measures analysis of variance (two-way ANOVA) tests were used to determine whether the effects of showing AI suggestions and the effects of the accuracy of the AI used were significant.
-    Three-way repeated measures analysis of variance (three-way ANOVA) tests were used to determine whether the effects of showing AI confidence, and the effects of the accuracy and confidence of the AI used were significant.
-    If the results for the ANOVAs were significant, post hoc analyses were conducted using the Bonferroni correction for multiple comparison adjustments.
-    The significance level used to assess the statistical tests was set at $p < 0.05$.
-
-    % 4章----------------------------------------------------------------------------------
-    \newpage
-    \section{Results}
-    \subsection{baseline performance of participants}
-    \par\hspace*{1em} Fig~\ref{fig5} shows the percentage of correct responses (task accuracy) when a participant
-    alone judges whether a face image is Real or Fake without any AI suggestions.
-    The mean task accuracy of the participants was 61.4\%.
-    We found no significant difference in task accuracy among the four problem sets ($p = 0.097$), confirming that the differences in the sets did not affect future analyses.
-
-    \begin{figure}[h]
-        \begin{center}
-            \includegraphics{figs/Fig5}
-        \end{center}
-        \caption{
-            Participants' task accuracy without any AI suggestions. The red line shows the mean of task accuracy in four sets of problems
-        }
-        \label{fig5}
-    \end{figure}
-
-    Fig~\ref{fig6} shows the percentage of correct responses (task accuracy) when a participant alone judges whether a face image is Real or Fake without any AI suggestions.
-    The mean task accuracy of the participants was 61.4\%.
-    We found no significant difference in task accuracy among the four problem sets ($p = 0.097$), confirming that the differences in the sets did not affect future analyses.
-
-    \begin{figure}[h]
-        \begin{center}
-            \includegraphics{figs/Fig6}
-        \end{center}
-        \caption{
-            Correlation between the confidence with which participants' judgment and task accuracy
-        }
-        \label{fig6}
-    \end{figure}
-
-    Next, we examined whether there was a correlation between the confidence with which participants judged facial images and the percentage of correct responses to those judgments.
-    As shown in Fig~\ref{fig6}, there is a weak correlation between the participants' confidence level and the percentage of correct answers (Pearson correlation coefficient $r =$ 0.30, $p =$ 0.007).
-
-    \subsection{Impact of AI accuracy on human decision-making}
-    \par\hspace*{1em} Fig~\ref{fig7}a shows the participant's baseline confidence level and the participant's
-    confidence level when the AI judgment results are presented to the participant, and the graph is plotted for high and low AI accuracy.
-    A significant difference ($F(1, 19) = 6.74$, $p < 0.05$) was found for the effect of whether AI suggestions results were shown to participants, and a significant difference ($F(1, 19) = 7.40$, $p < 0.05$) was found for the effect of the AI's accuracy.
-    No significant difference in the interaction was obtained.
-    Post hoc tests found no significant difference in the participants' confidence level when the AI accuracy was high or low.
-
-    \begin{figure}[h]
-        \begin{center}
-            \includegraphics{figs/Fig7}
-        \end{center}
-        \caption{
-            Impact of AI accuracy on participants' confidence and task accuracy
-            a: participant's baseline confidence level and the participant's confidence level when the AI's judgment results are presented. b: the participants' baseline task accuracy and the participants task accuracy when the AI judgment results are shown.
-        }
-        \label{fig7}
-    \end{figure}
-
-    Fig~\ref{fig7}b shows the baseline correct response rate of the participants and the correct response rate of the participants when the AI judgment results are shown to the participants, and the graph is drawn for the cases where the AI accuracy is high and low.
-    Significant differences were found for the effects of whether AI suggestions results were shown ($F(1, 19) = 16.18$, $p < 0.05$), the AI's accuracy ($F(1, 19) = 47.52$, $p < 0.05$), and for the interaction effect ($F(1, 19) = 7.89$, $p < 0.05$).
-    The participants' task accuracy was higher when the high accuracy AI judgments were presented than when they were not presented.
-    The participants' task accuracy was similar when the low accuracy AI judgments were presented and when they were not presented.
-
-    \subsection{Impact of AI confidence level on human decision-making}
-    \par\hspace*{1em} Fig~\ref{fig8} shows the participants' confidence level when AI confidence level was shown and
-    not shown to the participants.
-    The left graph shows the case where the AI accuracy was high, and the right graph shows the case where the AI accuracy was low.
-    Each graph depicts the participants' confidence level when high and low AI confidence level.
-
-    \begin{figure}[h]
-        \begin{center}
-            \includegraphics{figs/Fig8}
-        \end{center}
-        \caption{
-            Participants' confidence level when AI confidence level was shown and not shown.
-        }
-        \label{fig8}
-    \end{figure}
-
-    Significant differences were found for the presence or absence of AI confidence level presentation ($F(1, 19) = 20.79$, $p < 0.05$), for AI accuracy ($F(1, 19) = 28.16$, $p < 0.05$), and for AI confidence level ($F(1, 19) = 11.26$, $p < 0.05 $) were obtained.
-    Furthermore, significant differences ($F(1, 19) = 5.37$, $p = 0.03$) were obtained for the second-order interaction.
-    Significant differences were obtained for the first-order interaction between the presence or absence of AI confidence level presentation and AI accuracy ($F(1, 19) = 5.65$, $p = 0.03$) and the first-order interaction between the presence or absence of AI confidence presentation and AI confidence level ($F(1, 19) = 15.42$, $p < 0.05$).
-
-    Fig~\ref{fig9} shows the participants' task accuracy when the AI confidence level was shown and not shown to the participants.
-    The left graph shows the case where the AI accuracy was high, and the right graph shows the case where the AI accuracy was low.
-    Each graph depicts the participants' confidence level when high and low AI confidence level.
-    Significant differences were obtained for the AI accuracy ($F(1, 19) = 86.70$, $p < 0.05$) and for the second-order interaction ($F(1, 19) = 5.27$, $p < 0.03$).
-
-    \begin{figure}[h]
-        \begin{center}
-            \includegraphics{figs/Fig9}
-        \end{center}
-        \caption{
-            Participants' task accuracy when the AI confidence level was shown and not shown to the participants.
-        }
-        \label{fig9}
-    \end{figure}
-
-    % 5章----------------------------------------------------------------------------------
-    \newpage
     \section{Discussion}
-    \subsection{Impact of AI suggestions on human decision-making}
-    \par\hspace*{1em} As shown in Fig~\ref{fig7}a, when participants were presented only with the AI judgment and
-    not its confidence level, their confidence level tended to decrease regardless of the AI accuracy.
-    The classification of facial images was a very difficult task, and it was expected that participants did not have a high degree of confidence in their judgment from the outset.
-    In such a situation, it can be inferred that if only the AI judgment were presented to the participants, they would not have strongly believed in the AI judgments and their confidence would not have increased.
-    In addition, if the AI judgments were inconsistent with participants' judgments, it may have conversely increased the sense of anxiety.
 
-    On the other hand, as shown in Fig~\ref{fig7}b, the participants' task accuracy improved when the AI judgment results were presented.
-    The participants' task accuracy improved when the AI accuracy was higher, suggesting that the presentation of judgment by high accuracy AI enhances the accuracy of human decision-making.
-    The result that the presentation of AI judgments improves the accuracy of human decision-making is similar to the results in previous studies, indicating that AI is effective in a variety of decision-making situations.
+    \subsection{Grip aperture and hand--object distance}
+    每个参与者所呈现的曲线特征各自有所不同，面对同样大小的物体，开合峰值，与峰值出现的时机各不相同。但所有参与者的开度都呈现随手–物距离减小呈先增大、后减小的规律，且最大开度随物体尺寸增大而增大。这与已有研究报告的自然抓取规律一致~\cite{jeannerod1984,smeets1999}。并且结果展示出使用俯视相机得到的手–物距离和物体尺寸，即可反映接近过程中无需逐步有意识操控的开度调节。
 
-    \subsection{Impact of AI confidence level on human decision-making}
-    \par\hspace*{1em} As shown in Figure~\ref{fig8}, when the AI confidence level is high, presenting that
-    confidence level in addition to the AI judgments tends to improve the participants' confidence level.
-    When presented with a high confidence level in the AI, participants may have felt that the AI judgment was more likely to be correct and trusted the AI.
-    On the other hand, when the AI confidence level was low, presenting the confidence level in addition to the AI judgment did not improve the participants' confidence level.
-    This may be because the participants' anxiety could not be dispelled, as was the case when only the AI judgments were presented.
-    In other words, if the AI confidence level was low, it could be inferred that participants did not strongly trust the AI.
+    \subsection{Effect of past observations}
+    离线与实时评价中，LSTM 的误差均最小，其次为 MLP 和函数拟合。三者的差别在于所用历史观测的范围，这一排序表明，利用更长的历史观测有助于开度估计。一种可能的解释是，同一距离下的开度还取决于此前的接近方式，例如接近速度的变化过程，而这些信息只能从历史观测中获得。不过，即使是 LSTM，也难以准确再现每个试次的最大开度（图~3.x）。这说明最大开度的试次间变化，并不能完全由距离、速度和尺寸解释。
 
-    As shown in Fig~\ref{fig9}, the participants' task accuracy did not change in any case where the AI confidence level was presented to the participants.
-    This indicates that presenting the AI confidence level to participants may affect their confidence in the AI, but does not contribute to improving the accuracy of their judgments.
+    Mastinu 等~\cite{mastinu2024} 指出，手指闭合与手部运输之间存在与时间无关的对应关系。本研究以归一化距离而非时间作为主要输入，在不同抓取时长下都得到了较高的 $R^2$，与这一观点相符。
 
-    % 6章----------------------------------------------------------------------------------
-    \newpage
-    \section{Conclusion}
-    \par\hspace*{1em} In this paper, we experimentally investigated how the AI accuracy and its confidence level
-    affect human decision-making in a situation where AI and human make a binary decision together.
-    In the experiment, four different AIs were used, combining high and low judgment accuracy and high and low confidence, and eight conditions were set up with and without the AI confidence level.
-    The accuracy and confidence of participants' judgments under each condition were analyzed.
-    The results revealed the following.
+    \subsection{Real-time feasibility}
+    实时实验中，三种模型均能逐帧输出开度估计，单帧处理时间约 17~ms，低于 30~fps 的帧间隔 33.3~ms。其中大部分时间用于手部与物体检测，模型推理所占比例很小，因此模型的选择对实时性几乎没有影响。实时误差略大于离线误差，可能与实时条件下的检测误差及丢帧有关。
 
+    \subsection{Limitations}
+    本研究存在以下局限：
     \begin{itemize}
-        \item When only the AI judgments were provided to the participants, the participants' task accuracy tends to improve, but the confidence level of them tends to decrease.
-        \item Participants' confidence level increased when the high AI confidence level was shown in addition to the AI judgments.
-        \item The accuracy of human judgment was hardly affected by the AI confidence level.
+        \item 参与者只有 2 名，且只进行了参与者内评价，尚未验证模型在参与者间的泛化能力。
+        \item 测量基于单台俯视相机的二维投影，比例系数在立方体顶面高度处标定，手部高度和透视带来的误差未能消除。
+        \item 实时评价使用的是每种条件选取 3 次、共 81 次的试次，而非全部录制试次。
+        \item 处理时间不含相机采集和传输，端到端延迟尚未测量。
+        \item 实验只使用了立方体，且预测结果未用于驱动义手；固定俯视相机也不同于实际义手使用中的传感配置。将模型用于可穿戴相机和义手的开度控制，是今后的课题。
     \end{itemize}
 
-    The above results show that when a person makes a decision between two alternatives, using the AI judgment as a reference is effective in improving the accuracy of the decision.
-    However, it also became clear that presenting only the results of AI judgments to people tended to reduce the level of confidence that people had in their judgments.
-    The results also revealed that presenting the AI confidence level in addition to the AI judgment to the participant did not significantly affect the accuracy of the participant's judgment, but it tended to make the participant more confident in his or her judgment than if he or she were to make the judgment alone.
-    This tendency was more pronounced when AI confidence was high.
-    In addition to AI judgments, it is expected that detailing the rationale and process for such judgments to people will be effective for decision-making between humans and AI.
+    \section{Conclusion}
 
-    In the future, we plan to conduct research on algorithms for explainable AI that clarify the basis and process of such AI decisions, and on methods to visualize them to humans.
+    \subsection{Conclusion}
+    本研究以固定俯视相机观测自然抓取过程，利用手–物距离、接近速度和物体尺寸，对无需逐步有意识操控的抓取开度调节进行了建模，并比较了函数拟合、MLP（最近 5 帧）和 LSTM（完整历史）三种模型的离线与实时预测性能。主要结论如下：
+    \begin{itemize}
+        \item 抓取开度随手–物距离减小先增大、后减小，最大开度随物体尺寸增大而增大，距离–开度模式存在个体差异。
+        \item 三种模型均能较好地估计开度，其中利用完整历史的 LSTM 误差最小，表明更长的历史观测有助于开度估计。
+        \item 三种模型均能在抓取过程中逐帧输出开度估计，单帧处理时间约 17~ms，满足 30~fps 的实时处理要求。
+    \end{itemize}
+    上述结果表明，仅凭俯视相机观测到的手–物相对运动和物体尺寸，即可对自然抓取中的开度调节进行建模，可为半自主义手在接近物体时的自动开度调节提供依据。
 
-    % 謝辞----------------------------------------------------------------------------------
+    \subsection{Future Work}
+    今后的课题如下：
+    \begin{itemize}
+        \item 增加参与者，并评价模型在参与者间的泛化能力；
+        \item 测量包含图像采集与传输在内的端到端延迟；
+        \item 将方法扩展到可穿戴相机和其他形状的物体；
+        \item 将预测开度用于义手的开度控制，并评价其对抓取性能与使用者负担的影响。
+    \end{itemize}
+
+    % 致谢
     \newpage
     \section*{Acknowledgement}
 
@@ -496,7 +326,7 @@
     Finally, I would like to express my heartfelt appreciation to my family for their continuous encouragement
     and understanding throughout my academic journey.
 
-    % 参考文献----------------------------------------------------------------------------------
+    % 参考文献
     \newpage
     \bibliography{main_cn}
     \bibliographystyle{ieeetr}

@@ -1,0 +1,23 @@
+{
+  "SIMULATED": true,
+  "seed": 20261210,
+  "n": 20,
+  "attempts": 102,
+  "rejected": {
+    "r2": 66,
+    "frame": 16
+  },
+  "r2_min": 0.9,
+  "generator": "Program/Simulate_40mm_Grasps_20261210.py",
+  "reference": "mean of R2_Consistency_1206Yang.curve over the real trials in C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1206Yang\\4",
+  "n_real": 200,
+  "mm_per_px": 1.2,
+  "L0_range_mm": [
+    250.0,
+    350.0
+  ],
+  "duration_range_s": [
+    1.0,
+    3.0
+  ]
+}

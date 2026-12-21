@@ -1,0 +1,114 @@
+== TRIAL_Color_black_Size_2cm_20261207_160430_042975
+   rows 12887 events 152 qualified 144 review 8 issues ['detection usable rate 93.6%']
+== TRIAL_Color_black_Size_2cm_20261207_161146_644179
+   rows 5923 events 33 qualified 30 review 3 issues ['detection usable rate 57.4%']
+== TRIAL_Color_black_Size_2cm_20261207_161627_072692
+   rows 7739 events 94 qualified 92 review 2 issues []
+== TRIAL_Color_black_Size_4cm_20261207_151000_706031
+   rows 2275 events 26 qualified 21 review 5 issues []
+== TRIAL_Color_black_Size_4cm_20261207_151131_734717
+   rows 2973 events 32 qualified 31 review 1 issues []
+== TRIAL_Color_black_Size_4cm_20261207_151325_398240
+   rows 1383 events 15 qualified 15 review 0 issues []
+== TRIAL_Color_black_Size_4cm_20261207_151543_136906
+   rows 814 events 11 qualified 10 review 1 issues []
+== TRIAL_Color_black_Size_4cm_20261207_151758_364656
+   rows 880 events 10 qualified 10 review 0 issues []
+== TRIAL_Color_black_Size_4cm_20261207_151837_565305
+   rows 4213 events 31 qualified 26 review 5 issues ['detection usable rate 74.5%']
+== TRIAL_Color_black_Size_4cm_20261207_152126_455409
+   rows 1192 events 15 qualified 14 review 1 issues []
+== TRIAL_Color_black_Size_4cm_20261207_152211_853997
+   rows 1229 events 15 qualified 15 review 0 issues []
+== TRIAL_Color_black_Size_4cm_20261207_152253_552016
+   rows 37 events 0 qualified 0 review 0 issues ['very short recording (37 rows)']
+== TRIAL_Color_black_Size_4cm_20261207_152317_822549
+   rows 1269 events 15 qualified 14 review 1 issues []
+== TRIAL_Color_black_Size_4cm_20261207_152431_820677
+   rows 3734 events 46 qualified 43 review 3 issues []
+== TRIAL_Color_black_Size_4cm_20261207_152743_416751
+   rows 3541 events 46 qualified 41 review 5 issues []
+== TRIAL_Color_black_Size_4cm_20261207_153050_948031
+   rows 5157 events 63 qualified 55 review 8 issues []
+== TRIAL_Color_blue_Size_3cm_20261207_153511_610693
+   rows 2483 events 31 qualified 30 review 1 issues []
+== TRIAL_Color_blue_Size_3cm_20261207_153709_662091
+   rows 1367 events 15 qualified 13 review 2 issues []
+== TRIAL_Color_blue_Size_3cm_20261207_154008_674066
+   rows 5559 events 57 qualified 49 review 8 issues []
+== TRIAL_Color_blue_Size_3cm_20261207_154511_366159
+   rows 400 events 5 qualified 5 review 0 issues []
+== TRIAL_Color_blue_Size_3cm_20261207_154537_238689
+   rows 4538 events 50 qualified 49 review 1 issues []
+== TRIAL_Color_blue_Size_3cm_20261207_154951_794539
+   rows 9587 events 115 qualified 104 review 11 issues ['4 timestamp gaps >0.1 s (max 1.055 s)']
+== TRIAL_Color_blue_Size_3cm_20261207_155616_064284
+   rows 393 events 4 qualified 2 review 2 issues []
+== TRIAL_Color_blue_Size_3cm_20261207_155702_301052
+   rows 5068 events 49 qualified 47 review 2 issues []
+{
+ "20mm": {
+  "recordings": 3,
+  "segments": 279,
+  "qualified": 266,
+  "review_required": 13,
+  "review_reason_counts": {
+   "pre-action segment not quiet (distance/aperture moving)": 7,
+   "aperture changed # frames before the hand started approaching (hesitation/early opening); onset uncertain": 4,
+   "distance rises # mm during approach (interrupted/repeated reach)": 3,
+   "two separate aperture openings before closure (repeated action?)": 2,
+   "approach-to-closure lasts # frames (> #); boundary uncertain": 2,
+   "closure plateau too short (# frames after confirmation)": 2,
+   "one-frame aperture spike # mm (> #); possible landmark glitch": 1,
+   "no closure plateau (# stable frames near object) found": 1,
+   "detection lost: # invalid frames (longest run #)": 1,
+   "previous withdrawal not settled before approach": 1,
+   "aperture excursion # mm < # mm": 1,
+   "pre-action rest only # frames (< #)": 1
+  },
+  "destination": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1207_Collected\\2"
+ },
+ "30mm": {
+  "recordings": 8,
+  "segments": 326,
+  "qualified": 299,
+  "review_required": 27,
+  "review_reason_counts": {
+   "pre-action segment not quiet (distance/aperture moving)": 17,
+   "no closure plateau (# stable frames near object) found": 5,
+   "closest distance # mm much larger than recording near level # mm": 3,
+   "pre-action rest only # frames (< #)": 3,
+   "closure plateau too short (# frames after confirmation)": 2,
+   "distance rises # mm during approach (interrupted/repeated reach)": 2,
+   "no stationary far rest before approach": 2,
+   "previous withdrawal not settled before approach": 2,
+   "recording ends during near phase": 1,
+   "aperture excursion # mm < # mm": 1,
+   "detection lost: # invalid frames (longest run #)": 1,
+   "two separate aperture openings before closure (repeated action?)": 1,
+   "aperture changed # frames before the hand started approaching (hesitation/early opening); onset uncertain": 1,
+   "timestamp gap # s inside segment": 1
+  },
+  "destination": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1207_Collected\\3"
+ },
+ "40mm": {
+  "recordings": 13,
+  "segments": 325,
+  "qualified": 295,
+  "review_required": 30,
+  "review_reason_counts": {
+   "no closure plateau (# stable frames near object) found": 10,
+   "pre-action segment not quiet (distance/aperture moving)": 8,
+   "closure plateau too short (# frames after confirmation)": 7,
+   "aperture excursion # mm < # mm": 5,
+   "pre-action rest only # frames (< #)": 3,
+   "aperture varies # mm within kept closure plateau": 2,
+   "detection lost: # invalid frames (longest run #)": 2,
+   "one-frame aperture spike # mm (> #); possible landmark glitch": 2,
+   "previous withdrawal not settled before approach": 1,
+   "closest distance # mm much larger than recording near level # mm": 1
+  },
+  "destination": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1207_Collected\\4"
+ }
+}
+duplicates [] overlaps [] exports verified True sources unchanged True

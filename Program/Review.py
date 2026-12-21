@@ -10,7 +10,8 @@ os.environ.setdefault('MPLCONFIGDIR',str(Path(__file__).parent/'.mplconfig'))
 import numpy as np
 from matplotlib.figure import Figure
 
-DATA_ROOT = r'C:\MineApp\Code\Multimodal_Imitation_Learning\Data\1205_Collected\4'
+MM_PER_PX = 1.2  # fixed pixel-to-mm conversion for this study (not read from settings.json)
+DATA_ROOT = r'C:\MineApp\Code\Multimodal_Imitation_Learning\Data\1206Yang\2'
 
 
 def read_trials(base, distance_mode=None):
@@ -29,10 +30,7 @@ def read_trials(base, distance_mode=None):
             realtime=(folder/'predictions.csv').is_file()
             path=folder/('predictions.csv' if realtime else 'camera.csv')
             if not path.is_file() or (not realtime and not (folder/'segment.json').is_file()):continue
-            settings=json.loads((folder/'settings.json').read_text(encoding='utf-8-sig'))
-            scale=(settings.get('pixel_calibration') or {}).get('mm_per_px')
-            if scale is None or not np.isfinite(float(scale)) or float(scale)<=0:
-                raise ValueError(f'{folder.name}: missing valid mm calibration; px fallback forbidden')
+            scale=MM_PER_PX
             with path.open(encoding='utf-8-sig',newline='') as f:rows=list(csv.DictReader(f))
             if not rows:raise ValueError(f'{folder.name}: empty CSV')
             required=['index_mcp_object_distance_mm','finger_width_mm','frame','t_camera','valid','index_mcp_distance_valid']

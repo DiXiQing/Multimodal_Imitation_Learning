@@ -1,0 +1,61 @@
+﻿size_mm,list,rank,folder,batch,r2,n_common_grid,notes
+20,top10,1,trial_20261207_161302_002286,1207_auto,0.9621734048783653,297,
+20,top10,2,trial_20261207_161711_001346,1207_auto,0.9590128199634547,300,
+20,top10,3,trial_20261207_161252_001975,1207_auto,0.9530692771974828,300,
+20,top10,4,trial_20261207_161033_010907,1207_auto,0.9526057220879635,300,1 invalid rows dropped; distance jump 82 mm between valid rows
+20,top10,5,trial_20261207_161211_000738,1207_auto,0.9509026520870976,293,
+20,top10,6,trial_20261207_161652_000755,1207_auto,0.9489698106723131,300,
+20,top10,7,trial_20261207_161851_004342,1207_auto,0.9488193926980857,300,
+20,top10,8,trial_20261207_160746_005897,1207_auto,0.9487809553299105,291,
+20,top10,9,trial_20261207_161123_012390,1207_auto,0.9486988642761275,295,
+20,top10,10,trial_20261207_161113_012104,1207_auto,0.9475430876519257,296,
+20,bottom10,1,20261205_120321_frame25024,1205_manual,-4579.219199929094,300,near-constant aperture (range 2.8 mm); distance jump 245 mm between valid rows; seg flags: Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review | Near-object interval shorter than closure+hold confirmation; possible detection artifact or incomplete grasp | Pre-action 10-frame rest not confirmed; retained for review | No confirmed closure plus 10-frame hold; retained for review | Insufficient aperture excursion; incomplete action or detection artifact | Insufficient pre-action margin | Distance jump >45 px/frame | Multiple candidates within one second; inspect fragmentation
+20,bottom10,2,20261205_115856_frame17133,1205_manual,-294.8928510069888,300,distance jump 267 mm between valid rows; seg flags: Insufficient aperture excursion; incomplete action or detection artifact | Distance jump >45 px/frame | Multiple candidates within one second; inspect fragmentation
+20,bottom10,3,20261205_115829_frame16318,1205_manual,-80.76520386154986,296,near-constant aperture (range 7.9 mm); distance jump 234 mm between valid rows; seg flags: Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review | No confirmed distant closed rest before action | Near-object interval shorter than closure+hold confirmation; possible detection artifact or incomplete grasp | Pre-action 10-frame rest not confirmed; retained for review | No confirmed closure plus 10-frame hold; retained for review | Insufficient aperture excursion; incomplete action or detection artifact | Insufficient pre-action margin | Distance jump >45 px/frame | Multiple candidates within one second; inspect fragmentation
+20,bottom10,4,20261205_115849_frame16917,1205_manual,-35.311269930946736,300,distance jump 190 mm between valid rows; seg flags: Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review | Near-object interval shorter than closure+hold confirmation; possible detection artifact or incomplete grasp | Pre-action 10-frame rest not confirmed; retained for review | No confirmed closure plus 10-frame hold; retained for review | Insufficient aperture excursion; incomplete action or detection artifact | Insufficient pre-action margin | Distance jump >45 px/frame | Multiple candidates within one second; inspect fragmentation
+20,bottom10,5,20261205_120117_frame21330,1205_manual,-27.807630276937648,298,distance jump 241 mm between valid rows; seg flags: Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review | No confirmed distant closed rest before action | Pre-action 10-frame rest not confirmed; retained for review | No confirmed closure plus 10-frame hold; retained for review | Insufficient aperture excursion; incomplete action or detection artifact | Insufficient pre-action margin | Distance jump >45 px/frame | Multiple candidates within one second; inspect fragmentation
+20,bottom10,6,20261205_115844_frame16768,1205_manual,-14.407242024223489,299,distance jump 186 mm between valid rows; seg flags: Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review | No confirmed distant closed rest before action | Pre-action 10-frame rest not confirmed; retained for review | No confirmed closure plus 10-frame hold; retained for review | Insufficient pre-action margin | Distance jump >45 px/frame | Multiple candidates within one second; inspect fragmentation
+20,bottom10,7,20261205_114924,1205_manual,-10.356098937993998,298,seg flags: Opening attempt followed by >=8 closed frames before main opening; review repeated action or detection interruption | No confirmed closure plus 10-frame hold; retained for review
+20,bottom10,8,20261205_115008,1205_manual,-10.126727292680046,300,seg flags: Opening attempt followed by >=8 closed frames before main opening; review repeated action or detection interruption | No confirmed closure plus 10-frame hold; retained for review
+20,bottom10,9,20261205_115056,1205_manual,-9.581715992635822,300,seg flags: Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review
+20,bottom10,10,20261205_114944,1205_manual,-9.157175966073957,290,
+30,top10,1,trial_20261207_154213_003754,1207_auto,0.986353308391764,300,
+30,top10,2,trial_20261207_155301_005685,1207_auto,0.9823640104060389,300,
+30,top10,3,trial_20261207_154054_001361,1207_auto,0.9821009597706594,300,
+30,top10,4,trial_20261207_155241_005094,1207_auto,0.975271150074564,300,
+30,top10,5,trial_20261207_155830_002633,1207_auto,0.9742000231002443,300,
+30,top10,6,trial_20261207_154623_001373,1207_auto,0.9728928787987773,300,
+30,top10,7,trial_20261207_155246_005238,1207_auto,0.9726743451182521,300,
+30,top10,8,trial_20261207_154154_003186,1207_auto,0.9725947210180882,300,
+30,top10,9,trial_20261207_154252_004902,1207_auto,0.972440575208777,300,
+30,top10,10,trial_20261207_155101_002089,1207_auto,0.9719305552584939,293,
+30,bottom10,1,trial_20261207_155746_001324,1207_auto,-162.65297416819104,286,segment.json status=review_required (folder is directly under size dir); seg flags: no stationary far rest before approach | previous withdrawal not settled before approach | pre-action rest only 0 frames (< 6)
+30,bottom10,2,20261205_114033,1205_manual,-17.15174339178907,300,
+30,bottom10,3,20261205_113832,1205_manual,-10.774071253091536,294,
+30,bottom10,4,20261205_113834,1205_manual,-8.687847349375406,296,
+30,bottom10,5,20261205_113810,1205_manual,-8.686899272490914,300,seg flags: No confirmed closure plus 10-frame hold; retained for review
+30,bottom10,6,20261205_113813,1205_manual,-7.493140071363818,291,seg flags: No confirmed closure plus 10-frame hold; retained for review
+30,bottom10,7,20261205_114035,1205_manual,-6.79108954842338,299,
+30,bottom10,8,20261205_113912,1205_manual,-5.857930819618161,300,seg flags: No confirmed closure plus 10-frame hold; retained for review
+30,bottom10,9,20261205_114050,1205_manual,-5.848056936653969,300,
+30,bottom10,10,20261205_113818,1205_manual,-5.559608868189091,290,seg flags: Opening attempt followed by >=8 closed frames before main opening; review repeated action or detection interruption | No confirmed closure plus 10-frame hold; retained for review
+40,top10,1,trial_20261207_152616_003134,1207_auto,0.9805802101725379,293,
+40,top10,2,20261205_113132,1205_manual,0.9756284955628617,286,seg flags: Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review | Pre-action 10-frame rest not confirmed; retained for review | No confirmed closure plus 10-frame hold; retained for review
+40,top10,3,trial_20261207_153231_003008,1207_auto,0.9751193133091649,300,
+40,top10,4,trial_20261207_152755_000351,1207_auto,0.968943575467762,300,
+40,top10,5,trial_20261207_152501_000905,1207_auto,0.9683655414743022,300,
+40,top10,6,trial_20261207_153310_004174,1207_auto,0.968355796440664,300,
+40,top10,7,trial_20261207_152929_003194,1207_auto,0.9677581570555802,300,
+40,top10,8,trial_20261207_152346_000850,1207_auto,0.9653108224996627,300,
+40,top10,9,20261205_113401,1205_manual,0.9646333675812323,289,
+40,top10,10,trial_20261207_152457_000770,1207_auto,0.9644790266389603,296,
+40,bottom10,1,trial_20261207_152215_000119,1207_auto,-8.879749227827507,300,
+40,bottom10,2,trial_20261207_152230_000551,1207_auto,-7.362731445869969,300,
+40,bottom10,3,trial_20261207_151954_002319,1207_auto,-6.2361658223798155,296,
+40,bottom10,4,trial_20261207_151341_000482,1207_auto,-3.2351118079001306,297,
+40,bottom10,5,trial_20261207_151059_001765,1207_auto,-3.0952029866856705,279,
+40,bottom10,6,trial_20261207_152232_000622,1207_auto,-2.8889527762424216,300,
+40,bottom10,7,trial_20261207_151837_000011,1207_auto,-2.5319513207505624,300,
+40,bottom10,8,trial_20261207_152213_000050,1207_auto,-2.490096630884221,300,
+40,bottom10,9,20261205_113553,1205_manual,-2.35042836084983,296,seg flags: Persistent departure from a quiet 10-frame baseline not confirmed; onset requires review | Near-object interval shorter than closure+hold confirmation; possible detection artifact or incomplete grasp | No confirmed closure plus 10-frame hold; retained for review | Insufficient aperture excursion; incomplete action or detection artifact
+40,bottom10,10,trial_20261207_151938_001842,1207_auto,-2.3026327592016598,296,

@@ -20,6 +20,7 @@ SIZES = (2, 3, 4)
 DISTANCE = 'index_mcp_object_distance_mm'
 TARGET = 'finger_width_mm'
 WINDOW, MAX_GAP, SEED = 5, .10, 20261029
+MM_PER_PX = 1.2  # fixed pixel-to-mm conversion for this study (not read from settings.json)
 
 def write_json(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -101,15 +102,10 @@ def plot_training(output):
 
 
 def load_trial(folder):
-    required = [folder / name for name in ('camera.csv', 'settings.json', 'segment.json')]
+    required = [folder / name for name in ('camera.csv', 'segment.json')]
     if not all(p.is_file() for p in required):
-        raise ValueError(f'{folder}: required camera.csv/settings.json/segment.json missing')
-    settings = json.loads(required[1].read_text(encoding='utf-8-sig'))
-    scale = (settings.get('pixel_calibration') or {}).get('mm_per_px')
-    try: scale = float(scale)
-    except (TypeError, ValueError): scale = np.nan
-    if not np.isfinite(scale) or scale <= 0:
-        raise ValueError(f'{folder}: missing/invalid millimetre calibration; px fallback forbidden')
+        raise ValueError(f'{folder}: required camera.csv/segment.json missing')
+    scale = MM_PER_PX
     with required[0].open(encoding='utf-8-sig', newline='') as f:
         reader = csv.DictReader(f); fields = reader.fieldnames or []; rows = list(reader)
     for key in (DISTANCE, TARGET, 't_camera', 'frame', 'valid', 'index_mcp_distance_valid'):
@@ -130,7 +126,7 @@ def load_trial(folder):
         if px in fields:
             raw, measured = v(px), v(mm); good = np.isfinite(raw) & np.isfinite(measured)
             if not np.allclose(measured[good], raw[good] * float(scale), rtol=1e-5, atol=1e-4):
-                raise ValueError(f'{folder}: {mm} inconsistent with settings calibration')
+                raise ValueError(f'{folder}: {mm} inconsistent with fixed 1.2 mm/px calibration')
     xy_fields = ('index_mcp_x', 'index_mcp_y', 'object_x', 'object_y')
     if all(k in fields for k in xy_fields):
         expected = np.hypot(v('index_mcp_x')-v('object_x'), v('index_mcp_y')-v('object_y')) * scale
@@ -163,7 +159,7 @@ def load_trial(folder):
             indices.append(idx[k])
     seqs = velocity_sequences
     if not indices: raise ValueError(f'{folder}: no valid five-frame common targets')
-    return dict(name=folder.name, folder=folder, rows=rows, fields=fields, settings=settings,
+    return dict(name=folder.name, folder=folder, rows=rows, fields=fields,
                 d=d, d_mm=distance_mm, initial_distance_mm=initial_distance_mm, y=y, t=t-t[0], unix=t, frame=frame.astype(np.int64), seqs=seqs,
                 velocity_mm_s=velocity_mm_s, windows=np.array(windows), common=np.array(indices), csv_sha256=file_hash(required[0]))
 
@@ -275,11 +271,19 @@ def fit_function(train, spline_lambda):
         raise ValueError('No variation in training distances')
     weights = [len(g['common'])**-.5 for g in train]
     penalty = np.kron(np.eye(3 if train[0]['use_velocity'] else 2),np.diff(np.eye(10),n=2,axis=0))
-    a = np.vstack([*(w*design(g,low,span) for w,g in zip(weights,train)),
-                   np.sqrt(spline_lambda*len(train))*penalty])
-    b = np.r_[np.concatenate([w*g['y'][g['common']] for w,g in zip(weights,train)]),
-              np.zeros(len(penalty))]
-    return low,span,np.linalg.lstsq(a,b,rcond=None)[0]
+    a_data = np.vstack([w*design(g,low,span) for w,g in zip(weights,train)])
+    b_data = np.concatenate([w*g['y'][g['common']] for w,g in zip(weights,train)])
+    p = np.sqrt(spline_lambda*len(train))*penalty
+    # Weighted MAE objective: sum|w*r| + lambda*N*||D c||^2, solved by IRLS
+    coef = np.linalg.lstsq(np.vstack([a_data,p]),np.r_[b_data,np.zeros(len(p))],rcond=None)[0]
+    for _ in range(100):
+        s = 1/np.sqrt(2*np.maximum(np.abs(a_data@coef-b_data),1e-6))
+        new = np.linalg.lstsq(np.vstack([s[:,None]*a_data,p]),np.r_[s*b_data,np.zeros(len(p))],rcond=None)[0]
+        done = np.max(np.abs(new-coef)) < 1e-8
+        coef = new
+        if done:
+            break
+    return low,span,coef
 
 
 def fit(model,label,train,mean,std,epochs,device):

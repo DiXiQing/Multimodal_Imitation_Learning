@@ -1,0 +1,23 @@
+{
+  "grid": [
+    0.15,
+    1.0,
+    300
+  ],
+  "min_common_points": 30,
+  "distance": "index_mcp_object_distance_mm",
+  "aperture": "finger_width_mm",
+  "valid_rows": "valid==1 & index_mcp_distance_valid==1 & finite",
+  "L0": "first valid row (row/frame recorded)",
+  "bins": [
+    "R2>=0.9",
+    "0.8<=R2<0.9",
+    "0.7<=R2<0.8",
+    "0.6<=R2<0.7",
+    "0<=R2<0.6",
+    "R2<0",
+    "cannot compute"
+  ],
+  "reference": "nanmean of all included trials of same size, per cohort; trial itself included",
+  "data_root": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1206Yang"
+}

@@ -23,8 +23,8 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
 ROOT = Path(__file__).resolve().parents[1]
-OUTPUT = ROOT / 'Data/Ferina_Realtime'
-DEFAULT_MODELS = ROOT / 'Data/1118_ferina/Result/Ferina_Three_Models_LinearFit5_CurrentV_CV5_20261202_195842_233260/final_all600'
+OUTPUT = ROOT / 'Data/Yang_Realtime'
+DEFAULT_MODELS = ROOT / 'Data/1206Yang/Result/Yang_Three_Models_LinearFit5_CurrentV_CV5_20261218_123148_507664/final_all600'
 KEYS = ['predicted_function_mm', 'predicted_mlp_mm', 'predicted_lstm_mm']
 LABELS = ['Function', 'MLP 5f (MC median)', 'LSTM Full']
 COLORS = ['#3485b8', '#e59a32', '#519e58']
@@ -420,7 +420,7 @@ def main():
     )
     parser.add_argument('--size-cm',type=int,choices=(2,3,4),default=3)
     parser.add_argument('--settings',type=Path)
-    parser.add_argument('--mm-per-px',type=float)
+    parser.add_argument('--mm-per-px',type=float,default=1.2)  # fixed 1.2 mm/px for this study
     parser.add_argument('--output',type=Path,default=OUTPUT)
     parser.add_argument('--camera',type=int,default=1)
     parser.add_argument('--fps',type=float,default=30.)

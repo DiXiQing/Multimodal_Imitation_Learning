@@ -10,7 +10,7 @@ import tempfile
 import numpy as np
 
 DEFAULT_TRIAL = (
-    Path(__file__).resolve().parents[1] / "Data/1118_ferina/RealTime/4/trial_20261203_151627_814423"
+    Path(__file__).resolve().parents[1] / "Data/Yang_Realtime/three_model_live_20261221_141058_995563_trimmed10_LSTM_27each/2/trial_20261221_143329_214719"
 )
 
 MODELS = {

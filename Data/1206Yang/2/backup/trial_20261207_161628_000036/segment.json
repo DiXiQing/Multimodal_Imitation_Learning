@@ -1,0 +1,118 @@
+{
+  "trial": "trial_20261207_161628_000036",
+  "status": "review_required",
+  "review_flags": [
+    "pre-action segment not quiet (distance/aperture moving)"
+  ],
+  "notes": [
+    "1 isolated invalid frame(s) retained unchanged"
+  ],
+  "size_mm": 20,
+  "object_id": "black_2cm",
+  "color": "black",
+  "source": {
+    "recording": "TRIAL_Color_black_Size_2cm_20261207_161627_072692",
+    "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\TopView\\TRIAL_Color_black_Size_2cm_20261207_161627_072692",
+    "start_row": 36,
+    "end_row": 73,
+    "start_frame": 36,
+    "end_frame": 73,
+    "start_t_camera": 1796627788.2875752,
+    "end_t_camera": 1796627789.5197036,
+    "start_time_jst": "2026-12-07T16:16:28.287+09:00",
+    "end_time_jst": "2026-12-07T16:16:29.519+09:00",
+    "settings_sha256": "b7dbea23b6c4aa98bd805673a318e6abb1661525cf4ef9f49f28699334361854",
+    "camera_csv_sha256": "3cc26d835466ca74fc6dc1e4c6079e27ebd232863b43254274dedaa7d947a752"
+  },
+  "frames": 38,
+  "duration_s": 1.232128381729126,
+  "key_frames": {
+    "settle": 1,
+    "onset": 46,
+    "onset_distance": 46,
+    "onset_aperture": 49,
+    "aperture_peak": 56,
+    "approach_crossing": 51,
+    "closure_start": 61,
+    "closure_confirmed": 65,
+    "release_or_rise": 74,
+    "withdraw_crossing": 86
+  },
+  "pre_action_frames": 10,
+  "hold_frames_after_closure": 8,
+  "crop_reason": {
+    "start": "10 frames before motion onset (onset = earlier of distance drop >5.0 mm below far baseline and aperture rise >4.0 mm above rest), never before previous withdrawal settled",
+    "end": "aperture re-opening at source row 74; cut immediately before"
+  },
+  "measurements": {
+    "far_baseline_mm": 340.623736549915,
+    "rest_aperture_mm": 12.353234761625714,
+    "peak_aperture_mm": 55.89763400314461,
+    "plateau_aperture_mm": 25.95716163337344,
+    "near_floor_mm": 40.60165239281921,
+    "near_base_mm": 44.01481835947067
+  },
+  "distance_column": "index_mcp_object_distance_mm",
+  "aperture_column": "finger_width_mm",
+  "unit": "mm",
+  "mm_per_px": 1.2,
+  "added_columns": [
+    "segment_frame",
+    "segment_elapsed_s"
+  ],
+  "processing": "rows/JPEG bytes copied verbatim; no smoothing, interpolation, resampling or time stretching",
+  "algorithm": {
+    "script": "Program/Segment_1207_Recordings.py",
+    "version": "1207-v1",
+    "params": {
+      "hysteresis_low": 0.35,
+      "hysteresis_high": 0.65,
+      "stationary_mm": 3.0,
+      "far_onset_drop_mm": 5.0,
+      "settle_tol_mm": 8.0,
+      "settle_aperture_mm": 6.0,
+      "aperture_onset_mm": 4.0,
+      "pre_frames": 10,
+      "min_pre_frames": 6,
+      "pre_quiet_d_mm": 10.0,
+      "pre_quiet_a_mm": 6.0,
+      "closure_win": 5,
+      "closure_a_ptp": 3.0,
+      "closure_d_ptp": 4.0,
+      "closure_near_mm": 12.0,
+      "closure_target_tol": 3.0,
+      "closure_min_drop": 8.0,
+      "hold_frames": 10,
+      "min_hold_frames": 3,
+      "release_a_mm": 6.0,
+      "release_d_mm": 6.0,
+      "rerise_mm": 15.0,
+      "jump_mm": 54.0,
+      "max_gap_s": 0.1,
+      "max_approach_frames": 90,
+      "near_excess_mm": 25.0,
+      "min_excursion_mm": 10.0,
+      "max_missing_run": 2,
+      "max_missing_total": 3,
+      "second_approach_rise_mm": 40.0,
+      "rise_start_mm": 1.5,
+      "max_aperture_lead_frames": 15,
+      "aperture_spike_mm": 10.0,
+      "hold_a_ptp": 8.0
+    }
+  },
+  "relative_folder": "review_required/trial_20261207_161628_000036",
+  "export": "exported",
+  "validation": {
+    "csv_rows": 38,
+    "image_frames": 38,
+    "decoded_video_frames": 38,
+    "counts_match": true,
+    "original_fields_identical": true,
+    "image_names_match_source_frames": true,
+    "image_bytes_identical": true,
+    "relative_index_and_time_correct": true,
+    "settings_identical": true,
+    "passed": true
+  }
+}

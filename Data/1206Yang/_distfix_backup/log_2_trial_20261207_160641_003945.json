@@ -1,0 +1,14 @@
+{
+ "trial": "2/trial_20261207_160641_003945",
+ "function": "corr_mm = delta * f((d-d_end)/(d0-d_end)); f = C1 trapezoid-derivative ramp",
+ "A": 0.03,
+ "B": 0.15,
+ "d0_mm": 235.32312574376547,
+ "d_end_mm": 46.735259214512006,
+ "target_mm": 311.1,
+ "delta_mm": 75.77687425623455,
+ "closure_start_row": 28,
+ "direction": "rigid hand translation along object->index_MCP radial",
+ "max_shift_px": 63.147395213528796,
+ "rows": 41
+}

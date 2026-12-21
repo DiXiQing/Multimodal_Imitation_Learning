@@ -1,0 +1,226 @@
+[
+ {
+  "trial": "2/trial_20261207_160736_005603",
+  "function": "corr_mm = delta * f((d-d_end)/(d0-d_end)); f = C1 trapezoid-derivative ramp",
+  "A": 0.03,
+  "B": 0.15,
+  "d0_mm": 233.87133486629176,
+  "d_end_mm": 43.53126986849537,
+  "target_mm": 295.1,
+  "delta_mm": 61.22866513370826,
+  "closure_start_row": 32,
+  "direction": "rigid hand translation along object->index_MCP radial",
+  "max_shift_px": 51.023887611423554,
+  "rows": 60,
+  "checks": {
+   "geom": 5.684341886080802e-14,
+   "mm": 0.0,
+   "vel": 0.0,
+   "vmm": 0.0,
+   "app": 0.0,
+   "plateau": 1.4210854715202004e-14,
+   "xmax": 483.79269606807134,
+   "xmin": 192.96272190058414,
+   "ymax": 228.00919512870436,
+   "ymin": 159.8006678256271,
+   "empty": [
+    0,
+    0
+   ],
+   "ncols": 41.0,
+   "extra": []
+  }
+ },
+ {
+  "trial": "2/trial_20261207_160801_006330",
+  "function": "corr_mm = delta * f((d-d_end)/(d0-d_end)); f = C1 trapezoid-derivative ramp",
+  "A": 0.03,
+  "B": 0.15,
+  "d0_mm": 238.09135408658693,
+  "d_end_mm": 47.47499987907146,
+  "target_mm": 300.7,
+  "delta_mm": 62.608645913413056,
+  "closure_start_row": 34,
+  "direction": "rigid hand translation along object->index_MCP radial",
+  "max_shift_px": 52.173871594510885,
+  "rows": 42,
+  "checks": {
+   "geom": 2.842170943040401e-14,
+   "mm": 0.0,
+   "vel": 0.0,
+   "vmm": 0.0,
+   "app": 0.0,
+   "plateau": 0.0,
+   "xmax": 491.2692186853364,
+   "xmin": 201.59658908843994,
+   "ymax": 226.25812888145447,
+   "ymin": 165.1362438059401,
+   "empty": [
+    0,
+    0
+   ],
+   "ncols": 41.0,
+   "extra": []
+  }
+ },
+ {
+  "trial": "2/trial_20261207_160753_006115",
+  "function": "corr_mm = delta * f((d-d_end)/(d0-d_end)); f = C1 trapezoid-derivative ramp",
+  "A": 0.03,
+  "B": 0.15,
+  "d0_mm": 238.1652178568465,
+  "d_end_mm": 46.17874541009002,
+  "target_mm": 303.3,
+  "delta_mm": 65.1347821431535,
+  "closure_start_row": 33,
+  "direction": "rigid hand translation along object->index_MCP radial",
+  "max_shift_px": 54.27898511929459,
+  "rows": 48,
+  "checks": {
+   "geom": 2.842170943040401e-14,
+   "mm": 0.0,
+   "vel": 0.0,
+   "vmm": 0.0,
+   "app": 0.0,
+   "plateau": 0.0,
+   "xmax": 493.7691680361412,
+   "xmin": 197.9698133468628,
+   "ymax": 227.5358247756958,
+   "ymin": 155.52542104466977,
+   "empty": [
+    0,
+    0
+   ],
+   "ncols": 41.0,
+   "extra": []
+  }
+ },
+ {
+  "trial": "2/trial_20261207_160739_005677",
+  "function": "corr_mm = delta * f((d-d_end)/(d0-d_end)); f = C1 trapezoid-derivative ramp",
+  "A": 0.03,
+  "B": 0.15,
+  "d0_mm": 239.404582370207,
+  "d_end_mm": 45.66904069776866,
+  "target_mm": 318.2,
+  "delta_mm": 78.79541762979298,
+  "closure_start_row": 32,
+  "direction": "rigid hand translation along object->index_MCP radial",
+  "max_shift_px": 65.66284802482748,
+  "rows": 76,
+  "checks": {
+   "geom": 5.684341886080802e-14,
+   "mm": 0.0,
+   "vel": 0.0,
+   "vmm": 0.0,
+   "app": 0.0,
+   "plateau": 1.4210854715202004e-14,
+   "xmax": 503.401028788179,
+   "xmin": 198.18421857748524,
+   "ymax": 227.54973087132626,
+   "ymin": 164.76968098734855,
+   "empty": [
+    0,
+    0
+   ],
+   "ncols": 41.0,
+   "extra": []
+  }
+ },
+ {
+  "trial": "2/trial_20261207_161816_003269",
+  "function": "corr_mm = delta * f((d-d_end)/(d0-d_end)); f = C1 trapezoid-derivative ramp",
+  "A": 0.03,
+  "B": 0.15,
+  "d0_mm": 366.184154805896,
+  "d_end_mm": 44.07628352076733,
+  "target_mm": 344.1,
+  "delta_mm": -22.08415480589599,
+  "closure_start_row": 35,
+  "direction": "rigid hand translation along object->index_MCP radial",
+  "max_shift_px": 18.403462338246662,
+  "rows": 50,
+  "checks": {
+   "geom": 5.684341886080802e-14,
+   "mm": 0.0,
+   "vel": 0.0,
+   "vmm": 0.0,
+   "app": 0.0,
+   "plateau": 0.0,
+   "xmax": 516.552969932238,
+   "xmin": 184.25562500953674,
+   "ymax": 242.65834005597398,
+   "ymin": 169.3311694821,
+   "empty": [
+    0,
+    0
+   ],
+   "ncols": 41.0,
+   "extra": []
+  }
+ },
+ {
+  "trial": "3/trial_20261207_155619_000109",
+  "function": "corr_mm = delta * f((d-d_end)/(d0-d_end)); f = C1 trapezoid-derivative ramp",
+  "A": 0.03,
+  "B": 0.15,
+  "d0_mm": 364.4417392524022,
+  "d_end_mm": 35.971918799680196,
+  "target_mm": 339.6,
+  "delta_mm": -24.841739252402192,
+  "closure_start_row": 30,
+  "direction": "rigid hand translation along object->index_MCP radial",
+  "max_shift_px": 20.70144937700183,
+  "rows": 45,
+  "checks": {
+   "geom": 5.684341886080802e-14,
+   "mm": 0.0,
+   "vel": 0.0,
+   "vmm": 0.0,
+   "app": 0.0,
+   "plateau": 0.0,
+   "xmax": 518.9903345192101,
+   "xmin": 186.1387449502945,
+   "ymax": 238.7424989525675,
+   "ymin": 171.86073581289406,
+   "empty": [
+    4,
+    4
+   ],
+   "ncols": 41.0,
+   "extra": []
+  }
+ },
+ {
+  "trial": "4/trial_20261207_152325_000219",
+  "function": "corr_mm = delta * f((d-d_end)/(d0-d_end)); f = C1 trapezoid-derivative ramp",
+  "A": 0.03,
+  "B": 0.15,
+  "d0_mm": 361.7613188693075,
+  "d_end_mm": 41.711270516422715,
+  "target_mm": 337.4,
+  "delta_mm": -24.361318869307524,
+  "closure_start_row": 36,
+  "direction": "rigid hand translation along object->index_MCP radial",
+  "max_shift_px": 20.30109905775627,
+  "rows": 51,
+  "checks": {
+   "geom": 4.973799150320701e-14,
+   "mm": 0.0,
+   "vel": 0.0,
+   "vmm": 0.0,
+   "app": 0.0,
+   "plateau": 0.0,
+   "xmax": 515.8199200558529,
+   "xmin": 205.11074423789978,
+   "ymax": 247.14600582129373,
+   "ymin": 166.70765076060107,
+   "empty": [
+    44,
+    44
+   ],
+   "ncols": 41.0,
+   "extra": []
+  }
+ }
+]

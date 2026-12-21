@@ -1,0 +1,103 @@
+{
+  "seed": 20261210,
+  "sim_index": 17,
+  "generator": "Program/Simulate_40mm_Grasps_20261210.py",
+  "source_real_dir": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\1206Yang\\4",
+  "fps": 30.0,
+  "width": 540,
+  "height": 380,
+  "object_color": "black",
+  "object_id": "black_4cm",
+  "size_cm": 4.0,
+  "pixel_calibration": {
+    "mm_per_px": 1.2,
+    "method": "copied from real 40 mm data"
+  },
+  "signed_distance_axis_xy": [
+    0.9974188721983093,
+    0.07180246083981282
+  ],
+  "signed_distance_initial_object_center_xy": [
+    216.5,
+    217.5
+  ],
+  "signed_distance_initial_hand_center_xy": [
+    434.0889272849356,
+    233.16385083141597
+  ],
+  "signed_distance_definition": "(current fingertip midpoint - current object center) dot fixed initial axis (as Record.py)",
+  "speed_estimation": {
+    "distance_column": "index_mcp_object_distance",
+    "method": "Least-squares slope over trailing 5 consecutive samples (Record.py SpeedEstimator); 4 hidden warm-up samples before row 0",
+    "window_frames": 5,
+    "max_gap_s": 0.1,
+    "units": "px/s"
+  },
+  "timing": {
+    "t_camera": "synthetic session clock: one simulated continuous recording on 2026-12-10 (JST); trial start = previous trial end + idle interval drawn from the real 40 mm recordings",
+    "elapsed_s": "t_camera - simulated recording start",
+    "frame": "source-frame numbering of the simulated recording (~30 fps), contiguous within a trial",
+    "recording_start_epoch": 1796882418.3201652,
+    "sampling": "intervals drawn from real t_camera differences (<=0.1 s)"
+  },
+  "generation": {
+    "donor": "trial_20261207_152755_000351",
+    "L0_target_mm": 277.0782208714769,
+    "T_target_s": 1.3650048448596326,
+    "rest_s": 0.23553480350916858,
+    "move_s": 0.7494737271396027,
+    "hold_s": 0.37999631421086133,
+    "L_end_mm": 32.51177786135016,
+    "params_distance": {
+      "t_start": 0.3608091786357619,
+      "D": 0.5722669285186953,
+      "p": 0.6953695322468528,
+      "x_end": 0.11733790465050947
+    },
+    "params_aperture": {
+      "t_open": 0.25951185923912673,
+      "rise": 0.5687487063014106,
+      "dwell": 0.024403886355154093,
+      "fall": 0.15049491222654768,
+      "a_rest": 8.412420492240745,
+      "a_peak": 69.25505044125255,
+      "a_hold": 43.283986681105844
+    },
+    "hold_start_s": 0.9850085306487713,
+    "signed_axis": [
+      0.9974188721983093,
+      0.07180246083981282
+    ],
+    "initial_object_xy": [
+      216.5,
+      217.5
+    ],
+    "initial_hand_center_xy": [
+      434.0889272849356,
+      233.16385083141597
+    ],
+    "in_frame": true
+  },
+  "summary": {
+    "sim": "trial_20261210_150109_001532",
+    "sim_index": 17,
+    "initial_distance_mm": 277.0782208714769,
+    "duration_s": 1.3462154865264893,
+    "duration_from_row5_s": 1.218745470046997,
+    "n_rows": 41,
+    "peak_aperture_mm": 69.27199262852132,
+    "time_to_peak_s": 0.832582950592041,
+    "rest_aperture_mm": 8.962321758378742,
+    "final_hold_aperture_mm": 43.57771610768084,
+    "hold_start_s": 0.9850085306487713,
+    "hold_n_rows": 11,
+    "hold_mean_mm": 43.45158010492343,
+    "hold_min_mm": 42.26096840224238,
+    "hold_max_mm": 44.401112972921375,
+    "final_distance_mm": 32.24632794100623,
+    "min_L_over_L0": 0.10929841073592023,
+    "r2": 0.9211811272283654,
+    "n_common_grid": 300,
+    "donor_real_trial": "trial_20261207_152755_000351"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "trial": "trial_20261221_143042_085900",
+  "size_cm": 2,
+  "object_color": "black",
+  "recording_settings_object_id": "blue_3cm",
+  "status": "qualified",
+  "review_flags": [],
+  "notes": [
+    "closure plateau has 14 frames (recording ends before 15 plateau frames)"
+  ],
+  "source_audit": {
+    "csv_rows": 56,
+    "video_frames": {
+      "raw_video.mp4": 56,
+      "annotated_video.mp4": 56,
+      "synchronized_demo.mp4": 56
+    },
+    "counts_match": true,
+    "time_increasing": true,
+    "max_dt_s": 0.04801130294799805,
+    "valid_rate": 1.0
+  },
+  "folder": "2/trial_20261221_143042_085900",
+  "source": {
+    "path": "C:\\MineApp\\Code\\Multimodal_Imitation_Learning\\Data\\Yang_Realtime\\three_model_live_20261221_141058_995563\\trial_20261221_143042_085900",
+    "start_frame": 7,
+    "end_frame": 55,
+    "start_t_camera": 1797831042.3476279,
+    "end_t_camera": 1797831043.987642,
+    "start_elapsed_s": 0.22570252418518066,
+    "end_elapsed_s": 1.8657166957855225,
+    "predictions_csv_sha256": "5573c13b3413b6f0692ce1d1ba3957180385e13d6bc72ad6bd97bcbf25afd288"
+  },
+  "frames": 49,
+  "original_frames": 56,
+  "removed_head": 7,
+  "removed_tail": 0,
+  "key_frames": {
+    "onset": 22,
+    "onset_distance": 22,
+    "onset_aperture": 29,
+    "peak": 37,
+    "closure": 42,
+    "release": null
+  },
+  "rest_frames": 15,
+  "plateau_frames": 14,
+  "crop_reason": {
+    "start": "15 rest frames before onset (frame 22)",
+    "end": "recording ends before 15 plateau frames"
+  },
+  "processing": "CSV values copied verbatim incl. live predictions; videos re-encoded (mp4v) at source fps; synchronized_demo chart shows the history since the original first frame",
+  "algorithm": {
+    "script": "Program/Trim_Realtime_20261221.py",
+    "version": "rt1221-v1",
+    "params": {
+      "pre_frames": 15,
+      "plateau_frames": 15,
+      "min_pre_frames": 6,
+      "min_plateau_frames": 5,
+      "hysteresis_low": 0.35,
+      "hysteresis_high": 0.65,
+      "far_onset_drop_mm": 5.0,
+      "onset_noise_mm": 1.5,
+      "aperture_onset_mm": 4.0,
+      "max_aperture_lead_frames": 15,
+      "pause_frames": 5,
+      "pause_mm": 1.5,
+      "pause_zone_mm": 30.0,
+      "pre_quiet_d_mm": 10.0,
+      "pre_quiet_a_mm": 6.0,
+      "closure_win": 5,
+      "closure_a_ptp": 3.0,
+      "closure_d_ptp": 4.0,
+      "closure_near_mm": 12.0,
+      "closure_target_tol": 3.0,
+      "closure_min_drop": 8.0,
+      "release_a_mm": 6.0,
+      "release_d_mm": 6.0,
+      "rise_start_mm": 1.5,
+      "rerise_mm": 15.0,
+      "jump_mm": 54.0,
+      "max_gap_s": 0.1,
+      "max_approach_frames": 90,
+      "max_missing_run": 2,
+      "max_missing_total": 3,
+      "aperture_spike_mm": 10.0
+    }
+  },
+  "metrics": {
+    "Function": {
+      "before": {
+        "frames": 52,
+        "mae": 3.467239205585009,
+        "rmse": 4.533717884282135,
+        "r2": 0.7903442845215592
+      },
+      "after": {
+        "frames": 49,
+        "mae": 3.6660266365803005,
+        "rmse": 4.670101583112967,
+        "r2": 0.7802210727682265
+      }
+    },
+    "MLP 5f": {
+      "before": {
+        "frames": 52,
+        "mae": 3.820153719717237,
+        "rmse": 5.22380070543078,
+        "r2": 0.7216630131926844
+      },
+      "after": {
+        "frames": 49,
+        "mae": 3.9899088194627113,
+        "rmse": 5.374766867656114,
+        "r2": 0.7088929943179946
+      }
+    },
+    "LSTM Full": {
+      "before": {
+        "frames": 52,
+        "mae": 3.2692554558568685,
+        "rmse": 4.755220670309036,
+        "r2": 0.7693576400593677
+      },
+      "after": {
+        "frames": 49,
+        "mae": 3.4508824511677423,
+        "rmse": 4.897978210694128,
+        "r2": 0.7582496608356489
+      }
+    }
+  },
+  "validation": {
+    "csv_rows": 49,
+    "video_frames": {
+      "raw_video.mp4": 49,
+      "annotated_video.mp4": 49,
+      "synchronized_demo.mp4": 49
+    },
+    "video_alignment_offset": {
+      "raw_video.mp4": 0,
+      "annotated_video.mp4": 0,
+      "synchronized_demo.mp4": 0
+    },
+    "counts_match": true,
+    "values_identical": true,
+    "trim_columns_correct": true,
+    "settings_identical": true,
+    "videos_aligned": true,
+    "passed": true
+  },
+  "export": "exported"
+}
