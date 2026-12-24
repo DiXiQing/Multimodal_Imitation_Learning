@@ -11,7 +11,7 @@ import numpy as np
 from matplotlib.figure import Figure
 
 MM_PER_PX = 1.2  # fixed pixel-to-mm conversion for this study (not read from settings.json)
-DATA_ROOT = r'C:\MineApp\Code\Multimodal_Imitation_Learning\Data\1206Yang\2'
+DATA_ROOT = r'C:\MineApp\Code\Multimodal_Imitation_Learning\Data\1221_Li\2'
 
 
 def read_trials(base, distance_mode=None):
